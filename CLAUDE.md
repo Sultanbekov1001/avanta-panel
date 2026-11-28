@@ -56,8 +56,12 @@ Egasi: AVANTA (CNC Electric / EMG Group), marketing bo'limi. Bozor: O'zbekiston.
 - avantagroup.uz dan narx va mahsulotni tashqaridan o'qish mumkinmi, kalit bilanmi?
   Sayt backendini yuritadigan dasturchilardan so'raladi.
 - Asbobda qaysi narx ko'rinadi (sayt o'zini ulgurji deb tanitadi)?
-- Narx manbai: Drive'dagi narx ro'yxatimi yoki saytmi? 5-bo'limdagi "narx har safar
-  saytdan olinadi" qoidasi bilan kelishtirish kerak.
+- Narx manbai: Drive'dagi tavsif fayllarida narx yo'q ("Narxlarga tegilmadi"). Sayt
+  narxi olinadimi? 5-bo'limdagi "narx har safar saytdan olinadi" qoidasi bilan mos.
+- DigiTOP qurilmalarining eni mm da: kartochkada faqat modul soni bor (PS-63A M6W — 6,
+  VP-63A M2W — 2). Katalog yoki pasportdan tekshirish kerak.
+- Drive'dagi qurilma rasmlari seriya rasmi: rasmdagi nominal yozuvi variantga mos
+  emas. Har variantga rasm kerakmi yoki seriya rasmi qoladimi?
 - Domen yoki subdomen nomi.
 
 ## 5. Aniqlik qoidalari (buzilmaydi)

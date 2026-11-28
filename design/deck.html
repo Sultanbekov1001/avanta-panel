@@ -10,13 +10,13 @@
 @page{size:1920px 1080px;margin:0}
 *{box-sizing:border-box}
 html,body{margin:0;padding:0;background:#c9c9c9}
-body{font-family:'Geist',system-ui,sans-serif;color:#121110;-webkit-font-smoothing:antialiased;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font-family:'Geist',system-ui,sans-serif;color:#0B0B0B;-webkit-font-smoothing:antialiased;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 #gdefs{position:absolute;width:0;height:0;overflow:hidden}
 .slide{width:1920px;height:1080px;position:relative;overflow:hidden;background:#F2F2F2;break-after:page;page-break-after:always}
 .slide.dark{background:#0E0D0C;color:#fff}
 .sh{position:absolute;left:80px;top:60px;right:80px}
-.kick{font:600 17px/1 'Geist';letter-spacing:.09em;text-transform:uppercase;color:#EC1515;display:flex;align-items:center;gap:12px}
-.kick b{display:inline-grid;place-items:center;min-width:36px;height:26px;padding:0 8px;border-radius:8px;background:#EC1515;color:#fff;font:700 14px 'Geist Mono';letter-spacing:0}
+.kick{font:600 17px/1 'Geist';letter-spacing:.09em;text-transform:uppercase;color:#F70001;display:flex;align-items:center;gap:12px}
+.kick b{display:inline-grid;place-items:center;min-width:36px;height:26px;padding:0 8px;border-radius:8px;background:#F70001;color:#fff;font:700 14px 'Geist Mono';letter-spacing:0}
 h1{font:850 132px/.92 'Archivo';letter-spacing:-.025em;margin:0}
 h2{font:800 54px/1.05 'Archivo';letter-spacing:-.018em;margin:16px 0 0;text-wrap:balance}
 h3{font:800 30px/1.1 'Archivo';letter-spacing:-.01em;margin:0}
@@ -28,9 +28,9 @@ h3{font:800 30px/1.1 'Archivo';letter-spacing:-.01em;margin:0}
 .dark .sf{color:rgba(255,255,255,.45)}
 .card{background:#fff;border-radius:26px}
 .note{font:400 15px/1.45 'Geist';color:#7c7c7c}
-.tag{display:inline-flex;align-items:center;gap:6px;height:28px;padding:0 12px;border-radius:999px;font:600 13px 'Geist';background:#fff;color:#121110}
+.tag{display:inline-flex;align-items:center;gap:6px;height:28px;padding:0 12px;border-radius:999px;font:600 13px 'Geist';background:#fff;color:#0B0B0B}
 .tag.red{background:#FFE9E5;color:#C40F0F}
-.tag.dk{background:#121110;color:#fff}
+.tag.dk{background:#0B0B0B;color:#fff}
 .tag.warn{background:#FFF3D6;color:#8A5A00}
 .tag.ok{background:#E3F6E9;color:#13723A}
 .mono{font-family:'Geist Mono'}
@@ -54,16 +54,16 @@ h3{font:800 30px/1.1 'Archivo';letter-spacing:-.01em;margin:0}
 .modes{margin:0 auto;display:flex;background:#F2F2F2;border-radius:14px;padding:4px;gap:4px}
 .modes span{display:flex;align-items:center;gap:9px;height:40px;padding:0 16px 0 10px;border-radius:11px;font:600 14px 'Geist';color:#555;white-space:nowrap}
 .modes span b{width:22px;height:22px;border-radius:7px;display:grid;place-items:center;background:#e0e0e0;font:700 12px 'Geist Mono';color:#555}
-.modes span.on{background:#121110;color:#fff}
-.modes span.on b{background:#EC1515;color:#fff}
+.modes span.on{background:#0B0B0B;color:#fff}
+.modes span.on b{background:#F70001;color:#fff}
 .modes span.done b{background:#1FA34A;color:#fff}
 .btn{display:inline-flex;align-items:center;gap:12px;height:42px;padding:0 6px 0 18px;border-radius:12px;font:600 14px 'Geist';border:0;white-space:nowrap}
-.btn.red{background:#EC1515;color:#fff}
-.btn.blk{background:#121110;color:#fff}
-.btn.lt{background:#F2F2F2;color:#121110;padding:0 16px}
-.btn.wh{background:#fff;color:#121110;padding:0 16px;box-shadow:inset 0 0 0 1.5px #E3E3E3}
+.btn.red{background:#F70001;color:#fff}
+.btn.blk{background:#0B0B0B;color:#fff}
+.btn.lt{background:#F2F2F2;color:#0B0B0B;padding:0 16px}
+.btn.wh{background:#fff;color:#0B0B0B;padding:0 16px;box-shadow:inset 0 0 0 1.5px #E3E3E3}
 .btn .ar{width:30px;height:30px;border-radius:8px;display:grid;place-items:center;background:#fff}
-.btn.red .ar{color:#EC1515}.btn.blk .ar{color:#121110}
+.btn.red .ar{color:#F70001}.btn.blk .ar{color:#0B0B0B}
 .btn.lg{height:56px;font-size:17px;border-radius:15px;padding-left:24px}
 .btn.lg .ar{width:42px;height:42px;border-radius:11px}
 .ibtn{width:40px;height:40px;border-radius:12px;background:#F2F2F2;display:grid;place-items:center;color:#333;flex:none}
@@ -75,14 +75,14 @@ h3{font:800 30px/1.1 'Archivo';letter-spacing:-.01em;margin:0}
 .brands{display:flex;gap:8px;flex:none}
 .brand{height:40px;flex:1;border-radius:12px;border:1.5px solid #E7E7E7;display:grid;place-items:center;background:#fff;position:relative}
 .brand img{max-height:17px;max-width:76%;display:block}
-.brand.on{border-color:#121110}
-.brand em{position:absolute;top:-7px;right:-5px;font:700 10px 'Geist Mono';font-style:normal;background:#121110;color:#fff;border-radius:6px;padding:1px 5px}
+.brand.on{border-color:#0B0B0B}
+.brand em{position:absolute;top:-7px;right:-5px;font:700 10px 'Geist Mono';font-style:normal;background:#0B0B0B;color:#fff;border-radius:6px;padding:1px 5px}
 .cats{display:flex;gap:6px;flex-wrap:wrap;flex:none}
 .chip{height:32px;padding:0 12px;border-radius:10px;background:#F2F2F2;font:600 13px 'Geist';display:inline-flex;align-items:center;gap:6px;color:#333;white-space:nowrap}
-.chip.on{background:#121110;color:#fff}
+.chip.on{background:#0B0B0B;color:#fff}
 .chip.red{background:#FFE9E5;color:#C40F0F}
 .chip.out{background:#fff;box-shadow:inset 0 0 0 1.5px #E3E3E3}
-.chip.sel{background:#fff;color:#121110;box-shadow:inset 0 0 0 2px #EC1515}
+.chip.sel{background:#fff;color:#0B0B0B;box-shadow:inset 0 0 0 2px #F70001}
 .sect{font:600 12px 'Geist';letter-spacing:.07em;text-transform:uppercase;color:#9a9a9a;display:flex;justify-content:space-between;align-items:center}
 .pl{display:flex;flex-direction:column;gap:8px}
 .pc{display:grid;grid-template-columns:58px 1fr auto;gap:12px;align-items:center;padding:7px 10px 7px 7px;border-radius:14px;background:#F6F6F6}
@@ -92,7 +92,7 @@ h3{font:800 30px/1.1 'Archivo';letter-spacing:-.01em;margin:0}
 .pc .p{font:700 13px 'Geist';margin-top:4px}
 .pc .p small{font-weight:500;color:#8a8a8a}
 .grip{color:#b9b9b9}
-.pc.drag{background:#fff;box-shadow:0 18px 40px rgba(0,0,0,.18),0 0 0 2px #EC1515}
+.pc.drag{background:#fff;box-shadow:0 18px 40px rgba(0,0,0,.18),0 0 0 2px #F70001}
 .canvas{position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 42%,#FBFBFB 0%,#EEEEEE 62%,#E4E4E4 100%)}
 .canvas::before{content:"";position:absolute;inset:0;background-image:radial-gradient(#cfcfcf 1px,transparent 1.3px);background-size:22px 22px;opacity:.6}
 .canvas>*{position:absolute}
@@ -102,7 +102,7 @@ h3{font:800 30px/1.1 'Archivo';letter-spacing:-.01em;margin:0}
 .bb{background:#fff;border-top:1px solid #E7E7E7;display:flex;align-items:center;gap:22px;padding:0 18px;font:500 14px 'Geist';white-space:nowrap}
 .meter{display:flex;align-items:center;gap:10px;font:500 13px 'Geist';color:#555}
 .meter .bar{width:96px;height:8px;border-radius:5px;background:#EDEDED;overflow:hidden}
-.meter .bar i{display:block;height:100%;background:#121110;border-radius:5px}
+.meter .bar i{display:block;height:100%;background:#0B0B0B;border-radius:5px}
 .status{display:flex;align-items:center;gap:8px;font:600 13px 'Geist'}
 .status i{width:9px;height:9px;border-radius:50%;display:block}
 .total{margin-left:auto;text-align:right;line-height:1.15}
@@ -113,8 +113,8 @@ h3{font:800 30px/1.1 'Archivo';letter-spacing:-.01em;margin:0}
 .hint{font:400 12.5px/1.4 'Geist';color:#7c7c7c;background:#F6F6F6;border-radius:10px;padding:9px 11px}
 .pop{position:absolute;background:#fff;border-radius:18px;box-shadow:0 24px 60px rgba(0,0,0,.20),0 0 0 1px rgba(0,0,0,.04);z-index:5}
 .callout{position:absolute;z-index:6;display:flex;align-items:center;gap:10px}
-.callout .num{width:34px;height:34px;border-radius:50%;background:#EC1515;color:#fff;display:grid;place-items:center;font:700 15px 'Geist Mono';box-shadow:0 0 0 5px rgba(236,21,21,.18)}
-.callout .txt{background:#121110;color:#fff;border-radius:12px;padding:9px 13px;font:500 14px/1.35 'Geist';max-width:300px}
+.callout .num{width:34px;height:34px;border-radius:50%;background:#F70001;color:#fff;display:grid;place-items:center;font:700 15px 'Geist Mono';box-shadow:0 0 0 5px rgba(247,0,1,.18)}
+.callout .txt{background:#0B0B0B;color:#fff;border-radius:12px;padding:9px 13px;font:500 14px/1.35 'Geist';max-width:300px}
 .phone{position:absolute;width:340px;height:712px;border-radius:52px;background:#111;padding:12px;box-shadow:0 30px 70px rgba(0,0,0,.25)}
 .phone .scr{width:100%;height:100%;border-radius:41px;overflow:hidden;background:#F2F2F2;position:relative}
 .phone .notch{position:absolute;left:50%;top:10px;width:96px;height:28px;border-radius:16px;background:#111;transform:translateX(-50%);z-index:9}

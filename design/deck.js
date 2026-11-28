@@ -13,20 +13,25 @@ const SRC = 'avantagroup.uz, 28.11.2026';
 
 /* ---------------- Ma'lumot (avantagroup.uz dan) ---------------- */
 const PRODUCTS = {
-  ycb7_1p: { brand:'CNC Electric', series:'YCB7-63N', title:'YCB7-63N 1P', full:'Avtomatik o‘chirgich YCB7-63N 1P', kind:'mcb', poles:1, mod:1, img:'img/mcb1.jpg', ka:'6 kA',
+  // wmm — eni, mm: CNC kataloglaridan (Drive: tavsiflar/*.xlsx, "Ширина, мм"). DigiTOP — kartochkadagi modul soni × 18 mm (taxminiy).
+  ycb7_1p: { brand:'CNC Electric', series:'YCB7-63N', title:'YCB7-63N 1P', full:'Avtomatik o‘chirgich YCB7-63N 1P', kind:'mcb', poles:1, mod:1, wmm:17.8, wsrc:'katalog', front:'img/front/ycb7_1p.png', ratio:4.2156, img:'img/card/ycb7_1p.png', ka:'6 kA',
     variants:[['C1',16000],['C4',16000],['C6',16000],['C10',12600],['C16',12600],['C20',12600],['C25',12600],['C32',13900],['C40',13900],['C50',16400],['C63',16400],['B2',16800],['B6',16800],['B10',14400],['B16',14400],['B25',14400]] },
-  ycb7_2p: { brand:'CNC Electric', series:'YCB7-63N', title:'YCB7-63N 2P', full:'Avtomatik o‘chirgich YCB7-63N 2P', kind:'mcb', poles:2, mod:2, img:'img/mcb2.jpg', ka:'6 kA',
+  ycb7_2p: { brand:'CNC Electric', series:'YCB7-63N', title:'YCB7-63N 2P', full:'Avtomatik o‘chirgich YCB7-63N 2P', kind:'mcb', poles:2, mod:2, wmm:35.6, wsrc:'katalog', front:'img/front/ycb7_2p.png', ratio:2.1333, img:'img/card/ycb7_2p.png', ka:'6 kA',
     variants:[['C2',33600],['C4',33600],['C6',33600],['C10',25700],['C16',25700],['C25',25700],['C32',29400],['C40',28800],['C50',33600],['C63',33600]] },
-  ycb7_3p: { brand:'CNC Electric', series:'YCB7-63N', title:'YCB7-63N 3P', full:'Avtomatik o‘chirgich YCB7-63N 3P', kind:'mcb', poles:3, mod:3, img:'img/mcb3.jpg', ka:'6 kA',
+  ycb7_3p: { brand:'CNC Electric', series:'YCB7-63N', title:'YCB7-63N 3P', full:'Avtomatik o‘chirgich YCB7-63N 3P', kind:'mcb', poles:3, mod:3, wmm:53.4, wsrc:'katalog', front:'img/front/ycb7_3p.png', ratio:1.4309, img:'img/card/ycb7_3p.png', ka:'6 kA',
     variants:[['C2',51600],['C3',51600],['C4',51600],['C6',51600],['C10',41600],['C16',41600],['C20',41600],['C25',41600],['C32',41600],['C40',44200],['C50',54400],['C63',51600]] },
-  ycb7_4p: { brand:'CNC Electric', series:'YCB7-63N', title:'YCB7-63N 4P', full:'Avtomatik o‘chirgich YCB7-63N 4P', kind:'mcb', poles:4, mod:4, img:'img/mcb4.jpg', ka:'6 kA',
+  ycb7_4p: { brand:'CNC Electric', series:'YCB7-63N', title:'YCB7-63N 4P', full:'Avtomatik o‘chirgich YCB7-63N 4P', kind:'mcb', poles:4, mod:4, wmm:71.2, wsrc:'katalog', front:'img/front/ycb7_4p.png', ratio:1.0732, img:'img/card/ycb7_4p.png', ka:'6 kA',
     variants:[['C4',72000],['C10',60000],['C16',60000],['C25',60000],['C32',60000],['C40',60000],['C50',72000],['C63',72000]] },
-  ycb7le: { brand:'CNC Electric', series:'YCB7LE-63Y', title:'YCB7LE-63Y 1P+N', full:'Difavtomat YCB7LE-63Y 1P+N', kind:'rcbo', poles:1, mod:2, img:'img/rcbo.jpg', variants:[['C10',66000]] },
-  ycb9_1p: { brand:'CNC Electric', series:'YCB9-80M', title:'YCB9-80M 1P', full:'Avtomatik o‘chirgich YCB9-80M 1P', kind:'mcb', poles:1, mod:1, img:'img/ycb9.png', ka:'10 kA',
+  ycb7le: { brand:'CNC Electric', series:'YCB7LE-63Y', title:'YCB7LE-63Y 1P+N', full:'Difavtomat YCB7LE-63Y 1P+N', kind:'rcbo', poles:1, mod:2, wmm:35.4, wsrc:'katalog', front:'img/front/ycb7le.png', ratio:2.0465, img:'img/card/ycb7le.png', variants:[['C10',66000]] },
+  ych7_2p: { brand:'CNC Electric', series:'YCH7-125N', title:'YCH7-125N 2P', full:'Yuklama uzgich YCH7-125N 2P', kind:'switch', poles:2, mod:2, wmm:36, wsrc:'katalog', front:'img/front/ych7_2p.png', ratio:2.0676, img:'img/card/ych7_2p.png', variants:[['32A',null]] },
+  ycb9_1p: { brand:'CNC Electric', series:'YCB9-80M', title:'YCB9-80M 1P', full:'Avtomatik o‘chirgich YCB9-80M 1P', kind:'mcb', poles:1, mod:1, wmm:17.8, wsrc:'katalog', img:'img/ycb9.png', ka:'10 kA',
     variants:[['1A',38400],['2A',38400],['4A',38400],['6A',30000],['10A',30000],['16A',30000],['25A',30000],['32A',38400],['40A',38400],['50A',38400],['63A',38400],['80A',38400]] },
-  ps63:   { brand:'DigiTOP', series:'PS-63A', title:'PS-63A M6W', full:'Faza almashtirgich DigiTOP PS-63A M6W', kind:'ps', poles:3, mod:4, img:'img/ps63.jpg', variants:[['63A',1020000]] }
+  ps63:   { brand:'DigiTOP', series:'PS-63A', title:'PS-63A M6W', full:'Faza almashtirgich DigiTOP PS-63A M6W', kind:'ps', poles:3, mod:6, wmm:108, wsrc:'modul', front:'img/front/ps63.png', ratio:0.8153, img:'img/card/ps63.png', variants:[['63A',1020000]] },
+  vp63m2w:{ brand:'DigiTOP', series:'VP-63A', title:'VP-63A M2W', full:'Kuchlanish relesi DigiTOP VP-63A M2W', kind:'relay', poles:1, mod:2, wmm:36, wsrc:'modul', front:'img/front/vp63m2w.png', ratio:2.3912, img:'img/card/vp63m2w.png', variants:[['63A',null]] },
+  vp63m3r:{ brand:'DigiTOP', series:'VP-63A', title:'VP-63A M3R', full:'Kuchlanish relesi DigiTOP VP-63A M3R', kind:'relay', poles:1, mod:3, wmm:54, wsrc:'modul', front:'img/front/vp63m3r.png', ratio:1.641, img:'img/card/vp63m3r.png', variants:[['63A',null]] }
 };
-const minPrice = k => Math.min(...PRODUCTS[k].variants.map(v => v[1]));
+const mmf = n => String(n).replace('.', ',');
+const minPrice = k => { const ps = PRODUCTS[k].variants.map(v => v[1]).filter(v => v != null); return ps.length ? Math.min(...ps) : null; };
 const priceOf = (k, v) => { const p = PRODUCTS[k]; const f = p.variants.find(x => x[0] === v); return f ? f[1] : minPrice(k); };
 
 const PAL = [
@@ -159,18 +164,18 @@ function bracketSVG(gx, gw, H, text) {
   return s;
 }
 function strip(items, H, o = {}) {
-  const xs = []; let x = 0; items.forEach(it => { xs.push(x); x += it.mod * U; });
+  const xs = []; let x = 0; items.forEach(it => { xs.push(x); x += it.w; });
   const W = x; if (!W) return '';
   let s = '';
-  items.forEach((it, i) => { s += cellSVG(it, xs[i], it.mod * U, H, o); });
+  items.forEach((it, i) => { s += cellSVG(it, xs[i], it.w, H, o); });
   for (let i = 0; i < items.length;) {
     const rt = items[i].room; let j = i;
     while (rt && j + 1 < items.length && items[j + 1].room === rt) j++;
-    if (rt) s += bracketSVG(xs[i], xs[j] + items[j].mod * U - xs[i], H, rt);
+    if (rt) s += bracketSVG(xs[i], xs[j] + items[j].w - xs[i], H, rt);
     i = j + 1;
   }
   const roomH = clamp(H * .17, 3, 3.8);
-  items.forEach((it, i) => { if (!i) return; const same = it.room && it.room === items[i - 1].room; s += `<line x1="${xs[i]}" y1="0" x2="${xs[i]}" y2="${r2(same ? H - roomH : H)}" stroke="${CUT}" stroke-width=".2"/>`; });
+  items.forEach((it, i) => { if (!i) return; const same = it.room && it.room === items[i - 1].room; s += `<line x1="${r2(xs[i])}" y1="0" x2="${r2(xs[i])}" y2="${r2(same ? H - roomH : H)}" stroke="${CUT}" stroke-width=".2"/>`; });
   s += `<rect x="0" y="0" width="${W}" height="${H}" fill="none" stroke="${INK}" stroke-width=".25"/>`;
   return s;
 }
@@ -245,10 +250,15 @@ function psFront(it) {
   s += microText(4, 50, 3, 22) + microText(30, 50, 3, 18);
   return s;
 }
-function front(it) { return it.kind === 'rcbo' ? rcboFront(it) : it.kind === 'ps' ? psFront(it) : mcbFront(it); }
+function devH(it) { const P = PRODUCTS[it.prod]; return P.front ? it.w * P.ratio : DH; }
+function front(it) {
+  const P = PRODUCTS[it.prod];
+  if (P.front) return `<image href="${P.front}" x="0" y="0" width="${it.w}" height="${r2(it.w * P.ratio)}" preserveAspectRatio="none"/>`;
+  return it.kind === 'rcbo' ? rcboFront(it) : it.kind === 'ps' ? psFront(it) : mcbFront(it);
+}
 
 /* ---------------- Namuna loyiha: hovli uy, 3 faza ---------------- */
-function D(prod, v, code, text, room, icon, color) { const P = PRODUCTS[prod]; return { prod, v, code, text, room, icon, color, mod: P.mod, kind: P.kind, price: priceOf(prod, v) }; }
+function D(prod, v, code, text, room, icon, color) { const P = PRODUCTS[prod]; return { prod, v, code, text, room, icon, color, mod: P.mod, w: P.wmm, kind: P.kind, price: priceOf(prod, v) }; }
 const ROWS = [
   { items: [
     D('ycb7_4p','C40','QF1','Umumiy o‘chirish','','power',0),
@@ -273,7 +283,7 @@ const ROWS = [
 ];
 const ALL = ROWS.flatMap(r => r.items);
 const TOTAL = ALL.reduce((a, it) => a + it.price, 0);
-const used = r => r.items.reduce((a, it) => a + it.mod, 0);
+const used = r => Math.round(r.items.reduce((a, it) => a + it.w, 0) * 10) / 10;
 
 /* ---------------- Shchit qutisi ---------------- */
 function panelSVG(rows, o = {}) {
@@ -295,29 +305,30 @@ function panelSVG(rows, o = {}) {
     let x = x0;
     row.items.forEach((it, i) => {
       const op = it.ghost ? ' opacity=".5"' : '';
-      s += `<g transform="translate(${x},${cy - 14})" filter="url(#fDev)"${op}>${front(it)}</g>`; x += it.mod * U;
+      s += `<g transform="translate(${r2(x)},${r2(cy + CH / 2 - devH(it) / 2)})" filter="url(#fDev)"${op}>${front(it)}</g>`; x += it.w;
     });
     const u = used({ items: row.items });
-    for (let k = u; k < mods; k++) {
-      const fx = x0 + k * U;
+    const nFree = Math.floor((mods * U - u) / U + 1e-6);
+    for (let k = 0; k < nFree; k++) {
+      const fx = x0 + u + k * U;
       s += `<rect x="${fx + 1}" y="${cy + 4}" width="${U - 2}" height="${CH - 8}" rx="1.6" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width=".45" stroke-dasharray="1.6 1.2"/>`;
-      if (k === u && !o.noPlus) s += `<path d="M${fx + U / 2 - 3} ${cy + CH / 2}h6M${fx + U / 2} ${cy + CH / 2 - 3}v6" stroke="#fff" stroke-opacity=".55" stroke-width=".7" stroke-linecap="round"/>`;
+      if (k === 0 && !o.noPlus) s += `<path d="M${fx + U / 2 - 3} ${cy + CH / 2}h6M${fx + U / 2} ${cy + CH / 2 - 3}v6" stroke="#fff" stroke-opacity=".55" stroke-width=".7" stroke-linecap="round"/>`;
     }
     s += `</g>`;
     if (o.dim) s += `<rect x="${x0 - 2}" y="${cy}" width="${cw}" height="${CH}" rx="2.2" fill="#f2f2f2" opacity=".55"/>`;
-    (o.hl || []).filter(h => h.r === ri).forEach(h => { s += `<rect x="${x0 + h.m0 * U + .6}" y="${cy + 2}" width="${h.m * U - 1.2}" height="${CH - 4}" rx="2" fill="${h.c}" fill-opacity=".16" stroke="${h.c}" stroke-width="1" stroke-dasharray="${h.dash ? '2.4 1.6' : '0'}"/>`; });
+    (o.hl || []).filter(h => h.r === ri).forEach(h => { s += `<rect x="${r2(x0 + h.x + .6)}" y="${cy + 2}" width="${r2(h.w - 1.2)}" height="${CH - 4}" rx="2" fill="${h.c}" fill-opacity=".16" stroke="${h.c}" stroke-width="1" stroke-dasharray="${h.dash ? '2.4 1.6' : '0'}"/>`; });
     s += `<rect x="${x0 - 2}" y="${cy}" width="${cw}" height="4" fill="url(#gLipT)"/><rect x="${x0 - 2}" y="${cy + CH - 3}" width="${cw}" height="3" fill="url(#gLipB)"/>`;
     s += `<rect x="${x0 - 2}" y="${cy}" width="${cw}" height="${CH}" rx="2.2" fill="none" stroke="#c9ccd0" stroke-width=".6"/>`;
     if (o.labels !== false) s += `<g transform="translate(${x0},${y0})" filter="url(#fSoft)">${strip(row.items.filter(i => !i.ghost), LH, o)}</g>`;
     if (o.sel) {
-      let sx = x0; row.items.forEach((it) => { if (it.code === o.sel) s += `<rect x="${sx - 1}" y="${y0 - 1}" width="${it.mod * U + 2}" height="${cy + CH - y0 + 2}" rx="2" fill="none" stroke="#EC1515" stroke-width="1.2"/><rect x="${sx - 1}" y="${y0 - 1}" width="${it.mod * U + 2}" height="${cy + CH - y0 + 2}" rx="2" fill="none" stroke="#EC1515" stroke-opacity=".18" stroke-width="4"/>`; sx += it.mod * U; });
+      let sx = x0; row.items.forEach((it) => { if (it.code === o.sel) s += `<rect x="${r2(sx - 1)}" y="${y0 - 1}" width="${r2(it.w + 2)}" height="${cy + CH - y0 + 2}" rx="2" fill="none" stroke="#F70001" stroke-width="1.2"/><rect x="${r2(sx - 1)}" y="${y0 - 1}" width="${r2(it.w + 2)}" height="${cy + CH - y0 + 2}" rx="2" fill="none" stroke="#F70001" stroke-opacity=".18" stroke-width="4"/>`; sx += it.w; });
     }
   });
   return { s, W, H, geo, FR, SM, U };
 }
 function panelEl(rows, px, o = {}) { const p = panelSVG(rows, o); return { html: `<svg viewBox="0 0 ${p.W} ${p.H}" width="${r2(p.W * px)}" height="${r2(p.H * px)}" style="overflow:visible;display:block">${p.s}</svg>`, w: p.W * px, h: p.H * px, p }; }
-function stripEl(items, H, px, o = {}) { const W = items.reduce((a, it) => a + it.mod * U, 0); return `<svg viewBox="-.5 -.5 ${W + 1} ${H + 1}" width="${r2((W + 1) * px)}" height="${r2((H + 1) * px)}" style="display:block">${strip(items, H, o)}</svg>`; }
-function deviceEl(it, px, o = {}) { const w = it.mod * U; return `<svg viewBox="-1 -1 ${w + 2} ${DH + 2}" width="${r2((w + 2) * px)}" height="${r2((DH + 2) * px)}" style="display:block;overflow:visible"><g filter="url(#fDev)"${o.op ? ` opacity="${o.op}"` : ''}>${front(it)}</g></svg>`; }
+function stripEl(items, H, px, o = {}) { const W = items.reduce((a, it) => a + it.w, 0); return `<svg viewBox="-.5 -.5 ${W + 1} ${H + 1}" width="${r2((W + 1) * px)}" height="${r2((H + 1) * px)}" style="display:block">${strip(items, H, o)}</svg>`; }
+function deviceEl(it, px, o = {}) { const w = it.w, h = devH(it); return `<svg viewBox="-1 -1 ${w + 2} ${r2(h + 2)}" width="${r2((w + 2) * px)}" height="${r2((h + 2) * px)}" style="display:block;overflow:visible"><g filter="url(#fDev)"${o.op ? ` opacity="${o.op}"` : ''}>${front(it)}</g></svg>`; }
 
 /* ---------------- Mockup bloklari ---------------- */
 const LOGO = '<img class="logo" src="img/avanta-logo.svg" alt="Avanta">';
@@ -336,14 +347,15 @@ function browser(x, y, w, h, inner, url = 'panel.avantagroup.uz') {
 }
 function catalogPanel(o = {}) {
   const pc = (k, extra = '') => { const P = PRODUCTS[k]; const vs = P.variants.map(v => v[0]);
-    const meta = P.variants.length > 1 ? `${vs[0]}…${vs.filter(v => v.startsWith('C')).slice(-1)[0] || vs[vs.length - 1]}${P.ka ? ' · ' + P.ka : ''} · ${P.mod} mod.` : `${vs[0]} · ${P.mod} mod.`;
-    return `<div class="pc ${extra}"><img src="${P.img}" alt=""><div><div class="t">${esc(P.title)}</div><div class="m">${esc(meta)}</div><div class="p">${fmt(minPrice(k))} so‘m${P.variants.length > 1 ? ' <small>dan</small>' : ''}</div></div><span class="grip">${ic('grip', 18)}</span></div>`; };
+    const meta = P.variants.length > 1 ? `${vs[0]}…${vs.filter(v => v.startsWith('C')).slice(-1)[0] || vs[vs.length - 1]}${P.ka ? ' · ' + P.ka : ''} · ${mmf(P.wmm)} mm` : `${vs[0]} · ${mmf(P.wmm)} mm`;
+    const mp = minPrice(k);
+    return `<div class="pc ${extra}"><img src="${P.img}" alt=""><div><div class="t">${esc(P.title)}</div><div class="m">${esc(meta)}</div><div class="p">${mp == null ? '<small>narx saytdan</small>' : fmt(mp) + ' so‘m' + (P.variants.length > 1 ? ' <small>dan</small>' : '')}</div></div><span class="grip">${ic('grip', 18)}</span></div>`; };
   return `<div class="panel-l">
     <div class="search">${ic('search', 18)} Model yoki nom: YCB7, rele…</div>
     <div class="brands"><div class="brand on"><img src="img/logo-cnc.png" alt="CNC Electric"></div><div class="brand"><img src="img/logo-upower.png" alt="Upower"></div><div class="brand"><img src="img/logo-digitop.png" alt="DigiTOP"></div></div>
     <div class="cats"><span class="chip on">Avtomatlar</span><span class="chip">Difavtomat</span><span class="chip">Rele</span><span class="chip">Faza</span><span class="chip">Boshqa</span></div>
     <div class="sect"><span>CNC Electric · modulli</span><span style="letter-spacing:0;text-transform:none;font-weight:500">86 ta</span></div>
-    <div class="pl">${pc('ycb7_1p', o.dragFirst ? 'drag' : '')}${pc('ycb7_2p')}${pc('ycb7_3p')}${pc('ycb7_4p')}${pc('ycb7le')}${o.short ? '' : pc('ycb9_1p')}</div>
+    <div class="pl">${pc('ycb7_1p', o.dragFirst ? 'drag' : '')}${pc('ycb7_2p')}${pc('ycb7_3p')}${pc('ycb7_4p')}${pc('ycb7le')}${o.short ? '' : pc('ych7_2p')}</div>
   </div>`;
 }
 
@@ -357,8 +369,10 @@ const SLIDES = [];
 /* 1. Muqova */
 SLIDES.push(() => {
   const pe = panelEl(ROWS, 2.55, { sel: null });
-  return `<section class="slide dark" style="background:radial-gradient(circle at 74% 56%,rgba(236,21,21,.62) 0%,rgba(150,10,10,.35) 28%,rgba(14,13,12,0) 58%),#0E0D0C">
-    <div class="abs" style="left:1010px;top:780px;width:880px;height:170px;border-radius:50%;background:radial-gradient(ellipse at center,rgba(255,255,255,.22),rgba(255,255,255,0) 70%)"></div>
+  const stripes = (() => { let d = ''; const cx = 980, cy = 1560; for (let k = 0; k < 9; k++) { const r = 1240 - k * 74, w = 52 - k * 2.2; d += `<circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="#F70001" stroke-width="${w}"/>`; } return `<svg class="abs" style="left:0;top:0" width="1920" height="1080" viewBox="0 0 1920 1080"><defs><clipPath id="cvClip"><rect x="980" y="0" width="940" height="1080"/></clipPath></defs><g clip-path="url(#cvClip)">${d}</g></svg>`; })();
+  return `<section class="slide dark" style="background:#0B0B0B">
+    ${stripes}
+    <div class="abs" style="left:1010px;top:800px;width:880px;height:150px;border-radius:50%;background:radial-gradient(ellipse at center,rgba(0,0,0,.55),rgba(0,0,0,0) 70%)"></div>
     <div class="abs" style="left:80px;top:72px"><img src="img/avanta-logo-white.svg" style="height:26px" alt="Avanta"></div>
     <div class="abs" style="left:80px;top:250px;width:860px">
       <div class="kick" style="color:#ff6b6b">Dizayn konsepti · avantagroup.uz uchun</div>
@@ -367,7 +381,7 @@ SLIDES.push(() => {
       <div style="display:flex;gap:12px;margin-top:40px"><span class="tag dk" style="background:rgba(255,255,255,.1);color:#fff;height:38px;padding:0 16px;font-size:15px">1 · Yig‘ish</span><span class="tag dk" style="background:rgba(255,255,255,.1);color:#fff;height:38px;padding:0 16px;font-size:15px">2 · Markirovka</span><span class="tag dk" style="background:rgba(255,255,255,.1);color:#fff;height:38px;padding:0 16px;font-size:15px">3 · PDF va buyurtma</span></div>
     </div>
     <div class="abs" style="left:${Math.round(1440 - pe.w / 2)}px;top:${Math.round(520 - pe.h / 2)}px">${pe.html}</div>
-    <div class="abs note" style="left:80px;bottom:78px;color:rgba(255,255,255,.45);max-width:820px">“Shchit konstruktori” — ishchi nom. Domen (masalan, panel.avantagroup.uz) hali tanlanmagan. Mahsulot nomlari va narxlari avantagroup.uz saytidan, 28.11.2026.</div>
+    <div class="abs note" style="left:80px;bottom:78px;color:rgba(255,255,255,.45);max-width:820px">“Shchit konstruktori” — ishchi nom. Domen (masalan, panel.avantagroup.uz) hali tanlanmagan. Qurilma rasmlari va eni — Drive’dagi CNC/DigiTOP katalogidan, narxlar — avantagroup.uz, 28.11.2026.</div>
     ${foot(true)}</section>`;
 });
 
@@ -376,11 +390,11 @@ SLIDES.push(() => {
   const row = ROWS[0].items.slice(2, 7);
   const mini = panelEl([{ items: ROWS[0].items.slice(2, 8) }], 1.62, { mods: 8, noPlus: true });
   const card = (n, t, d, vis) => `<div class="card" style="position:relative;padding:40px;display:flex;flex-direction:column;gap:14px;height:640px">
-      <div style="display:flex;align-items:center;gap:14px"><span class="mono" style="width:46px;height:46px;border-radius:14px;background:#121110;color:#fff;display:grid;place-items:center;font-weight:700;font-size:20px">${n}</span><h3 style="font-size:38px">${t}</h3></div>
+      <div style="display:flex;align-items:center;gap:14px"><span class="mono" style="width:46px;height:46px;border-radius:14px;background:#0B0B0B;color:#fff;display:grid;place-items:center;font-weight:700;font-size:20px">${n}</span><h3 style="font-size:38px">${t}</h3></div>
       <p class="lead" style="font-size:20px;margin:4px 0 0">${d}</p>
       <div style="margin-top:auto;height:400px;border-radius:20px;background:#F4F4F4;position:relative;overflow:hidden">${vis}</div></div>`;
   const v1 = `<div class="abs" style="left:50%;top:150px;transform:translateX(-50%)">${mini.html}</div><div class="abs" style="left:${Math.round(mini.w * 0)}px"></div>
-     <div class="pc drag abs" style="left:40px;top:34px;width:300px;transform:rotate(-3deg)"><img src="img/mcb1.jpg" alt=""><div><div class="t">YCB7-63N 1P</div><div class="m">C16 · 6 kA · 1 mod.</div><div class="p">12 600 so‘m</div></div><span class="grip">${ic('grip', 18)}</span></div>`;
+     <div class="pc drag abs" style="left:40px;top:34px;width:300px;transform:rotate(-3deg)"><img src="img/card/ycb7_1p.png" alt=""><div><div class="t">YCB7-63N 1P</div><div class="m">C16 · 6 kA · 17,8 mm</div><div class="p">12 600 so‘m</div></div><span class="grip">${ic('grip', 18)}</span></div>`;
   const v2 = `<div class="abs" style="left:50%;top:50%;transform:translate(-50%,-50%)">${stripEl(row, 22, 5.2)}</div>`;
   const v3 = `<div class="abs" style="left:30px;top:40px;width:210px;height:300px;background:#fff;border-radius:6px;box-shadow:0 10px 30px rgba(0,0,0,.12);padding:14px;overflow:hidden">
       <div style="font:800 12px Archivo">Hovli uy · 3 faza</div><div style="font:500 9px Geist;color:#888;margin-top:3px">Masshtab 1:1 · varaq 1/1</div>
@@ -399,10 +413,10 @@ SLIDES.push(() => {
 
 /* 3. Kim uchun */
 SLIDES.push(() => {
-  const pc = (icn, who, role, gets, lines, accent) => `<div class="card" style="padding:40px;display:flex;flex-direction:column;gap:18px;${accent ? 'background:#121110;color:#fff' : ''}">
-      <div style="display:flex;align-items:center;gap:16px"><span style="width:60px;height:60px;border-radius:18px;display:grid;place-items:center;background:${accent ? '#EC1515' : '#F2F2F2'};color:${accent ? '#fff' : '#121110'}">${ic(icn, 30)}</span><div><h3 style="font-size:34px">${who}</h3><div style="font:500 16px Geist;color:${accent ? 'rgba(255,255,255,.6)' : '#8a8a8a'};margin-top:4px">${role}</div></div></div>
+  const pc = (icn, who, role, gets, lines, accent) => `<div class="card" style="padding:40px;display:flex;flex-direction:column;gap:18px;${accent ? 'background:#0B0B0B;color:#fff' : ''}">
+      <div style="display:flex;align-items:center;gap:16px"><span style="width:60px;height:60px;border-radius:18px;display:grid;place-items:center;background:${accent ? '#F70001' : '#F2F2F2'};color:${accent ? '#fff' : '#0B0B0B'}">${ic(icn, 30)}</span><div><h3 style="font-size:34px">${who}</h3><div style="font:500 16px Geist;color:${accent ? 'rgba(255,255,255,.6)' : '#8a8a8a'};margin-top:4px">${role}</div></div></div>
       <div style="font:700 22px/1.35 Geist">${gets}</div>
-      <ul style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:12px">${lines.map(l => `<li style="display:flex;gap:12px;font:400 18px/1.4 Geist;color:${accent ? 'rgba(255,255,255,.78)' : '#4a4a4a'}"><span style="color:#EC1515;margin-top:2px">${ic('check', 20, 2.4)}</span>${l}</li>`).join('')}</ul></div>`;
+      <ul style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:12px">${lines.map(l => `<li style="display:flex;gap:12px;font:400 18px/1.4 Geist;color:${accent ? 'rgba(255,255,255,.78)' : '#4a4a4a'}"><span style="color:#F70001;margin-top:2px">${ic('check', 20, 2.4)}</span>${l}</li>`).join('')}</ul></div>`;
   return `<section class="slide">${head(2, 'Kim uchun', 'Asosiy foydalanuvchi — elektrik', 'Uy egasi va diler ham shu loyihadan foyda oladi: biri ssilka orqali shchitini ko‘radi, ikkinchisi ro‘yxat bo‘yicha sotadi.')}
     <div class="abs" style="left:80px;right:80px;top:330px;display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:28px">
       ${pc('bolt2', 'Elektrik', 'asosiy foydalanuvchi', 'Mijozga toza, tushunarli shchit topshiradi', ['Shchitni ekranda yig‘adi, qurilma qutbi va joyi o‘zi hisoblanadi', 'Yorliqlarni qo‘lda yozmaydi: 1:1 PDF chiqadi', 'Qurilmalar ro‘yxati narxi bilan tayyor', 'Loyihani ssilka bilan mijozga yuboradi'], true)}
@@ -426,15 +440,15 @@ SLIDES.push(() => {
     ['Buyurtma va ulashish', 'Savatga o‘tkazadi yoki ssilka yuboradi', 'avantagroup.uz savati, uy egasi sahifasi', 'cart']
   ];
   const X0 = 80, W = 1760, n = steps.length, cw = W / n;
-  let h = `<div class="abs" style="left:${X0}px;top:376px;width:${W}px;height:4px;background:linear-gradient(90deg,#121110,#EC1515)"></div>`;
+  let h = `<div class="abs" style="left:${X0}px;top:376px;width:${W}px;height:4px;background:linear-gradient(90deg,#0B0B0B,#F70001)"></div>`;
   steps.forEach((s, i) => {
     const x = X0 + i * cw;
     h += `<div class="abs" style="left:${x}px;top:340px;width:${cw - 24}px">
-      <div style="width:76px;height:76px;border-radius:24px;background:${i === n - 1 ? '#EC1515' : '#121110'};color:#fff;display:grid;place-items:center;box-shadow:0 0 0 10px #F2F2F2">${ic(s[3], 34)}</div>
+      <div style="width:76px;height:76px;border-radius:24px;background:${i === n - 1 ? '#F70001' : '#0B0B0B'};color:#fff;display:grid;place-items:center;box-shadow:0 0 0 10px #F2F2F2">${ic(s[3], 34)}</div>
       <div class="mono" style="font-size:15px;color:#9a9a9a;margin-top:30px">${String(i + 1).padStart(2, '0')}</div>
       <h3 style="font-size:28px;margin-top:6px">${s[0]}</h3></div>`;
     h += `<div class="abs card" style="left:${x}px;top:590px;width:${cw - 24}px;height:170px;padding:22px 22px"><div class="fl">Foydalanuvchi</div><div style="font:500 19px/1.4 Geist">${s[1]}</div></div>`;
-    h += `<div class="abs" style="left:${x}px;top:780px;width:${cw - 24}px;height:170px;padding:22px 22px;border-radius:26px;background:#121110;color:#fff"><div class="fl" style="color:#ff7a7a">Konstruktor o‘zi</div><div style="font:500 19px/1.4 Geist;color:rgba(255,255,255,.85)">${s[2]}</div></div>`;
+    h += `<div class="abs" style="left:${x}px;top:780px;width:${cw - 24}px;height:170px;padding:22px 22px;border-radius:26px;background:#0B0B0B;color:#fff"><div class="fl" style="color:#ff7a7a">Konstruktor o‘zi</div><div style="font:500 19px/1.4 Geist;color:rgba(255,255,255,.85)">${s[2]}</div></div>`;
   });
   return `<section class="slide">${head(3, 'Foydalanuvchi yo‘li', 'Oltita qadam, bitta loyiha ma’lumoti', 'Shchit bir marta yig‘iladi. Yorliq, legenda, ro‘yxat va ssilka — shu ma’lumotning turli ko‘rinishi.')}${h}${foot()}</section>`;
 });
@@ -452,7 +466,7 @@ SLIDES.push(() => {
     <div style="height:64px;background:#fff;display:flex;align-items:center;gap:22px;padding:0 32px;border-bottom:1px solid #E7E7E7">${LOGO.replace('class="logo"', 'style="height:18px"')}<span class="sep"></span><span style="font:800 19px Archivo">Shchit konstruktori</span>
       <span style="margin-left:24px;font:500 15px Geist;color:#555">Qanday ishlaydi</span><span style="font:500 15px Geist;color:#555">Mening loyihalarim</span><span style="font:500 15px Geist;color:#555">Katalog ↗</span>
       <span class="chip out" style="margin-left:auto;height:40px;border-radius:12px">UZ <span style="color:#bbb">/</span> RU</span></div>
-    <div style="margin:20px 32px 0;height:392px;border-radius:28px;background:radial-gradient(circle at 76% 58%,rgba(236,21,21,.55),rgba(14,13,12,0) 55%),#121110;position:relative;overflow:hidden;color:#fff">
+    <div style="margin:20px 32px 0;height:392px;border-radius:28px;background:radial-gradient(circle at 76% 58%,rgba(247,0,1,.55),rgba(14,13,12,0) 55%),#0B0B0B;position:relative;overflow:hidden;color:#fff">
       <div style="position:absolute;left:52px;top:44px;width:640px">
         <span class="tag" style="background:#FE9900;color:#fff;height:30px">Bepul · ro‘yxatdan o‘tmasdan</span>
         <div style="font:850 56px/1 Archivo;letter-spacing:-.02em;margin-top:20px">Shchitingizni<br>yig‘ing</div>
@@ -480,26 +494,27 @@ SLIDES.push(() => {
   const pe = panelEl(ROWS, 2.72, { sel: 'QF5' });
   const sel = ROWS[0].items[5], P = PRODUCTS[sel.prod];
   const insp = `<div class="panel-r">
-    <div style="display:flex;gap:14px;align-items:center"><img src="${P.img}" style="width:84px;height:84px;object-fit:contain;border-radius:14px;background:#F6F6F6"><div><div style="font:600 12px Geist;color:#EC1515">CNC Electric · QF5</div><div style="font:800 19px/1.15 Archivo;margin-top:4px">YCB7-63N 1P C16A 6kA</div><div style="font:700 16px Geist;margin-top:6px">12 600 so‘m <span style="font:500 12px Geist;color:#8a8a8a">· saytdan</span></div></div></div>
+    <div style="display:flex;gap:14px;align-items:center"><img src="${P.img}" style="width:84px;height:84px;object-fit:contain;border-radius:14px;background:#F6F6F6"><div><div style="font:600 12px Geist;color:#F70001">CNC Electric · QF5</div><div style="font:800 19px/1.15 Archivo;margin-top:4px">YCB7-63N 1P C16A 6kA</div><div style="font:700 16px Geist;margin-top:6px">12 600 so‘m <span style="font:500 12px Geist;color:#8a8a8a">· saytdan</span></div><div style="font:500 12px Geist;color:#1FA34A;margin-top:4px">${ic('check', 12, 2.6)} Eni 17,8 mm · katalog</div></div></div>
     <div><div class="fl">Nominal · mavjud variantlar</div><div style="display:flex;flex-wrap:wrap;gap:6px">${['C6','C10','C16','C20','C25','C32','C40','C50','C63'].map(v => `<span class="chip ${v === 'C16' ? 'sel' : ''}" style="height:30px;padding:0 10px">${v}</span>`).join('')}</div>
       <div class="hint" style="margin-top:10px">Nominalni elektrik tanlaydi. Qoidalar jadvali ulangach, tanlov tekshiriladi va asosi ko‘rsatiladi.</div></div>
     <div><div class="fl">Yorliq</div><div style="display:flex;gap:12px;align-items:center"><div style="padding:10px;background:#F6F6F6;border-radius:12px">${stripEl([sel], 20, 4.6)}</div>
       <div style="display:flex;flex-direction:column;gap:8px;flex:1"><div class="field">${ic('socket', 18)} Rozetkalar</div><div class="field">${ic('home', 18)} Mehmonxona</div></div></div></div>
-    <div><div class="fl">Guruh rangi</div><div style="display:flex;gap:7px">${PAL.map((c, i) => `<span style="width:30px;height:30px;border-radius:9px;background:${c.h};box-shadow:${i === 6 ? '0 0 0 2px #fff,0 0 0 4px #121110' : 'inset 0 0 0 1px rgba(0,0,0,.1)'}"></span>`).join('')}</div></div>
+    <div><div class="fl">Guruh rangi</div><div style="display:flex;gap:7px">${PAL.map((c, i) => `<span style="width:30px;height:30px;border-radius:9px;background:${c.h};box-shadow:${i === 6 ? '0 0 0 2px #fff,0 0 0 4px #0B0B0B' : 'inset 0 0 0 1px rgba(0,0,0,.1)'}"></span>`).join('')}</div></div>
     <div style="display:flex;gap:8px;margin-top:auto"><span class="btn lt" style="flex:1;justify-content:center">${ic('copy', 16)} Nusxa</span><span class="btn lt" style="flex:1;justify-content:center">${ic('left', 16)}${ic('right', 16)}</span><span class="btn lt" style="color:#C40F0F">${ic('trash', 16)}</span></div>
-    <a style="font:600 13px Geist;color:#121110;display:flex;align-items:center;gap:6px;justify-content:center">Saytda ko‘rish ${ic('ext', 15)}</a></div>`;
+    <a style="font:600 13px Geist;color:#0B0B0B;display:flex;align-items:center;gap:6px;justify-content:center">Saytda ko‘rish ${ic('ext', 15)}</a></div>`;
   const canvas = `<div class="canvas">
      <div class="ctools"><span class="tool">${ic('minus', 16)}<span class="mono">100%</span>${ic('plus', 16)}</span><span class="tool">${ic('eye', 17)} Qopqoq</span><span class="tool">Qator qo‘shish ${ic('plus', 15)}</span></div>
      <div style="right:16px;top:16px;z-index:3" class="tool"><span style="width:9px;height:9px;border-radius:50%;background:#1FA34A;display:block"></span>Xato yo‘q · 1 eslatma</div>
      <div style="left:${Math.round(cw / 2 - pe.w / 2)}px;top:${Math.round((Hh - 40 - 62 - 58) / 2 - pe.h / 2 + 20)}px">${pe.html}</div>
      <div style="left:50%;bottom:16px;transform:translateX(-50%)" class="tool">Qurilmani katalogdan sudrang yoki <b style="margin:0 4px">+</b> ni bosing</div>
     </div>`;
-  const bb = `<div class="bb"><div class="meter">1-qator <span class="bar"><i style="width:${used(ROWS[0]) / 18 * 100}%"></i></span> <span class="mono">${used(ROWS[0])}/18</span></div><div class="meter">2-qator <span class="bar"><i style="width:${used(ROWS[1]) / 18 * 100}%"></i></span> <span class="mono">${used(ROWS[1])}/18</span></div>
+  const bb = `<div class="bb"><div class="meter">1-qator <span class="bar"><i style="width:${used(ROWS[0]) / 324 * 100}%"></i></span> <span class="mono">${mmf(used(ROWS[0]))} / 324 mm</span></div><div class="meter">2-qator <span class="bar"><i style="width:${used(ROWS[1]) / 324 * 100}%"></i></span> <span class="mono">${mmf(used(ROWS[1]))} / 324 mm</span></div>
     <span class="sep"></span><span class="status"><i style="background:#1FA34A"></i>16 ta qurilma</span>
     <div class="total"><b>${fmt(TOTAL)} so‘m</b><small>Narxlar avantagroup.uz dan · 28.11.2026</small></div><span class="btn blk">${ic('cart', 17)} Savatga ${ar()}</span></div>`;
   const inner = `<div class="app">${topbar(1)}<div class="mid" style="grid-template-columns:320px 1fr 350px">${catalogPanel()}${canvas}${insp}</div>${bb}</div>`;
   return `<section class="slide" style="background:#E9E9E9">
     <div class="sh" style="top:40px"><div class="kick"><b>05</b>Konstruktor · Yig‘ish rejimi</div><h2 style="font-size:44px;margin-top:12px">Shchit ko‘z oldida: qopqoq, qatorlar, haqiqiy qurilmalar</h2></div>
+    <div class="abs note" style="right:80px;top:96px;max-width:520px;text-align:right">Qurilma rasmlari — Drive’dagi seriya rasmlari. Rasmdagi nominal yozuvi (C16, C32…) tanlangan variantdan farq qilishi mumkin.</div>
     ${browser(X, Y, W, Hh, inner)}${foot()}</section>`;
 });
 
