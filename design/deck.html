@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<title>Shchit konstruktori — dizayn konsepti</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@500;600;700&display=block">
+<style>
+@page{size:1920px 1080px;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:#c9c9c9}
+body{font-family:'Geist',system-ui,sans-serif;color:#121110;-webkit-font-smoothing:antialiased;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+#gdefs{position:absolute;width:0;height:0;overflow:hidden}
+.slide{width:1920px;height:1080px;position:relative;overflow:hidden;background:#F2F2F2;break-after:page;page-break-after:always}
+.slide.dark{background:#0E0D0C;color:#fff}
+.sh{position:absolute;left:80px;top:60px;right:80px}
+.kick{font:600 17px/1 'Geist';letter-spacing:.09em;text-transform:uppercase;color:#EC1515;display:flex;align-items:center;gap:12px}
+.kick b{display:inline-grid;place-items:center;min-width:36px;height:26px;padding:0 8px;border-radius:8px;background:#EC1515;color:#fff;font:700 14px 'Geist Mono';letter-spacing:0}
+h1{font:850 132px/.92 'Archivo';letter-spacing:-.025em;margin:0}
+h2{font:800 54px/1.05 'Archivo';letter-spacing:-.018em;margin:16px 0 0;text-wrap:balance}
+h3{font:800 30px/1.1 'Archivo';letter-spacing:-.01em;margin:0}
+.lead{font:400 23px/1.45 'Geist';color:#4a4a4a;margin:16px 0 0;max-width:1180px}
+.dark .lead{color:rgba(255,255,255,.72)}
+.sf{position:absolute;left:80px;right:80px;bottom:28px;display:flex;align-items:center;gap:16px;font:500 14px 'Geist';color:#8d8d8d}
+.sf img{height:13px}
+.sf .pg{margin-left:auto;font-family:'Geist Mono';color:#9a9a9a}
+.dark .sf{color:rgba(255,255,255,.45)}
+.card{background:#fff;border-radius:26px}
+.note{font:400 15px/1.45 'Geist';color:#7c7c7c}
+.tag{display:inline-flex;align-items:center;gap:6px;height:28px;padding:0 12px;border-radius:999px;font:600 13px 'Geist';background:#fff;color:#121110}
+.tag.red{background:#FFE9E5;color:#C40F0F}
+.tag.dk{background:#121110;color:#fff}
+.tag.warn{background:#FFF3D6;color:#8A5A00}
+.tag.ok{background:#E3F6E9;color:#13723A}
+.mono{font-family:'Geist Mono'}
+.abs{position:absolute}
+
+/* ---------- mockup chrome ---------- */
+.browser{position:absolute;background:#fff;border-radius:18px;box-shadow:0 34px 90px rgba(40,10,10,.20),0 6px 18px rgba(0,0,0,.08);overflow:hidden}
+.bbar{height:40px;background:#E9E9E9;display:flex;align-items:center;gap:8px;padding:0 16px}
+.bbar i{width:12px;height:12px;border-radius:50%;background:#cfcfcf;display:block}
+.bbar i:nth-child(1){background:#ff6159}.bbar i:nth-child(2){background:#ffbd2e}.bbar i:nth-child(3){background:#28c941}
+.url{margin-left:26px;height:26px;border-radius:8px;background:#fff;padding:0 14px;display:flex;align-items:center;gap:8px;font:500 13px 'Geist';color:#555;min-width:440px}
+.url svg{color:#1a9b4b}
+.app{display:grid;grid-template-rows:62px 1fr 58px;height:calc(100% - 40px);background:#F2F2F2}
+.app.nobb{grid-template-rows:62px 1fr}
+.tb{display:flex;align-items:center;gap:16px;padding:0 18px;background:#fff;border-bottom:1px solid #E7E7E7;min-width:0}
+.tb .logo{height:15px;display:block}
+.tb .pname{font:800 18px 'Archivo';white-space:nowrap}
+.sep{width:1px;height:26px;background:#e3e3e3;flex:none}
+.proj{font:500 14px 'Geist';color:#555;display:flex;gap:8px;align-items:center;white-space:nowrap}
+.proj .dot{width:7px;height:7px;border-radius:50%;background:#1FA34A}
+.modes{margin:0 auto;display:flex;background:#F2F2F2;border-radius:14px;padding:4px;gap:4px}
+.modes span{display:flex;align-items:center;gap:9px;height:40px;padding:0 16px 0 10px;border-radius:11px;font:600 14px 'Geist';color:#555;white-space:nowrap}
+.modes span b{width:22px;height:22px;border-radius:7px;display:grid;place-items:center;background:#e0e0e0;font:700 12px 'Geist Mono';color:#555}
+.modes span.on{background:#121110;color:#fff}
+.modes span.on b{background:#EC1515;color:#fff}
+.modes span.done b{background:#1FA34A;color:#fff}
+.btn{display:inline-flex;align-items:center;gap:12px;height:42px;padding:0 6px 0 18px;border-radius:12px;font:600 14px 'Geist';border:0;white-space:nowrap}
+.btn.red{background:#EC1515;color:#fff}
+.btn.blk{background:#121110;color:#fff}
+.btn.lt{background:#F2F2F2;color:#121110;padding:0 16px}
+.btn.wh{background:#fff;color:#121110;padding:0 16px;box-shadow:inset 0 0 0 1.5px #E3E3E3}
+.btn .ar{width:30px;height:30px;border-radius:8px;display:grid;place-items:center;background:#fff}
+.btn.red .ar{color:#EC1515}.btn.blk .ar{color:#121110}
+.btn.lg{height:56px;font-size:17px;border-radius:15px;padding-left:24px}
+.btn.lg .ar{width:42px;height:42px;border-radius:11px}
+.ibtn{width:40px;height:40px;border-radius:12px;background:#F2F2F2;display:grid;place-items:center;color:#333;flex:none}
+.mid{display:grid;min-height:0}
+.panel-l{background:#fff;border-right:1px solid #E7E7E7;padding:16px;display:flex;flex-direction:column;gap:12px;overflow:hidden;min-height:0}
+.panel-r{background:#fff;border-left:1px solid #E7E7E7;padding:18px;display:flex;flex-direction:column;gap:14px;overflow:hidden;min-height:0}
+.panel-r>*,.panel-l>*{flex-shrink:0}
+.search{height:42px;border-radius:12px;background:#F2F2F2;display:flex;align-items:center;gap:10px;padding:0 14px;font:400 14px 'Geist';color:#8a8a8a;flex:none}
+.brands{display:flex;gap:8px;flex:none}
+.brand{height:40px;flex:1;border-radius:12px;border:1.5px solid #E7E7E7;display:grid;place-items:center;background:#fff;position:relative}
+.brand img{max-height:17px;max-width:76%;display:block}
+.brand.on{border-color:#121110}
+.brand em{position:absolute;top:-7px;right:-5px;font:700 10px 'Geist Mono';font-style:normal;background:#121110;color:#fff;border-radius:6px;padding:1px 5px}
+.cats{display:flex;gap:6px;flex-wrap:wrap;flex:none}
+.chip{height:32px;padding:0 12px;border-radius:10px;background:#F2F2F2;font:600 13px 'Geist';display:inline-flex;align-items:center;gap:6px;color:#333;white-space:nowrap}
+.chip.on{background:#121110;color:#fff}
+.chip.red{background:#FFE9E5;color:#C40F0F}
+.chip.out{background:#fff;box-shadow:inset 0 0 0 1.5px #E3E3E3}
+.chip.sel{background:#fff;color:#121110;box-shadow:inset 0 0 0 2px #EC1515}
+.sect{font:600 12px 'Geist';letter-spacing:.07em;text-transform:uppercase;color:#9a9a9a;display:flex;justify-content:space-between;align-items:center}
+.pl{display:flex;flex-direction:column;gap:8px}
+.pc{display:grid;grid-template-columns:58px 1fr auto;gap:12px;align-items:center;padding:7px 10px 7px 7px;border-radius:14px;background:#F6F6F6}
+.pc img{width:58px;height:58px;border-radius:10px;background:#fff;object-fit:contain;display:block}
+.pc .t{font:700 14px/1.2 'Geist'}
+.pc .m{font:400 12px/1.3 'Geist';color:#7c7c7c;margin-top:2px}
+.pc .p{font:700 13px 'Geist';margin-top:4px}
+.pc .p small{font-weight:500;color:#8a8a8a}
+.grip{color:#b9b9b9}
+.pc.drag{background:#fff;box-shadow:0 18px 40px rgba(0,0,0,.18),0 0 0 2px #EC1515}
+.canvas{position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 42%,#FBFBFB 0%,#EEEEEE 62%,#E4E4E4 100%)}
+.canvas::before{content:"";position:absolute;inset:0;background-image:radial-gradient(#cfcfcf 1px,transparent 1.3px);background-size:22px 22px;opacity:.6}
+.canvas>*{position:absolute}
+.ctools{left:16px;top:16px;display:flex;gap:8px;z-index:3}
+.tool{height:38px;border-radius:12px;background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.07);display:flex;align-items:center;gap:8px;padding:0 12px;font:600 13px 'Geist';color:#333;white-space:nowrap}
+.tool .mono{font-size:12px;color:#666}
+.bb{background:#fff;border-top:1px solid #E7E7E7;display:flex;align-items:center;gap:22px;padding:0 18px;font:500 14px 'Geist';white-space:nowrap}
+.meter{display:flex;align-items:center;gap:10px;font:500 13px 'Geist';color:#555}
+.meter .bar{width:96px;height:8px;border-radius:5px;background:#EDEDED;overflow:hidden}
+.meter .bar i{display:block;height:100%;background:#121110;border-radius:5px}
+.status{display:flex;align-items:center;gap:8px;font:600 13px 'Geist'}
+.status i{width:9px;height:9px;border-radius:50%;display:block}
+.total{margin-left:auto;text-align:right;line-height:1.15}
+.total b{font:800 20px 'Archivo'}
+.total small{display:block;font:500 11.5px 'Geist';color:#8a8a8a}
+.fl{font:600 11.5px 'Geist';letter-spacing:.07em;text-transform:uppercase;color:#9a9a9a;margin-bottom:8px}
+.field{height:40px;border-radius:11px;background:#F2F2F2;display:flex;align-items:center;padding:0 12px;font:500 14px 'Geist';gap:8px}
+.hint{font:400 12.5px/1.4 'Geist';color:#7c7c7c;background:#F6F6F6;border-radius:10px;padding:9px 11px}
+.pop{position:absolute;background:#fff;border-radius:18px;box-shadow:0 24px 60px rgba(0,0,0,.20),0 0 0 1px rgba(0,0,0,.04);z-index:5}
+.callout{position:absolute;z-index:6;display:flex;align-items:center;gap:10px}
+.callout .num{width:34px;height:34px;border-radius:50%;background:#EC1515;color:#fff;display:grid;place-items:center;font:700 15px 'Geist Mono';box-shadow:0 0 0 5px rgba(236,21,21,.18)}
+.callout .txt{background:#121110;color:#fff;border-radius:12px;padding:9px 13px;font:500 14px/1.35 'Geist';max-width:300px}
+.phone{position:absolute;width:340px;height:712px;border-radius:52px;background:#111;padding:12px;box-shadow:0 30px 70px rgba(0,0,0,.25)}
+.phone .scr{width:100%;height:100%;border-radius:41px;overflow:hidden;background:#F2F2F2;position:relative}
+.phone .notch{position:absolute;left:50%;top:10px;width:96px;height:28px;border-radius:16px;background:#111;transform:translateX(-50%);z-index:9}
+.sb{height:44px;display:flex;align-items:flex-end;justify-content:space-between;padding:0 26px 6px;font:600 13px 'Geist'}
+</style>
+</head>
+<body>
+<svg id="gdefs" aria-hidden="true">
+<defs>
+  <linearGradient id="gBody" x1="0" x2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".82" stop-color="#f5f6f7"/><stop offset="1" stop-color="#e3e6e9"/></linearGradient>
+  <linearGradient id="gFace" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f6f7f8"/></linearGradient>
+  <linearGradient id="gTerm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6f7f8"/><stop offset="1" stop-color="#e7e9ec"/></linearGradient>
+  <linearGradient id="gRed" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F0333A"/><stop offset="1" stop-color="#C9121B"/></linearGradient>
+  <linearGradient id="gCap" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF5157"/><stop offset=".45" stop-color="#E8212A"/><stop offset="1" stop-color="#B30E15"/></linearGradient>
+  <radialGradient id="gScrew" cx=".35" cy=".32" r=".85"><stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#d3d7db"/><stop offset="1" stop-color="#8b929a"/></radialGradient>
+  <radialGradient id="gBrass" cx=".35" cy=".32" r=".85"><stop offset="0" stop-color="#f7e9d4"/><stop offset=".6" stop-color="#c49a6c"/><stop offset="1" stop-color="#7d5c3a"/></radialGradient>
+  <linearGradient id="gRail" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3e6ea"/><stop offset=".45" stop-color="#b4bbc3"/><stop offset="1" stop-color="#d5d9de"/></linearGradient>
+  <linearGradient id="gFrame" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e8e9eb"/></linearGradient>
+  <linearGradient id="gCover" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fdfdfd"/><stop offset="1" stop-color="#f3f4f5"/></linearGradient>
+  <linearGradient id="gCut" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b1e22"/><stop offset="1" stop-color="#363b42"/></linearGradient>
+  <linearGradient id="gLipT" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".5"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient>
+  <linearGradient id="gLipB" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#000" stop-opacity=".35"/><stop offset="1" stop-color="#000" stop-opacity="0"/></linearGradient>
+  <linearGradient id="gGrayBody" x1="0" x2="1"><stop offset="0" stop-color="#f3f4f5"/><stop offset=".85" stop-color="#e9ebed"/><stop offset="1" stop-color="#d7dadd"/></linearGradient>
+  <filter id="fBlur" x="-20%" y="-20%" width="140%" height="160%"><feGaussianBlur stdDeviation="5"/></filter>
+  <filter id="fDev" x="-8%" y="-4%" width="116%" height="112%"><feDropShadow dx=".5" dy=".9" stdDeviation=".7" flood-color="#000" flood-opacity=".45"/></filter>
+  <filter id="fSoft" x="-10%" y="-10%" width="120%" height="140%"><feDropShadow dx="0" dy="1.2" stdDeviation="1.4" flood-color="#000" flood-opacity=".18"/></filter>
+</defs>
+</svg>
+<main id="deck"></main>
+<script src="deck.js"></script>
+<script src="deck2.js"></script>
+</body>
+</html>

@@ -4,7 +4,7 @@ Bu fayl har bir sessiya boshida o'qiladi. Unda loyihaning maqsadi, qabul qilinga
 qarorlar va ishlash qoidalari turadi. Qaror o'zgarsa, avval shu fayl yangilanadi,
 keyin kod.
 
-Oxirgi yangilanish: 2026-11-29
+Oxirgi yangilanish: 2026-11-29 (dizayn yo'nalishi qo'shildi)
 
 ## 1. Loyiha nima
 
@@ -31,6 +31,11 @@ Egasi: AVANTA (CNC Electric / EMG Group), marketing bo'limi. Bozor: O'zbekiston.
 - Admin panel bo'ladi (9-bo'limga qarang).
 - Funksiya kengligi, muharrir qulayligi va chop aniqligi — uchalasi ham muhim.
   Chop aniqligi chiqarish sharti (7-bo'lim).
+- Interfeys — chiroyli vizual shchit konstruktori, avantagroup.uz uslubida: kirgan
+  odam qurilmani shchitga qo'yadi, markirovka qiladi va natijani olib chiqib ketadi.
+  Forma yoki jadval ko'rinishidagi asbob emas. Electromarker ko'rinishi qaytarilmaydi.
+- Qurilma ma'lumoti (o'lcham, katalog, rasm, narx) loyiha egasining Google
+  Drive'idagi fayllardan olinadi.
 
 ## 3. Ko'rib chiqilayotgan takliflar (hali tasdiqlanmagan)
 
@@ -40,6 +45,9 @@ Egasi: AVANTA (CNC Electric / EMG Group), marketing bo'limi. Bozor: O'zbekiston.
   ma'lumot tuzilmasi sinovda o'zini oqlagandan keyin quriladi.
 - Asbob foydalanuvchi uchun to'liq bepul.
 - Asbob alohida subdomenda turadi, hub saytdan havola bilan.
+- Dizayn konsepti `design/` papkasida (taqdimot PDF). Loyiha egasi ko'rib chiqmoqda;
+  kod shu dizayn tasdiqlangandan keyin yoziladi. Konseptda katalog va narx
+  1-bosqichga olib chiqilgan (6-bo'lim jadvalida 4-bosqich).
 
 ## 4. Ochiq savollar
 
@@ -48,6 +56,8 @@ Egasi: AVANTA (CNC Electric / EMG Group), marketing bo'limi. Bozor: O'zbekiston.
 - avantagroup.uz dan narx va mahsulotni tashqaridan o'qish mumkinmi, kalit bilanmi?
   Sayt backendini yuritadigan dasturchilardan so'raladi.
 - Asbobda qaysi narx ko'rinadi (sayt o'zini ulgurji deb tanitadi)?
+- Narx manbai: Drive'dagi narx ro'yxatimi yoki saytmi? 5-bo'limdagi "narx har safar
+  saytdan olinadi" qoidasi bilan kelishtirish kerak.
 - Domen yoki subdomen nomi.
 
 ## 5. Aniqlik qoidalari (buzilmaydi)
