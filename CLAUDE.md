@@ -1,0 +1,134 @@
+# avanta-panel — loyiha qoidalari
+
+Bu fayl har bir sessiya boshida o'qiladi. Unda loyihaning maqsadi, qabul qilingan
+qarorlar va ishlash qoidalari turadi. Qaror o'zgarsa, avval shu fayl yangilanadi,
+keyin kod.
+
+Oxirgi yangilanish: 2026-11-29
+
+## 1. Loyiha nima
+
+Elektriklar uchun onlayn asbob: elektrik shchitni ekranda yig'adi, markirovka
+yorliqlarini PDF qilib oladi, chop etib shchitga yopishtiradi.
+
+Namuna sifatida electromarker.com olingan. Funksiya jihatdan unga o'xshaydi, lekin
+kod, dizayn, belgilar va matnlar o'zimizniki bo'ladi. Ularning hech narsasi
+ko'chirilmaydi.
+
+Egasi: AVANTA (CNC Electric / EMG Group), marketing bo'limi. Bozor: O'zbekiston.
+
+## 2. Tasdiqlangan qarorlar
+
+- Asosiy foydalanuvchi — elektrik. Uy egasi asbobga elektrik yuborgan ssilka orqali
+  kiradi, shchitni o'zi loyihalamaydi.
+- Mahsulotlar: CNC Electric, Upower, DigiTOP. Har bir brend kutubxonada alohida
+  bo'limda turadi, kommunikatsiyasi aralashtirilmaydi.
+- Birinchi versiya funksiya kengligi bo'yicha ham Electromarkerga yaqin bo'ladi
+  (6-bo'limga qarang), toraytirilgan variant emas.
+- Asbob elektrik qoidalari bo'yicha tavsiya beradi. Qoidalarni kompaniyaning texnik
+  elektriklari yozadi va tasdiqlaydi.
+- Keyin avantagroup.uz bilan ulanadi: narx va mahsulot ssilkasi saytdan olinadi.
+- Admin panel bo'ladi (9-bo'limga qarang).
+- Funksiya kengligi, muharrir qulayligi va chop aniqligi — uchalasi ham muhim.
+  Chop aniqligi chiqarish sharti (7-bo'lim).
+
+## 3. Ko'rib chiqilayotgan takliflar (hali tasdiqlanmagan)
+
+- Asbob nominalni o'zi tanlamaydi: taklif qiladi va tanlovni tekshiradi. Yakuniy
+  qaror elektrikda qoladi va bu interfeysda ochiq yoziladi.
+- Boshida ma'lumot (qurilmalar, qoidalar) jadval fayllaridan o'qiladi, admin panel
+  ma'lumot tuzilmasi sinovda o'zini oqlagandan keyin quriladi.
+- Asbob foydalanuvchi uchun to'liq bepul.
+- Asbob alohida subdomenda turadi, hub saytdan havola bilan.
+
+## 4. Ochiq savollar
+
+- Birinchi versiyaga qaysi CNC, Upower, DigiTOP seriyalari kiradi? Kataloglari kerak.
+- Qoidalar jadvali: texnik elektriklardan kutilmoqda.
+- avantagroup.uz dan narx va mahsulotni tashqaridan o'qish mumkinmi, kalit bilanmi?
+  Sayt backendini yuritadigan dasturchilardan so'raladi.
+- Asbobda qaysi narx ko'rinadi (sayt o'zini ulgurji deb tanitadi)?
+- Domen yoki subdomen nomi.
+
+## 5. Aniqlik qoidalari (buzilmaydi)
+
+- Quvvat, tok, kuchlanish, o'lcham, modul eni, narx, mavjudlik, kafolat va
+  sertifikat o'ylab topilmaydi. Manba — aynan shu modelning katalogi yoki pasporti.
+- Manbasi yo'q qiymat `data/` ichida `"verified": false` bilan belgilanadi va
+  interfeysda "tekshirilmagan" deb ko'rinadi. Vaqtincha qiymat hech qachon
+  tasdiqlangan kabi ko'rsatilmaydi.
+- Elektr qoidalari (nominal, kabel kesimi, UZO) faqat texnik elektriklar bergan
+  jadvaldan olinadi. Kodga qo'lda "odatda shunday" degan qoida yozilmaydi.
+- Har bir tavsiya yonida asosi ko'rinadi (masalan: "kabel 2,5 mm² mis bo'lgani uchun").
+- Narx asbobda saqlanmaydi, har safar saytdan olinadi. Sayt javob bermasa, narx
+  o'rniga "narxni saytdan ko'ring" chiqadi, eski narx ko'rsatilmaydi.
+
+## 6. Bo'limlar va bosqichlar
+
+| Bosqich | Nima chiqadi | Natija mezoni |
+|---|---|---|
+| 1 | Panel markirovkasi, tavsiya, PDF | Yorliq real shchitga mos tushadi |
+| 2 | Legenda, ID nakleykalar, kabel nakleykalari, etiketkalar | Har bir turi chop qilib tekshirilgan |
+| 3 | Ulanishlar muharriri | 5–10 elektrik sinab ko'rgan |
+| 4 | Narx va ssilka, avantagroup.uz bilan | Ro'yxatdan saytga o'tishlar soni |
+| 5 | Loyiha ssilkasi, saqlangan loyihalar | Ssilka orqali kelgan buyurtmalar |
+
+Hamma bo'lim bitta loyiha ma'lumotidan chiqadi: elektrik shchitni bir marta yig'adi,
+qolgan bo'limlar shu ma'lumotning boshqa ko'rinishdagi chopi. Ma'lumot tuzilmasi
+boshidanoq oltala bo'limga moslab quriladi.
+
+Bo'limlar shu tartibda bittalab chiqariladi va har biri tayyor bo'lgach sinaladi.
+
+## 7. Chop aniqligi — chiqarish sharti
+
+- PDF 1:1 masshtabda chiqadi, o'lchamlar millimetrda hisoblanadi.
+- Har bir PDF'da tekshiruv chizg'ichi bo'ladi: elektrik chopdan keyin masshtabni
+  lineyka bilan tekshiradi.
+- Yorliq real shchit va real avtomatlarga mos tushgani tasdiqlanmaguncha bosqich
+  "tayyor" deyilmaydi. Tekshiruvni odam qiladi, kod emas. Sessiyada "chopga tayyor"
+  deb yozish uchun shu tasdiq kerak.
+
+## 8. Til va matn
+
+- Interfeys: o'zbek (yangi lotin alifbosi) va rus. Barcha matnlar tarjima faylida
+  turadi, kod ichiga yozilmaydi.
+- Ohang: oddiy, aniq, professional. "Eng yaxshi", "100% kafolat" kabi dalilsiz
+  da'volar yo'q.
+- Foydalanuvchiga ko'rinadigan hech bir joyda shaxsiy ism yoki AI vositasi nomi
+  bo'lmaydi. Vaqtinchalik emas, doimiy domen ishlatiladi.
+
+## 9. Admin panel (keyingi bosqich)
+
+| Bo'lim | Nima boshqariladi | Kim |
+|---|---|---|
+| Qurilmalar | Seriya, model, qutblar, eni, rasmi | Marketing |
+| Qoidalar | Liniya turi, kabel, nominal, asos hujjat | Texnik elektriklar |
+| Saytga bog'lash | Model saytdagi qaysi mahsulotga olib boradi | Marketing |
+| Belgilar va matnlar | Ikonkalar, xona nomlari, o'zbekcha va ruscha matn | Marketing |
+| Statistika | Loyihalar, PDF'lar, saytga o'tishlar | Rahbar |
+
+Mahsulot va narx bu panelga qo'shilmaydi: ular mavjud Avanta sayt panelida yuritiladi.
+
+## 10. Xavfsizlik
+
+- Parol, API kalit va token hech qachon kodga, bu faylga yoki commit'ga yozilmaydi.
+  Ular hosting sozlamalaridagi maxfiy o'zgaruvchilarda turadi.
+- Saytga ulanish kaliti faqat o'qishga ruxsatli bo'ladi.
+- Kalit kerak bo'lgan har qanday so'rov brauzerdan emas, server qismidan yuboriladi.
+
+## 11. Texnik asos (ishchi taxmin, birinchi kod bilan aniqlanadi)
+
+- Brauzerda ishlaydigan ilova, TypeScript.
+- PDF brauzerning o'zida yasaladi, serverga yuborilmaydi.
+- Ma'lumot `data/` papkasidagi fayllarda: qurilmalar, qoidalar, belgilar.
+- Loyiha foydalanuvchi brauzerida saqlanadi, birinchi versiyada ro'yxatdan o'tish yo'q.
+
+## 12. Ishlash tartibi
+
+- `main` ga to'g'ridan-to'g'ri yozilmaydi: har bir ish alohida branch'da, ko'rib
+  chiqilgandan keyin qo'shiladi.
+- Bajarilmagan ish bajarilgandek ko'rsatilmaydi. Har sessiya oxirida nima tayyor,
+  nima tekshirilmagan — aniq yoziladi.
+- Bu loyihaga boshqa loyihalarning (hub sayt, AVANTA Fikr va boshqalar) qarorlari
+  va materiallari aralashtirilmaydi.
+- Yakuniy biznes qarorlari, budjet va tasdiq — loyiha egasida.
