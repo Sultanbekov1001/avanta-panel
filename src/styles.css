@@ -327,3 +327,16 @@ table.lg tr:hover td { background: var(--soft); cursor: pointer; }
   .two { grid-template-columns: minmax(0, 1fr); }
 }
 @media (prefers-reduced-motion: reduce) { .toast, .tcard, .sw, .sw i { animation: none; transition: none; } }
+
+/* ---------- ПУЭ ma'lumotnomasi ---------- */
+.pueh { display: flex; justify-content: space-between; align-items: center; }
+.pueh .fl { margin: 0; }
+.pueres { border-radius: 12px; background: var(--soft); padding: 10px 12px; display: flex; flex-direction: column; gap: 6px; box-shadow: inset 3px 0 0 #9aa3ad; }
+.pueres.ok { box-shadow: inset 3px 0 0 #1FA34A; }
+.pueres.bad { box-shadow: inset 3px 0 0 var(--red); background: var(--red-l); }
+.pueiz { font: 700 14px var(--ui); }
+.puecmp { display: flex; gap: 6px; align-items: center; font: 600 13px var(--ui); }
+.pueres.bad .puecmp { color: var(--red-d); }
+.pueres.ok .puecmp { color: var(--ok); }
+.puesrc { font: 400 11.5px/1.45 var(--ui); color: var(--muted); }
+.puesrc span { font-style: italic; }

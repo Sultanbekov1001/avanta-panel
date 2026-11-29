@@ -5,6 +5,7 @@ import type { Params } from '../i18n';
 import { rowCap, rowUsed } from '../state/store';
 import type { Project } from '../types';
 import { rowStrip } from './cells';
+import { fmtMm2, pueCheck } from './pue';
 
 export interface Issue { level: 'err' | 'warn' | 'info'; key: string; params?: Params; ids?: string[]; tparams?: string[] }
 
@@ -45,6 +46,11 @@ export function runChecks(p: Project): Issue[] {
       if (d.variants.length && !getVariant(d, it.variantId)) add('chk.noNom', it.code, it.id);
       if (!it.text.trim() && !it.load) add('chk.noText', it.code, it.id);
       if (strip.cells[ii]?.overflow) add('chk.fit', it.code, it.id);
+      const pr = pueCheck(it);
+      if (pr && pr.ok === false && it.cable) {
+        out.push({ level: 'warn', key: 'chk.pue', ids: [it.id],
+          params: { id: it.code || '—', in: pr.inA ?? '', i: String(pr.iz).replace('.', ','), c: `${fmtMm2(it.cable.mm2)} mm² ${it.cable.mat === 'cu' ? 'Cu' : 'Al'}, ПУЭ ${pr.table.table}` } });
+      }
       if (!widthOf(d).verified) {
         const k = shortName(d);
         const e = unv.get(k) ?? { codes: [], ids: [], src: sourceKey(d.width.source) };

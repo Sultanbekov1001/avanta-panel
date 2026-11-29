@@ -4,7 +4,7 @@ Bu fayl har bir sessiya boshida o'qiladi. Unda loyihaning maqsadi, qabul qilinga
 qarorlar va ishlash qoidalari turadi. Qaror o'zgarsa, avval shu fayl yangilanadi,
 keyin kod.
 
-Oxirgi yangilanish: 2026-11-29 (dizayn tasdiqlandi, 1-bosqich kodi boshlandi)
+Oxirgi yangilanish: 2026-11-29 (yangi domen qarori, vaqtincha sinov hostingi)
 
 ## 1. Loyiha nima
 
@@ -27,6 +27,11 @@ Egasi: AVANTA (CNC Electric / EMG Group), marketing bo'limi. Bozor: O'zbekiston.
   (6-bo'limga qarang), toraytirilgan variant emas.
 - Asbob elektrik qoidalari bo'yicha tavsiya beradi. Qoidalarni kompaniyaning texnik
   elektriklari yozadi va tasdiqlaydi.
+- Texnik elektriklar tasdiqlaguncha asbob «ПУЭ ma'lumotnomasi» rejimida ishlaydi (2026-11-29):
+  elektrik liniyaga kabelni kiritadi, asbob normativ jadval qiymatini (ПУЭ 1.3.4/1.3.5) manbasi bilan
+  ko'rsatadi va tanlangan nominalni shu qiymat bilan solishtiradi. Ustida «ПУЭ bo'yicha ma'lumot,
+  kompaniya elektriklari hali tasdiqlamagan» yoziladi. Amaliyot qoidalari («odatda 16 A») kirmaydi.
+  Elektriklar tasdiqlagach, shu ma'lumot tavsiyaga aylanadi.
 - Keyin avantagroup.uz bilan ulanadi: narx va mahsulot ssilkasi saytdan olinadi.
 - Admin panel bo'ladi (9-bo'limga qarang).
 - Funksiya kengligi, muharrir qulayligi va chop aniqligi — uchalasi ham muhim.
@@ -54,6 +59,8 @@ Egasi: AVANTA (CNC Electric / EMG Group), marketing bo'limi. Bozor: O'zbekiston.
 - Katalog (Drive ma'lumoti) 1-bosqichga kiradi. Narx 5-bo'limdagi qoida bo'yicha
   saytdan olinadi; sayt bilan ulanish bo'lmaguncha "narxni saytdan ko'ring" chiqadi.
 - Konstruktor mahsulotlari guruhlashi `docs/konstruktor-mahsulotlar.xlsx` bo'yicha.
+- Asbob alohida yangi domenda turadi, avantagroup.uz subdomeni emas (2026-11-29). Domen olinguncha
+  ichki sinov uchun vaqtincha bepul hostingda turadi — faqat sinov uchun, mijozlarga tarqatilmaydi.
 
 ## 3. Ko'rib chiqilayotgan takliflar (hali tasdiqlanmagan)
 
@@ -62,14 +69,15 @@ Egasi: AVANTA (CNC Electric / EMG Group), marketing bo'limi. Bozor: O'zbekiston.
 - Boshida ma'lumot (qurilmalar, qoidalar) jadval fayllaridan o'qiladi, admin panel
   ma'lumot tuzilmasi sinovda o'zini oqlagandan keyin quriladi.
 - Asbob foydalanuvchi uchun to'liq bepul.
-- Asbob alohida subdomenda turadi, hub saytdan havola bilan.
 - Keyingi tur bo'lishi mumkin: dvigatel / nasos boshqaruv shchiti (praysda CJX2,
   YCP5, JR28, chastota o'zgartirgich, UPP-IB bor).
 
 ## 4. Ochiq savollar
 
 - Qoidalar jadvali: loyihasi `docs/qoidalar-loyiha.xlsx` da (internet tadqiqoti, 2026-11-29,
-  `docs/tadqiqot-2026-11-29.md`). Texnik elektriklar tasdig'i kutilmoqda; tasdiqsiz konstruktorga kirmaydi.
+  `docs/tadqiqot-2026-11-29.md`). Texnik elektriklar tasdig'i kutilmoqda (ta'tilda). Ungacha faqat
+  «ПУЭ ma'lumotnomasi» (2-bo'lim). O'zbekiston ПУЭ 7.1-bobida UZO bandlari yo'q — UZO talablari uchun
+  ШНҚ 2.04.17-2019 matni kerak (internetda topilmadi).
 - avantagroup.uz dan narx va mahsulotni tashqaridan o'qish mumkinmi, kalit bilanmi?
   Sayt backendini yuritadigan dasturchilardan so'raladi. Ma'lum: ochiq sahifalarda SKU va narx bor;
   mahsulot ssilkalari artikul = SKU bo'yicha `scripts/build_site_links.py` bilan yig'iladi (narx yozilmaydi).
@@ -78,7 +86,9 @@ Egasi: AVANTA (CNC Electric / EMG Group), marketing bo'limi. Bozor: O'zbekiston.
   ustuni yo'q. Sayt narxi olinadimi? 5-bo'limdagi "narx har safar saytdan olinadi" qoidasi bilan mos.
 - Drive'dagi qurilma rasmlari seriya rasmi: rasmdagi nominal yozuvi variantga mos
   emas. Har variantga rasm kerakmi yoki seriya rasmi qoladimi?
-- Domen yoki subdomen nomi.
+- Yangi domen nomi (avantagroup.uz subdomeni emas).
+- Vaqtincha hosting: Netlify. Token loyiha egasi tomonidan muhit sozlamalariga (Network secrets,
+  api.netlify.com) qo'shilishi kerak; keyin `scripts/deploy_netlify.sh`.
 - Bypass avtomatlari (YCB6 HS va boshqalar) praysda bor, kartochkasi va rasmi yo'q; «HS» ma'nosi va eni
   CNC manbalarida topilmadi — yetkazib beruvchidan pasport kerak. Katalogda YCBZ 1-0-2 almashtirgich bor.
 - Upower: SVC va TSD pasportlari olindi (2026-11-29), xususiyatlar `data/devices.json` da. TM pasporti praysdagi
@@ -94,6 +104,8 @@ Egasi: AVANTA (CNC Electric / EMG Group), marketing bo'limi. Bozor: O'zbekiston.
   tasdiqlangan kabi ko'rsatilmaydi.
 - Elektr qoidalari (nominal, kabel kesimi, UZO) faqat texnik elektriklar bergan
   jadvaldan olinadi. Kodga qo'lda "odatda shunday" degan qoida yozilmaydi.
+  Istisno (2-bo'lim, «ПУЭ ma'lumotnomasi»): ular tasdiqlaguncha faqat normativ hujjat jadvalidagi qiymat,
+  hujjat va band bilan, «tasdiqlanmagan» belgisi ostida ko'rsatiladi.
 - Har bir tavsiya yonida asosi ko'rinadi (masalan: "kabel 2,5 mm² mis bo'lgani uchun").
 - Narx asbobda saqlanmaydi, har safar saytdan olinadi. Sayt javob bermasa, narx
   o'rniga "narxni saytdan ko'ring" chiqadi, eski narx ko'rsatilmaydi.
@@ -158,7 +170,8 @@ Mahsulot va narx bu panelga qo'shilmaydi: ular mavjud Avanta sayt panelida yurit
 - Ekrandagi yorliq va PDF bitta dvigateldan (`src/lib/label.ts`) chiziladi, o'lcham mm da,
   matn kengligi shu TTF shriftdan o'lchanadi. Shriftlar: Fira Sans Condensed, Geist Mono (OFL).
 - Ma'lumot `data/` papkasidagi fayllarda. Qurilmalar `data/devices.json` —
-  `scripts/build_devices.py` Drive eksportidan yig'adi. Qoidalar jadvali hali yo'q.
+  `scripts/build_devices.py` Drive eksportidan yig'adi. ПУЭ jadvallari `data/rules/pue-current.json`
+  (O'zbekiston ПУЭ, lex.uz). Kompaniya qoidalar jadvali hali yo'q.
 - Loyiha foydalanuvchi brauzerida saqlanadi, birinchi versiyada ro'yxatdan o'tish yo'q.
 - Shablonda nominal tanlanmaydi (bo'sh qoladi, tekshiruv eslatadi). Elektrik tanlagan
   nominal shu qurilma keyingi safar qo'shilganda takrorlanadi — bu foydalanuvchi tanlovi, tavsiya emas.

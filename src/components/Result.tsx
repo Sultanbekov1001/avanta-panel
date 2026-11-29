@@ -3,6 +3,7 @@ import { asset, getDevice, getVariant, SITE, shortName, variantLink } from '../d
 import { loadText, roomText } from '../i18n';
 import { makePdf, downloadPdf } from '../lib/pdf';
 import { buildSheets } from '../lib/sheets';
+import { fmtMm2 } from '../lib/pue';
 import { Prims } from '../lib/svg';
 import { useApp } from '../state/store';
 import { useT } from '../state/useT';
@@ -126,7 +127,7 @@ export function Result() {
 
         <div className="sect"><span>{t('res.legend')}</span></div>
         <table className="lg">
-          <thead><tr><th>{t('lg.id')}</th><th>{t('lg.text')}</th><th>{t('lg.room')}</th><th>{t('lg.nominal')}</th></tr></thead>
+          <thead><tr><th>{t('lg.id')}</th><th>{t('lg.text')}</th><th>{t('lg.room')}</th><th>{t('lg.nominal')}</th><th>{t('lg.cable')}</th></tr></thead>
           <tbody>
             {legend.map(it => {
               const d = getDevice(it.deviceId);
@@ -137,6 +138,7 @@ export function Result() {
                   <td>{it.text || loadText(p.labelLang, it.load) || '—'}</td>
                   <td>{roomText(p.labelLang, it.room) || '—'}</td>
                   <td className="mono">{v?.label ?? '—'}</td>
+                  <td className="mono">{it.cable?.mm2 ? `${fmtMm2(it.cable.mm2)} ${it.cable.mat === 'cu' ? 'Cu' : 'Al'}` : '—'}</td>
                 </tr>
               );
             })}

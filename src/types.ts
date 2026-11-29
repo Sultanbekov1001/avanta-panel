@@ -42,6 +42,9 @@ export interface Device {
 
 export type Feed = 'stab' | 'direct';
 
+/** Liniya kabeli — ПУЭ ma'lumotnomasi uchun (elektrik kiritadi). mm2 = 0 / lay = '' — hali tanlanmagan. */
+export interface Cable { kind: 'wire' | 'cable'; mat: 'cu' | 'al'; mm2: number; lay: string }
+
 export interface Item {
   id: string;
   deviceId: string;
@@ -53,6 +56,7 @@ export interface Item {
   icon: string | null;   // null — yuklamaga qarab
   color: number | null;  // null — yuklamaga qarab
   feed?: Feed;           // stabilizatorli shchitda
+  cable?: Cable;         // ПУЭ ma'lumotnomasi
 }
 
 export interface Row { id: string; items: Item[] }

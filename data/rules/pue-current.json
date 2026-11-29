@@ -1,0 +1,451 @@
+{
+ "status": "ПУЭ ma’lumotnomasi: normativ jadval qiymati, kompaniya texnik elektriklari hali tasdiqlamagan",
+ "source": {
+  "doc": "Правила устройства электроустановок, раздел I (O‘zbekiston), 1.3-bob, ilova №1",
+  "order": "Uzgosenergonadzor buyrug‘i №84, 13.02.2004",
+  "url": "https://lex.uz/ru/docs/1845842",
+  "checked": "2026-11-29",
+  "conditions": "1.3.10: jila +65 °C, havo +25 °C, yer +15 °C. Quvur/qutida 4 tadan ko‘p yuklangan sim — 1.3.10 dagi kamaytiruvchi koeffitsientlar"
+ },
+ "rule": {
+  "text": "In ≤ Iz",
+  "source": "ПУЭ 3.1 (O‘zbekiston ПУЭ VII bo‘limi unga havola qiladi, III bo‘lim nashr qilinmagan — «Раздел III не приводится»); Rossiya ПУЭ-7 3.1.11; IEC 60364-4-43, 433.1"
+ },
+ "notes": {
+  "1.3.6": "Токи относятся к проводам и кабелям как с нулевой жилой, так и без нее.",
+  "1.3.7": "To‘rt tomirli plastmassa izolyatsiyali kabel uchun — uch tomirli qiymat × 0,92 (jadval izohi).",
+  "typos": "lex.uz matnida 1.3.5 (5 mm²) va 1.3.7 (70 mm²) qatorlarida xato bor — bu fayldagi kesimlarga kirmaydi."
+ },
+ "tables": [
+  {
+   "table": "1.3.4",
+   "title": "Допустимый длительный ток для проводов и шнуров с резиновой и поливинилхлоридной изоляцией с медными жилами",
+   "mat": "cu",
+   "kind": "wire",
+   "cols": [
+    "open",
+    "pipe2",
+    "pipe3",
+    "pipe4",
+    "pipe1x2",
+    "pipe1x3"
+   ],
+   "rows": [
+    {
+     "mm2": 1,
+     "I": {
+      "open": 17,
+      "pipe2": 16,
+      "pipe3": 15,
+      "pipe4": 14,
+      "pipe1x2": 15,
+      "pipe1x3": 14
+     }
+    },
+    {
+     "mm2": 1.5,
+     "I": {
+      "open": 23,
+      "pipe2": 19,
+      "pipe3": 17,
+      "pipe4": 16,
+      "pipe1x2": 18,
+      "pipe1x3": 15
+     }
+    },
+    {
+     "mm2": 2.5,
+     "I": {
+      "open": 30,
+      "pipe2": 27,
+      "pipe3": 25,
+      "pipe4": 25,
+      "pipe1x2": 25,
+      "pipe1x3": 21
+     }
+    },
+    {
+     "mm2": 4,
+     "I": {
+      "open": 41,
+      "pipe2": 38,
+      "pipe3": 35,
+      "pipe4": 30,
+      "pipe1x2": 32,
+      "pipe1x3": 27
+     }
+    },
+    {
+     "mm2": 6,
+     "I": {
+      "open": 50,
+      "pipe2": 46,
+      "pipe3": 42,
+      "pipe4": 40,
+      "pipe1x2": 40,
+      "pipe1x3": 34
+     }
+    },
+    {
+     "mm2": 10,
+     "I": {
+      "open": 80,
+      "pipe2": 70,
+      "pipe3": 60,
+      "pipe4": 50,
+      "pipe1x2": 55,
+      "pipe1x3": 50
+     }
+    },
+    {
+     "mm2": 16,
+     "I": {
+      "open": 100,
+      "pipe2": 85,
+      "pipe3": 80,
+      "pipe4": 75,
+      "pipe1x2": 80,
+      "pipe1x3": 70
+     }
+    },
+    {
+     "mm2": 25,
+     "I": {
+      "open": 140,
+      "pipe2": 115,
+      "pipe3": 100,
+      "pipe4": 90,
+      "pipe1x2": 100,
+      "pipe1x3": 85
+     }
+    },
+    {
+     "mm2": 35,
+     "I": {
+      "open": 170,
+      "pipe2": 135,
+      "pipe3": 125,
+      "pipe4": 115,
+      "pipe1x2": 125,
+      "pipe1x3": 100
+     }
+    },
+    {
+     "mm2": 50,
+     "I": {
+      "open": 215,
+      "pipe2": 185,
+      "pipe3": 170,
+      "pipe4": 150,
+      "pipe1x2": 160,
+      "pipe1x3": 135
+     }
+    }
+   ]
+  },
+  {
+   "table": "1.3.5",
+   "title": "Допустимый длительный ток для проводов с резиновой и поливинилхлоридной изоляцией с алюминиевыми жилами",
+   "mat": "al",
+   "kind": "wire",
+   "cols": [
+    "open",
+    "pipe2",
+    "pipe3",
+    "pipe4",
+    "pipe1x2",
+    "pipe1x3"
+   ],
+   "rows": [
+    {
+     "mm2": 2.5,
+     "I": {
+      "open": 24,
+      "pipe2": 20,
+      "pipe3": 19,
+      "pipe4": 19,
+      "pipe1x2": 19,
+      "pipe1x3": 16
+     }
+    },
+    {
+     "mm2": 4,
+     "I": {
+      "open": 32,
+      "pipe2": 28,
+      "pipe3": 28,
+      "pipe4": 23,
+      "pipe1x2": 25,
+      "pipe1x3": 21
+     }
+    },
+    {
+     "mm2": 6,
+     "I": {
+      "open": 39,
+      "pipe2": 36,
+      "pipe3": 32,
+      "pipe4": 30,
+      "pipe1x2": 31,
+      "pipe1x3": 26
+     }
+    },
+    {
+     "mm2": 10,
+     "I": {
+      "open": 60,
+      "pipe2": 50,
+      "pipe3": 47,
+      "pipe4": 39,
+      "pipe1x2": 42,
+      "pipe1x3": 38
+     }
+    },
+    {
+     "mm2": 16,
+     "I": {
+      "open": 75,
+      "pipe2": 60,
+      "pipe3": 60,
+      "pipe4": 55,
+      "pipe1x2": 60,
+      "pipe1x3": 55
+     }
+    },
+    {
+     "mm2": 25,
+     "I": {
+      "open": 105,
+      "pipe2": 85,
+      "pipe3": 80,
+      "pipe4": 70,
+      "pipe1x2": 75,
+      "pipe1x3": 65
+     }
+    },
+    {
+     "mm2": 35,
+     "I": {
+      "open": 130,
+      "pipe2": 100,
+      "pipe3": 95,
+      "pipe4": 85,
+      "pipe1x2": 95,
+      "pipe1x3": 75
+     }
+    },
+    {
+     "mm2": 50,
+     "I": {
+      "open": 165,
+      "pipe2": 140,
+      "pipe3": 130,
+      "pipe4": 120,
+      "pipe1x2": 125,
+      "pipe1x3": 105
+     }
+    }
+   ]
+  },
+  {
+   "table": "1.3.6",
+   "title": "Допустимый длительный ток для проводов с медными жилами с резиновой изоляцией в металлических защитных оболочках и кабелей с медными жилами с резиновой изоляцией в свинцовой, поливинилхлоридной, найритовой или резиновой оболочке, бронированных и небронированных",
+   "mat": "cu",
+   "kind": "cable",
+   "cols": [
+    "c1air",
+    "c2air",
+    "c2ground",
+    "c3air",
+    "c3ground"
+   ],
+   "rows": [
+    {
+     "mm2": 1.5,
+     "I": {
+      "c1air": 23,
+      "c2air": 19,
+      "c2ground": 33,
+      "c3air": 19,
+      "c3ground": 27
+     }
+    },
+    {
+     "mm2": 2.5,
+     "I": {
+      "c1air": 30,
+      "c2air": 27,
+      "c2ground": 44,
+      "c3air": 25,
+      "c3ground": 38
+     }
+    },
+    {
+     "mm2": 4,
+     "I": {
+      "c1air": 41,
+      "c2air": 38,
+      "c2ground": 55,
+      "c3air": 35,
+      "c3ground": 49
+     }
+    },
+    {
+     "mm2": 6,
+     "I": {
+      "c1air": 50,
+      "c2air": 50,
+      "c2ground": 70,
+      "c3air": 42,
+      "c3ground": 60
+     }
+    },
+    {
+     "mm2": 10,
+     "I": {
+      "c1air": 80,
+      "c2air": 70,
+      "c2ground": 105,
+      "c3air": 55,
+      "c3ground": 90
+     }
+    },
+    {
+     "mm2": 16,
+     "I": {
+      "c1air": 100,
+      "c2air": 90,
+      "c2ground": 135,
+      "c3air": 75,
+      "c3ground": 115
+     }
+    },
+    {
+     "mm2": 25,
+     "I": {
+      "c1air": 140,
+      "c2air": 115,
+      "c2ground": 175,
+      "c3air": 95,
+      "c3ground": 150
+     }
+    },
+    {
+     "mm2": 35,
+     "I": {
+      "c1air": 170,
+      "c2air": 140,
+      "c2ground": 210,
+      "c3air": 120,
+      "c3ground": 180
+     }
+    },
+    {
+     "mm2": 50,
+     "I": {
+      "c1air": 215,
+      "c2air": 175,
+      "c2ground": 265,
+      "c3air": 145,
+      "c3ground": 225
+     }
+    }
+   ]
+  },
+  {
+   "table": "1.3.7",
+   "title": "Допустимый длительный ток для кабелей с алюминиевыми жилами с резиновой или пластмассовой изоляцией в свинцовой, поливинилхлоридной и резиновой оболочках, бронированных и небронированных",
+   "mat": "al",
+   "kind": "cable",
+   "cols": [
+    "c1air",
+    "c2air",
+    "c2ground",
+    "c3air",
+    "c3ground"
+   ],
+   "rows": [
+    {
+     "mm2": 2.5,
+     "I": {
+      "c1air": 23,
+      "c2air": 21,
+      "c2ground": 34,
+      "c3air": 19,
+      "c3ground": 29
+     }
+    },
+    {
+     "mm2": 4,
+     "I": {
+      "c1air": 31,
+      "c2air": 29,
+      "c2ground": 42,
+      "c3air": 27,
+      "c3ground": 38
+     }
+    },
+    {
+     "mm2": 6,
+     "I": {
+      "c1air": 38,
+      "c2air": 38,
+      "c2ground": 55,
+      "c3air": 32,
+      "c3ground": 46
+     }
+    },
+    {
+     "mm2": 10,
+     "I": {
+      "c1air": 60,
+      "c2air": 55,
+      "c2ground": 80,
+      "c3air": 42,
+      "c3ground": 70
+     }
+    },
+    {
+     "mm2": 16,
+     "I": {
+      "c1air": 75,
+      "c2air": 70,
+      "c2ground": 105,
+      "c3air": 60,
+      "c3ground": 90
+     }
+    },
+    {
+     "mm2": 25,
+     "I": {
+      "c1air": 105,
+      "c2air": 90,
+      "c2ground": 135,
+      "c3air": 75,
+      "c3ground": 115
+     }
+    },
+    {
+     "mm2": 35,
+     "I": {
+      "c1air": 130,
+      "c2air": 105,
+      "c2ground": 160,
+      "c3air": 90,
+      "c3ground": 140
+     }
+    },
+    {
+     "mm2": 50,
+     "I": {
+      "c1air": 165,
+      "c2air": 135,
+      "c2ground": 205,
+      "c3air": 110,
+      "c3ground": 175
+     }
+    }
+   ]
+  }
+ ]
+}
