@@ -170,7 +170,7 @@ function ProjectPanel() {
                 {sd && <div className="dmeta">{stabSpec(sd)}{sd.stabilizer?.current ? ' · ' + t('stab.current', { a: String(sd.stabilizer.current).replace('.', ',') }) : ''}</div>}
                 {sd && <div className="dmeta"><Tag kind={sd.stabilizer?.verified ? 'ok' : 'warn'}>{sd.stabilizer?.verified ? t('stab.passport') : t('stab.priceName')}</Tag></div>}
               </div>
-              <button className="btn lt" onClick={() => setUi({ brand: 'Upower', q: '', mode: 'build' })}>{sd ? t('stab.change') : t('stab.choose')}</button>
+              <button className="btn lt" onClick={() => setUi({ brand: 'Upower', cat: 'stab', q: '', mode: 'build' })}>{sd ? t('stab.change') : t('stab.choose')}</button>
             </div>
             {sd?.stabilizer?.bypass && <div className="hint">{t('stab.bypassBuiltIn')}</div>}
           </Field>

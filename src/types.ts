@@ -3,7 +3,7 @@
 export type Lang = 'uz' | 'ru';
 export type Kind =
   | 'mcb' | 'rcbo' | 'rccb' | 'switch' | 'contactor' | 'impulse'
-  | 'voltage' | 'phase' | 'bypass' | 'changeover' | 'stabilizer';
+  | 'voltage' | 'phase' | 'bypass' | 'changeover' | 'timer' | 'monitor' | 'stabilizer';
 
 export interface Variant {
   id: string;
@@ -78,4 +78,4 @@ export interface Project {
 
 export type Mode = 'build' | 'label' | 'result';
 export type Paper = 'a4l' | 'a4p' | 'a3l';
-export type Category = 'mcb' | 'rcbo' | 'rccb' | 'switch' | 'relay';
+export type Category = 'mcb' | 'rcbo' | 'rccb' | 'switch' | 'relay' | 'stab';

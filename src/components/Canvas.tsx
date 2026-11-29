@@ -36,7 +36,7 @@ function Screw({ cx, cy, r }: { cx: number; cy: number; r: number }) {
   );
 }
 
-const KIND_TAG: Record<string, string> = { rccb: 'RCD', bypass: 'BYPASS', changeover: '1-0-2', contactor: 'KM', impulse: 'IMP', switch: 'QS', voltage: 'U', phase: 'PH', mcb: 'QF', rcbo: 'QFD' };
+const KIND_TAG: Record<string, string> = { rccb: 'RCD', bypass: 'BYPASS', changeover: '1-0-2', timer: 'KT', monitor: 'KA', contactor: 'KM', impulse: 'IMP', switch: 'QS', voltage: 'U', phase: 'PH', mcb: 'QF', rcbo: 'QFD' };
 
 /** Rasmi yo'q (yoki old ko'rinish emas) qurilma — umumiy vektor ko'rinish. Bezak, real shakl emas. */
 function GenericFront({ d, w, h, v }: { d: Device; w: number; h: number; v: string }) {
@@ -55,7 +55,7 @@ function GenericFront({ d, w, h, v }: { d: Device; w: number; h: number; v: stri
           </g>
         );
       })}
-      {d.kind === 'contactor' || d.kind === 'impulse' ? (
+      {d.kind === 'contactor' || d.kind === 'impulse' || d.kind === 'timer' || d.kind === 'monitor' ? (
         <rect x={w / 2 - Math.min(w * 0.3, 7)} y={h / 2 - 5} width={Math.min(w * 0.6, 14)} height={7} rx={1} fill="#2b2f35" />
       ) : (
         <>

@@ -6,7 +6,7 @@ import { asset, CATEGORIES, DIN_DEVICES, fmtMm, shortName, sourceKey, STABILIZER
 import { startDrag } from '../state/drag';
 import { useApp } from '../state/store';
 import { useT } from '../state/useT';
-import type { Device } from '../types';
+import type { Category, Device } from '../types';
 import { siteState } from './SiteLink';
 import { Icon, Tag } from './ui';
 
@@ -68,22 +68,26 @@ export function Catalog() {
   const t = useT();
   const { q, brand, cat, project, setUi } = useApp();
   const stab = project.type === 'stab';
-  const brands = stab ? ['CNC Electric', 'DigiTOP', 'Upower'] : ['CNC Electric', 'DigiTOP'];
+  const brands = ['CNC Electric', 'DigiTOP', 'Upower'];
   const curBrand = brands.includes(brand) ? brand : 'CNC Electric';
   const query = q.trim().toLowerCase();
 
-  const list = useMemo(() => {
-    if (query) {
-      return DIN_DEVICES.filter(d => [d.series, d.poles, d.name.uz, d.name.ru, ...d.variants.map(v => v.nameRu ?? '')].join(' ').toLowerCase().includes(query));
-    }
-    const kinds = CATEGORIES.find(c => c.key === cat)?.kinds ?? [];
-    return DIN_DEVICES.filter(d => d.brand === curBrand && kinds.includes(d.kind));
-  }, [query, curBrand, cat]);
-
-  const cats = useMemo(() => CATEGORIES.map(c => ({ ...c, n: DIN_DEVICES.filter(d => d.brand === curBrand && c.kinds.includes(d.kind)).length })).filter(c => c.n), [curBrand]);
+  // Brend bo'limlari: faqat shu brendda bor turlar. Upower'da stabilizatorli shchit uchun «Stabilizator» bo'limi ham.
+  const cats = useMemo(() => {
+    const din = CATEGORIES.map(c => ({ key: c.key as Category, n: DIN_DEVICES.filter(d => d.brand === curBrand && c.kinds.includes(d.kind)).length })).filter(c => c.n);
+    return curBrand === 'Upower' && stab ? [{ key: 'stab' as Category, n: STABILIZERS.length }, ...din] : din;
+  }, [curBrand, stab]);
   const activeCat = cats.find(c => c.key === cat) ? cat : cats[0]?.key;
 
-  const stabList = curBrand === 'Upower' && !query;
+  const list = useMemo(() => {
+    if (query) {
+      return DIN_DEVICES.filter(d => [d.brand, d.series, d.poles, d.name.uz, d.name.ru, ...d.variants.map(v => v.nameRu ?? '')].join(' ').toLowerCase().includes(query));
+    }
+    const kinds = CATEGORIES.find(c => c.key === activeCat)?.kinds ?? [];
+    return DIN_DEVICES.filter(d => d.brand === curBrand && kinds.includes(d.kind));
+  }, [query, curBrand, activeCat]);
+
+  const stabList = activeCat === 'stab' && !query;
 
   return (
     <aside className="panel-l">
@@ -101,13 +105,11 @@ export function Catalog() {
               </button>
             ))}
           </div>
-          {!stabList && (
-            <div className="cats">
-              {cats.map(c => (
-                <button key={c.key} className={'chip' + (c.key === activeCat ? ' on' : '')} onClick={() => setUi({ cat: c.key })}>{t('cat.' + c.key)}</button>
-              ))}
-            </div>
-          )}
+          <div className="cats">
+            {cats.map(c => (
+              <button key={c.key} className={'chip' + (c.key === activeCat ? ' on' : '')} onClick={() => setUi({ cat: c.key })}>{t('cat.' + c.key)}</button>
+            ))}
+          </div>
         </>
       )}
       <div className="sect">

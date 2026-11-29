@@ -87,6 +87,8 @@ KIND = {
     'phase': ({'uz': 'Faza almashtirgich', 'ru': 'Переключатель фаз'}, 'KV'),
     'bypass': ({'uz': 'Bypass avtomati', 'ru': 'Автомат байпас'}, 'QS'),
     'changeover': ({'uz': 'Uch holatli almashtirgich (1-0-2)', 'ru': 'Трёхпозиционный переключатель (1-0-2)'}, 'QS'),
+    'timer': ({'uz': 'Vaqt relesi', 'ru': 'Реле времени'}, 'KT'),
+    'monitor': ({'uz': 'Nazorat relesi', 'ru': 'Реле контроля'}, 'KA'),
     'stabilizer': ({'uz': 'Kuchlanish stabilizatori', 'ru': 'Стабилизатор напряжения'}, 'TV'),
 }
 
@@ -254,6 +256,44 @@ for (series, poles), rows in byp.items():
     p = int(poles[0])
     add_series(slug(f'cnc-bypass-{series}-{poles}'), 'CNC Electric', series, poles, 'bypass', rows, None, p,
                'Kartochka va katalog yo‘q — eni noma’lum', False, {})
+
+# ---------- Upower modulli relelari (DIN) ----------
+# O'lcham: Drive «UPOWER - Rele UPP IB UKK … tavsif.xlsx», «Размеры, мм» (manba: Upower pasportlari);
+# VP63 va MP63: Drive «Upower katalog passportlar» dagi pasportlar gabarit chizmasi (38 va 36 mm).
+# VA63A/VA63T, SP3, NP6, VP-2168D — pasport va o'lcham yo'q, hozircha kiritilmadi.
+up_rows = {str(r.get('№ прайс')): r for r in jadval('UPOWER - Rele UPP IB UKK ventilyator izolyator - tavsif.xlsx') if r.get('№ прайс')}
+UP_DIN = [
+    # (prays №, dev_id, series, kind, label, rasm)
+    ('1011', 'upower-vp63a', 'VP63A', 'voltage', '63A', 'up-vp63a.png'),
+    ('1013', 'upower-mp63a', 'MP63A', 'voltage', '63A', None),  # rasm: korpusda model yo'q (taxmin) — qo'yilmadi
+    ('159', 'upower-upv8-vw2', 'UPV8-VW2', 'voltage', 'VW2', 'up-upv8-vw2.png'),
+    ('156', 'upower-upt8-n2', 'UPT8-N2', 'timer', 'N2', None),
+    ('157', 'upower-upt8-2t', 'UPT8-2T', 'timer', '2T', 'up-upt8-2t.png'),
+    ('158', 'upower-upt8-lm', 'UPT8-LM', 'timer', 'LM', 'up-upt8-lm.png'),
+    ('160', 'upower-upi8-04', 'UPI8-04', 'monitor', '1,6–16A', None),
+    ('161', 'upower-upl8-02', 'UPL8-02', 'monitor', '02', None),
+    ('162', 'upower-upm8-02', 'UPM8-02', 'impulse', '02', None),
+]
+for num, dev_id, series, kind, label, img_name in UP_DIN:
+    r = up_rows.get(num)
+    if not r:
+        continue
+    size = str(r.get('Размеры, мм') or '')
+    m = re.match(r'\s*\d+\s*×\s*([\d.,]+)\s*×', size)
+    mods = re.search(r'\((\d+)\s*модул', size)
+    PASS = {'VP63A': (38.0, 'Upower pasporti «Реле напряжения VP63 UPOWER»: gabarit chizmasi, old eni 38 mm'),
+            'MP63A': (36.0, 'Upower pasporti «MP63 UPOWER»: gabarit chizmasi 36 × 85 × 49 mm; qisqa tutashuv himoyasi yo‘q')}
+    if series in PASS:
+        (mm, src), mod = PASS[series], 2.0
+    elif m:
+        mm, src = float(m.group(1).replace(',', '.')), f'Upower pasporti (Drive tavsif jadvali): {size}'
+        mod = float(mods.group(1)) if mods else None
+    else:
+        mm, src, mod = None, 'O‘lcham manbasi yo‘q', None
+    img = save_images(dev_id, os.path.join(a.extra, img_name), None, True) if img_name else {}
+    add_series(dev_id, 'Upower', series, '', kind,
+               [{'id': r['Артикул'], 'label': label, 'priceNo': num, 'nameRu': r['Наименование (прайс)']}],
+               mm, mod, src, mm is not None, img)
 
 # ---------- Upower stabilizatorlari (praysdan + rasmiy pasportlar) ----------
 # Pasportlar: loyiha egasi 2026-11-29 da yubordi («Паспорт … SVC 500–30000 UPOWER», «TSD 500–10000 UPOWER»).

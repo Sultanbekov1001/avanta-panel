@@ -94,6 +94,9 @@ Egasi: AVANTA (CNC Electric / EMG Group), marketing bo'limi. Bozor: O'zbekiston.
 - Upower: SVC va TSD pasportlari olindi (2026-11-29), xususiyatlar `data/devices.json` da. TM pasporti praysdagi
   UTM uchunmi — tasdiqlanmagan; USB, UTB, SCR pasportlari yo'q. Praysdagi SVC «110–270V» pasportdagi 110–250 V ga zid.
 - Sayt va Drive artikullari ayrim seriyalarda farq qiladi (`docs/sayt-moslik.md`) — marketing tuzatadi.
+- Upower modulli qurilmalari: VP63A, MP63A, UPV8, UPT8, UPI8, UPL8, UPM8 katalogda (o'lcham pasportdan).
+  O'lchami yo'q, kiritilmagan: VA63A, VA63T, VP-2168D, SP3-80V/VA, SP3-63NR, SP8-100N, NP6-VA, SP11, NP7-PS,
+  YC6VAZs, NV, N52. Modulli hisoblagichlar DDS/DTS praysda Upower, rasmda CNC brendi — brendi va o'lchami aniqlanadi.
 
 ## 5. Aniqlik qoidalari (buzilmaydi)
 

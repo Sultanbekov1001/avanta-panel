@@ -3,7 +3,7 @@
 Tekshirildi: 2026-11-29. Manba: https://avantagroup.uz/catalog ochiq sahifalari (143 variant).
 Moslik faqat artikul bo‘yicha: saytdagi SKU = Drive tavsif jadvalidagi «Артикул». Narx yozilmaydi.
 
-Konstruktordagi 312 variantdan saytda artikul bo‘yicha topildi: **69**.
+Konstruktordagi 321 variantdan saytda artikul bo‘yicha topildi: **69**.
 
 ## Konstruktor qurilmalari saytda
 
@@ -70,6 +70,15 @@ Konstruktordagi 312 variantdan saytda artikul bo‘yicha topildi: **69**.
 | CNC Electric | YCB6 HS 3P | ❌ 0 | 1 |
 | CNC Electric | YCB1-125 HS 1P | ❌ 0 | 1 |
 | CNC Electric | YCB1-125 HS 3P | ❌ 0 | 2 |
+| Upower | VP63A | ❌ 0 | 1 |
+| Upower | MP63A | ❌ 0 | 1 |
+| Upower | UPV8-VW2 | ❌ 0 | 1 |
+| Upower | UPT8-N2 | ❌ 0 | 1 |
+| Upower | UPT8-2T | ❌ 0 | 1 |
+| Upower | UPT8-LM | ❌ 0 | 1 |
+| Upower | UPI8-04 | ❌ 0 | 1 |
+| Upower | UPL8-02 | ❌ 0 | 1 |
+| Upower | UPM8-02 | ❌ 0 | 1 |
 | Upower | USB-1000VA | ❌ 0 | 1 |
 | Upower | USB-2000VA | ❌ 0 | 1 |
 | Upower | UTM-5KVA | ❌ 0 | 1 |

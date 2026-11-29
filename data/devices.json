@@ -3779,6 +3779,278 @@
    ]
   },
   {
+   "id": "upower-vp63a",
+   "brand": "Upower",
+   "series": "VP63A",
+   "poles": "",
+   "kind": "voltage",
+   "prefix": "KV",
+   "name": {
+    "uz": "Kuchlanish relesi VP63A",
+    "ru": "Реле напряжения VP63A"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 38.0,
+    "modules": 2.0,
+    "source": "Upower pasporti «Реле напряжения VP63 UPOWER»: gabarit chizmasi, old eni 38 mm",
+    "verified": true
+   },
+   "image": {
+    "front": "devices/front/upower-vp63a.webp",
+    "ratio": 2.0704,
+    "isFront": true,
+    "card": "devices/card/upower-vp63a.webp"
+   },
+   "variants": [
+    {
+     "id": "up-vr-vp63a",
+     "label": "63A",
+     "priceNo": "1011",
+     "nameRu": "Реле напряжения VP63A, 220V UPOWER"
+    }
+   ]
+  },
+  {
+   "id": "upower-mp63a",
+   "brand": "Upower",
+   "series": "MP63A",
+   "poles": "",
+   "kind": "voltage",
+   "prefix": "KV",
+   "name": {
+    "uz": "Kuchlanish relesi MP63A",
+    "ru": "Реле напряжения MP63A"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 36.0,
+    "modules": 2.0,
+    "source": "Upower pasporti «MP63 UPOWER»: gabarit chizmasi 36 × 85 × 49 mm; qisqa tutashuv himoyasi yo‘q",
+    "verified": true
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "up-mfr-mp63a",
+     "label": "63A",
+     "priceNo": "1013",
+     "nameRu": "Многофункциональное реле напряжения MP63A, 220V UPOWER"
+    }
+   ]
+  },
+  {
+   "id": "upower-upv8-vw2",
+   "brand": "Upower",
+   "series": "UPV8-VW2",
+   "poles": "",
+   "kind": "voltage",
+   "prefix": "KV",
+   "name": {
+    "uz": "Kuchlanish relesi UPV8-VW2",
+    "ru": "Реле напряжения UPV8-VW2"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 36.0,
+    "modules": 2.0,
+    "source": "Upower pasporti (Drive tavsif jadvali): 90 × 36 × 70 (2 модуля)",
+    "verified": true
+   },
+   "image": {
+    "front": "devices/front/upower-upv8-vw2.webp",
+    "ratio": 2.2201,
+    "isFront": true,
+    "card": "devices/card/upower-upv8-vw2.webp"
+   },
+   "variants": [
+    {
+     "id": "up-vcr-upv8-vw2",
+     "label": "VW2",
+     "priceNo": "159",
+     "nameRu": "Реле контроля напряжения UPV8 VW2"
+    }
+   ]
+  },
+  {
+   "id": "upower-upt8-n2",
+   "brand": "Upower",
+   "series": "UPT8-N2",
+   "poles": "",
+   "kind": "timer",
+   "prefix": "KT",
+   "name": {
+    "uz": "Vaqt relesi UPT8-N2",
+    "ru": "Реле времени UPT8-N2"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 18.0,
+    "modules": 1.0,
+    "source": "Upower pasporti (Drive tavsif jadvali): 90 × 18 × 64 (1 модуль)",
+    "verified": true
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "up-tr-upt8-n2",
+     "label": "N2",
+     "priceNo": "156",
+     "nameRu": "Реле времени UPT8 N2"
+    }
+   ]
+  },
+  {
+   "id": "upower-upt8-2t",
+   "brand": "Upower",
+   "series": "UPT8-2T",
+   "poles": "",
+   "kind": "timer",
+   "prefix": "KT",
+   "name": {
+    "uz": "Vaqt relesi UPT8-2T",
+    "ru": "Реле времени UPT8-2T"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 18.0,
+    "modules": 1.0,
+    "source": "Upower pasporti (Drive tavsif jadvali): 90 × 18 × 64 (1 модуль)",
+    "verified": true
+   },
+   "image": {
+    "front": "devices/front/upower-upt8-2t.webp",
+    "ratio": 4.3827,
+    "isFront": true,
+    "card": "devices/card/upower-upt8-2t.webp"
+   },
+   "variants": [
+    {
+     "id": "up-tr-upt8-2t",
+     "label": "2T",
+     "priceNo": "157",
+     "nameRu": "Реле времени UPT8 T2"
+    }
+   ]
+  },
+  {
+   "id": "upower-upt8-lm",
+   "brand": "Upower",
+   "series": "UPT8-LM",
+   "poles": "",
+   "kind": "timer",
+   "prefix": "KT",
+   "name": {
+    "uz": "Vaqt relesi UPT8-LM",
+    "ru": "Реле времени UPT8-LM"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 18.0,
+    "modules": 1.0,
+    "source": "Upower pasporti (Drive tavsif jadvali): 90 × 18 × 64 (1 модуль)",
+    "verified": true
+   },
+   "image": {
+    "front": "devices/front/upower-upt8-lm.webp",
+    "ratio": 4.4545,
+    "isFront": true,
+    "card": "devices/card/upower-upt8-lm.webp"
+   },
+   "variants": [
+    {
+     "id": "up-tr-upt8-lm",
+     "label": "LM",
+     "priceNo": "158",
+     "nameRu": "Реле времени UPT8 LM"
+    }
+   ]
+  },
+  {
+   "id": "upower-upi8-04",
+   "brand": "Upower",
+   "series": "UPI8-04",
+   "poles": "",
+   "kind": "monitor",
+   "prefix": "KA",
+   "name": {
+    "uz": "Nazorat relesi UPI8-04",
+    "ru": "Реле контроля UPI8-04"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 18.0,
+    "modules": 1.0,
+    "source": "Upower pasporti (Drive tavsif jadvali): 90 × 18 × 64 (1 модуль)",
+    "verified": true
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "up-cr-upi8-04",
+     "label": "1,6–16A",
+     "priceNo": "160",
+     "nameRu": "Реле тока UPI8 04 1,6-16A"
+    }
+   ]
+  },
+  {
+   "id": "upower-upl8-02",
+   "brand": "Upower",
+   "series": "UPL8-02",
+   "poles": "",
+   "kind": "monitor",
+   "prefix": "KA",
+   "name": {
+    "uz": "Nazorat relesi UPL8-02",
+    "ru": "Реле контроля UPL8-02"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 18.0,
+    "modules": 1.0,
+    "source": "Upower pasporti (Drive tavsif jadvali): 90 × 18 × 64 (1 модуль)",
+    "verified": true
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "up-lcr-upl8-02",
+     "label": "02",
+     "priceNo": "161",
+     "nameRu": "Реле контроля уровня воды UPL8 02 + датчики 3-x"
+    }
+   ]
+  },
+  {
+   "id": "upower-upm8-02",
+   "brand": "Upower",
+   "series": "UPM8-02",
+   "poles": "",
+   "kind": "impulse",
+   "prefix": "KK",
+   "name": {
+    "uz": "Impulsli rele UPM8-02",
+    "ru": "Импульсное реле UPM8-02"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 18.0,
+    "modules": 1.0,
+    "source": "Upower pasporti (Drive tavsif jadvali): 90 × 18 × 64 (1 модуль)",
+    "verified": true
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "up-mr-upm8-02",
+     "label": "02",
+     "priceNo": "162",
+     "nameRu": "Реле памяти и фиксации UPM8 02"
+    }
+   ]
+  },
+  {
    "id": "upower-usb-1000va",
    "brand": "Upower",
    "series": "USB-1000VA",

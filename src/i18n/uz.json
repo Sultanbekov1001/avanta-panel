@@ -279,5 +279,9 @@
   "lay.c3air": "uch tomirli, havoda",
   "lay.c3ground": "uch tomirli, yerda",
   "chk.pue": "{id}: nominal {in} A > ПУЭ jadvalidagi {i} A ({c}). ПУЭ ma’lumoti, tasdiqlanmagan.",
-  "lg.cable": "Kabel"
+  "lg.cable": "Kabel",
+  "kind.timer": "Vaqt relesi",
+  "kind.monitor": "Nazorat relesi",
+  "cat.stab": "Stabilizator",
+  "src.upower": "Upower pasporti"
 }

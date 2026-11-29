@@ -35,7 +35,7 @@ export const CATEGORIES: { key: Category; kinds: Device['kind'][] }[] = [
   { key: 'rcbo', kinds: ['rcbo'] },
   { key: 'rccb', kinds: ['rccb'] },
   { key: 'switch', kinds: ['switch', 'changeover', 'bypass'] },
-  { key: 'relay', kinds: ['voltage', 'phase', 'impulse', 'contactor'] },
+  { key: 'relay', kinds: ['voltage', 'phase', 'monitor', 'timer', 'impulse', 'contactor'] },
 ];
 
 export const BRANDS = ['CNC Electric', 'DigiTOP'] as const;
@@ -73,6 +73,7 @@ export function sourceKey(src: string): string {
   if (src.startsWith('DigiTOP')) return 'src.digitop';
   if (src.startsWith('Kartochka va katalog')) return 'src.none';
   if (src.startsWith('Shchitdan')) return 'src.external';
+  if (src.startsWith('Upower pasporti')) return 'src.upower';
   return src;
 }
 
