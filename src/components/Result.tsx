@@ -1,5 +1,5 @@
 import { useLayoutEffect, useMemo, useRef, useState } from 'react';
-import { asset, getDevice, getVariant, SITE, shortName, siteSearch } from '../data';
+import { asset, deviceLink, getDevice, getVariant, SITE, shortName, variantLink } from '../data';
 import { loadText, roomText } from '../i18n';
 import { makePdf, downloadPdf } from '../lib/pdf';
 import { buildSheets } from '../lib/sheets';
@@ -114,7 +114,12 @@ export function Result() {
                 <div className="dtx">
                   <b>{shortName(d)} · {v?.label ?? <span className="bad">{t('res.nominalNone')}</span>}</b>
                   <small>{d.name[lang]} · {e.codes.join(', ')}</small>
-                  <a className="lnk" href={siteSearch(d.series)} target="_blank" rel="noreferrer">{t('cat.price')} <Icon n="ext" s={12} /></a>
+                  {(() => {
+                    const url = e.variantId ? variantLink(e.variantId) : deviceLink(d);
+                    return url
+                      ? <a className="lnk" href={url} target="_blank" rel="noreferrer">{t('site.price')} <Icon n="ext" s={12} /></a>
+                      : <span className="nolnk">{t('site.missing')}</span>;
+                  })()}
                 </div>
                 <span className="qty">{t('res.qty', { n: e.n })}</span>
               </div>

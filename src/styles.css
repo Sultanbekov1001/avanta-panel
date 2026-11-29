@@ -150,6 +150,7 @@ input { font: inherit; color: inherit; }
 .dmeta { font: 400 12.5px var(--ui); color: var(--muted); margin-top: 3px; display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
 .lnk { display: inline-flex; align-items: center; gap: 4px; font: 600 12.5px var(--ui); color: var(--red-d); text-decoration: none; margin-top: 4px; }
 .lnk:hover { text-decoration: underline; }
+.nolnk { display: inline-block; font: 500 12px var(--ui); color: var(--muted2); margin-top: 4px; }
 .lprev { background: repeating-conic-gradient(#f4f4f4 0% 25%, #fafafa 0% 50%) 0 0 / 12px 12px; border-radius: 12px; padding: 14px; display: flex; flex-direction: column; align-items: center; gap: 8px; }
 .lprev svg { display: block; background: transparent; filter: drop-shadow(0 4px 10px rgba(0,0,0,.12)); }
 .lprev .fnote { margin: 0; text-align: center; }

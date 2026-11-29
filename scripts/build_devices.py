@@ -201,6 +201,13 @@ for ws in wb.worksheets:
         if cells[0] == 'Модель' and len(cells) > 1: model = cells[1]
         if 'модулей' in cells[0] and len(cells) > 1: mods = cells[1]
     if num and name: dt[num] = {'name': name, 'model': model, 'mods': mods}
+# Rasmiy pasportlar (Drive: DIGITOP/<seriya>/<model>/Pasport - Instrukciya…pdf), "Габаритні розміри, мм"
+DT_PASSPORT = {
+    'VP': (35.0, 'DigiTOP pasporti «2DIN VP-16…63A r14»: 90×35×67 mm, 2 modul × 17,5 mm'),
+    'VP-M3R': (52.5, 'DigiTOP pasporti «V-protector VP-20…63A M3R» r14: 90×52,5×68 mm'),
+    'VA': (35.0, 'DigiTOP pasporti «2DIN VA-25…63A r15»: 90×35×67 mm, 2 modul × 17,5 mm'),
+    'PS-63A': (105.0, 'DigiTOP pasporti «PS-40A/PS-63A M6R/M6W G3 r5»: 90×105×67 mm, 6 modul × 17,5 mm'),
+}
 FAM = [('VP', 'M2W', 'voltage'), ('VP', 'M2R', 'voltage'), ('VP', 'M3R', 'voltage'), ('VA', 'M2W', 'voltage'), ('VA', 'M2R', 'voltage'), ('PS-63A', 'M6W', 'phase'), ('PS-63A', 'M6R', 'phase')]
 for fam, suf, kind in FAM:
     rows = []
@@ -218,8 +225,12 @@ for fam, suf, kind in FAM:
     key = next((e['key'] for e in series_index if first.split('DigiTOP ')[-1].replace(' ', '_').replace('-', '_') in e['key'].replace('-', '_')), None)
     f, c = series_imgs(key) if key else (None, None)
     dev_id = slug(f'digitop-{series}')
-    add_series(dev_id, 'DigiTOP', series, '', kind, rows, round(mod_n * 18, 1) if mod_n else None, mod_n,
-               'DigiTOP kartochkasi: modul soni × 18 mm (mm da tekshirilmagan)', False, save_images(dev_id, f, c, True))
+    if fam in DT_PASSPORT:  # eni rasmiy pasportdan (Drive, har model papkasida)
+        mm_, src_ = DT_PASSPORT[fam if fam != 'VP' or suf != 'M3R' else 'VP-M3R']
+        add_series(dev_id, 'DigiTOP', series, '', kind, rows, mm_, mod_n, src_, True, save_images(dev_id, f, c, True))
+    else:
+        add_series(dev_id, 'DigiTOP', series, '', kind, rows, round(mod_n * 18, 1) if mod_n else None, mod_n,
+                   'DigiTOP kartochkasi: modul soni × 18 mm (mm da tekshirilmagan)', False, save_images(dev_id, f, c, True))
 
 # ---------- Bypass (praysdan; rasm va eni yo'q) ----------
 wb = openpyxl.load_workbook(os.path.join(a.x, 'Mahsulotlar nazorati.xlsx'), read_only=True, data_only=True)

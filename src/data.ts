@@ -1,4 +1,5 @@
 import raw from '../data/devices.json';
+import siteRaw from '../data/site-links.json';
 import type { Category, Device, Item, Variant } from './types';
 
 export const DEVICES: Device[] = (raw as unknown as { devices: Device[] }).devices;
@@ -44,9 +45,17 @@ export const STABILIZERS = DEVICES.filter(d => d.kind === 'stabilizer');
 /** Qisqa nom kartochka uchun: "YCB7-63N 1P". */
 export const shortName = (d: Device): string => [d.series, d.poles].filter(Boolean).join(' ');
 
-/** Saytdagi qidiruv sahifasi (avantagroup.uz/catalog?search=…). Aniq mahsulot ssilkasi admin paneldan keyin. */
-export const siteSearch = (q: string): string => `https://avantagroup.uz/catalog?search=${encodeURIComponent(q)}`;
 export const SITE = 'https://avantagroup.uz';
+
+/* ---------- Saytdagi mahsulot ssilkalari: artikul = sku (scripts/build_site_links.py). Narx yo'q. ---------- */
+const SITE_LINKS = (siteRaw as { links: Record<string, { url: string }> }).links;
+export const SITE_CHECKED = (siteRaw as { checked: string }).checked;
+/** Variant saytda bo'lsa — mahsulot sahifasi. */
+export const variantLink = (variantId: string): string | undefined => SITE_LINKS[variantId]?.url;
+/** Qurilma uchun: tanlangan variant, bo'lmasa saytdagi birinchi varianti. Saytda yo'q bo'lsa — undefined. */
+export function deviceLink(d: Device, variantId = ''): string | undefined {
+  return variantLink(variantId) ?? d.variants.map(v => variantLink(v.id)).find(Boolean);
+}
 
 /** Eni manbasi → tarjima kaliti (data/devices.json dagi matn ma'lumot uchun, interfeysda tarjimasi). */
 export function sourceKey(src: string): string {

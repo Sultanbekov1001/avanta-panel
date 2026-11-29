@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react';
-import { asset, fmtMm, getDevice, getVariant, shortName, siteSearch, sourceKey, widthOf } from '../data';
+import { asset, deviceLink, fmtMm, getDevice, getVariant, shortName, sourceKey, widthOf } from '../data';
 import { loadText, roomText } from '../i18n';
 import { cellOf, stripOpts } from '../lib/cells';
 import { ICON_KEYS, LOAD_KEYS, LOADS, PAL, ROOM_KEYS } from '../lib/icons';
@@ -49,7 +49,12 @@ function ItemPanel({ it }: { it: Item }) {
             {t('ins.width', { mm: fmtMm(w.mm) })}{' '}
             <Tag kind={w.verified ? 'ok' : 'warn'} title={t(sourceKey(d.width.source))}>{w.verified ? t('ins.verified') : t('ins.unverified')}</Tag>
           </div>
-          <a className="lnk" href={siteSearch(d.series)} target="_blank" rel="noreferrer">{t('res.search')} <Icon n="ext" s={13} /></a>
+          {(() => {
+            const url = deviceLink(d, it.variantId);
+            return url
+              ? <a className="lnk" href={url} target="_blank" rel="noreferrer">{t('site.price')} <Icon n="ext" s={13} /></a>
+              : <span className="nolnk">{t('site.missing')}</span>;
+          })()}
         </div>
       </div>
       {!w.verified && <div className="hint warn">{t('ins.source', { s: t(sourceKey(d.width.source)) })}</div>}

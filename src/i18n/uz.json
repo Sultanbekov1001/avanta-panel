@@ -231,5 +231,8 @@
   "src.digitop": "DigiTOP kartochkasi: modul soni × 18 mm — mm da tekshirilmagan",
   "src.none": "kartochka va katalog yo‘q — eni noma’lum, qutblar × 18 mm deb olindi",
   "src.external": "shchitdan tashqarida",
-  "res.previewOnly": "Bu ko‘rib chiqish nusxasi: bu yerda PDF yuklab olish o‘chirilgan. Varaq ko‘rinishi chopdagidek."
+  "res.previewOnly": "Bu ko‘rib chiqish nusxasi: bu yerda PDF yuklab olish o‘chirilgan. Varaq ko‘rinishi chopdagidek.",
+  "site.missing": "saytda hali yo‘q",
+  "site.open": "Saytda ko‘rish",
+  "site.price": "narxni saytdan ko‘ring"
 }
