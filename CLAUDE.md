@@ -4,7 +4,7 @@ Bu fayl har bir sessiya boshida o'qiladi. Unda loyihaning maqsadi, qabul qilinga
 qarorlar va ishlash qoidalari turadi. Qaror o'zgarsa, avval shu fayl yangilanadi,
 keyin kod.
 
-Oxirgi yangilanish: 2026-11-29 (dizayn tasdiqlandi, kodga o'tildi)
+Oxirgi yangilanish: 2026-11-29 (dizayn tasdiqlandi, 1-bosqich kodi boshlandi)
 
 ## 1. Loyiha nima
 
@@ -147,12 +147,17 @@ Mahsulot va narx bu panelga qo'shilmaydi: ular mavjud Avanta sayt panelida yurit
 - Saytga ulanish kaliti faqat o'qishga ruxsatli bo'ladi.
 - Kalit kerak bo'lgan har qanday so'rov brauzerdan emas, server qismidan yuboriladi.
 
-## 11. Texnik asos (ishchi taxmin, birinchi kod bilan aniqlanadi)
+## 11. Texnik asos (1-bosqich kodi bilan aniqlandi)
 
-- Brauzerda ishlaydigan ilova, TypeScript.
-- PDF brauzerning o'zida yasaladi, serverga yuborilmaydi.
-- Ma'lumot `data/` papkasidagi fayllarda: qurilmalar, qoidalar, belgilar.
+- Brauzerda ishlaydigan ilova: Vite, React, TypeScript, holat — zustand.
+- PDF brauzerning o'zida yasaladi (pdf-lib), serverga yuborilmaydi.
+- Ekrandagi yorliq va PDF bitta dvigateldan (`src/lib/label.ts`) chiziladi, o'lcham mm da,
+  matn kengligi shu TTF shriftdan o'lchanadi. Shriftlar: Fira Sans Condensed, Geist Mono (OFL).
+- Ma'lumot `data/` papkasidagi fayllarda. Qurilmalar `data/devices.json` —
+  `scripts/build_devices.py` Drive eksportidan yig'adi. Qoidalar jadvali hali yo'q.
 - Loyiha foydalanuvchi brauzerida saqlanadi, birinchi versiyada ro'yxatdan o'tish yo'q.
+- Shablonda nominal tanlanmaydi (bo'sh qoladi, tekshiruv eslatadi). Elektrik tanlagan
+  nominal shu qurilma keyingi safar qo'shilganda takrorlanadi — bu foydalanuvchi tanlovi, tavsiya emas.
 
 ## 12. Ishlash tartibi
 

@@ -1,0 +1,4244 @@
+{
+ "generated": "Drive eksportidan",
+ "note": "Narx yozilmaydi; eni manbasi har qurilmada",
+ "devices": [
+  {
+   "id": "cnc-ycb7-63n-1p",
+   "brand": "CNC Electric",
+   "series": "YCB7-63N",
+   "poles": "1P",
+   "kind": "mcb",
+   "prefix": "QF",
+   "name": {
+    "uz": "Avtomatik o‘chirgich YCB7-63N 1P",
+    "ru": "Автоматический выключатель YCB7-63N 1P"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 17.8,
+    "modules": 1.0,
+    "source": "CNC katalogi (Drive: tavsiflar, \"Ширина, мм\")",
+    "verified": true
+   },
+   "image": {
+    "front": "devices/front/cnc-ycb7-63n-1p.webp",
+    "ratio": 4.2156,
+    "isFront": true,
+    "card": "devices/card/cnc-ycb7-63n-1p.webp"
+   },
+   "variants": [
+    {
+     "id": "mcb-ycb7-63N-1p-c1-001",
+     "label": "C1",
+     "curve": "C",
+     "amps": "1",
+     "priceNo": "1",
+     "nameRu": "Автоматический выключатель YCB7-63N 1P C01А 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-1p-c1-004",
+     "label": "C4",
+     "curve": "C",
+     "amps": "4",
+     "priceNo": "2",
+     "nameRu": "Автоматический выключатель YCB7-63N 1P C04А 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-1p-c1-006",
+     "label": "C6",
+     "curve": "C",
+     "amps": "6",
+     "priceNo": "3",
+     "nameRu": "Автоматический выключатель YCB7-63N 1P C06A 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-1p-c1-010",
+     "label": "C10",
+     "curve": "C",
+     "amps": "10",
+     "priceNo": "4",
+     "nameRu": "Автоматический выключатель YCB7-63N 1P C10А 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-1p-c1-016",
+     "label": "C16",
+     "curve": "C",
+     "amps": "16",
+     "priceNo": "5",
+     "nameRu": "Автоматический выключатель YCB7-63N 1P C16A 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-1p-c1-020",
+     "label": "C20",
+     "curve": "C",
+     "amps": "20",
+     "priceNo": "6",
+     "nameRu": "Автоматический выключатель YCB7-63N 1P C20A 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-1p-c1-025",
+     "label": "C25",
+     "curve": "C",
+     "amps": "25",
+     "priceNo": "7",
+     "nameRu": "Автоматический выключатель YCB7-63N 1P C25A 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-1p-c1-032",
+     "label": "C32",
+     "curve": "C",
+     "amps": "32",
+     "priceNo": "8",
+     "nameRu": "Автоматический выключатель YCB7-63N 1P C32A 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-1p-c1-040",
+     "label": "C40",
+     "curve": "C",
+     "amps": "40",
+     "priceNo": "9",
+     "nameRu": "Автоматический выключатель YCB7-63N 1P C40A 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-1p-c1-050",
+     "label": "C50",
+     "curve": "C",
+     "amps": "50",
+     "priceNo": "10",
+     "nameRu": "Автоматический выключатель YCB7-63N 1P C50А 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-1p-c1-063",
+     "label": "C63",
+     "curve": "C",
+     "amps": "63",
+     "priceNo": "11",
+     "nameRu": "Автоматический выключатель YCB7-63N 1P C63A 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-1p-b1-002",
+     "label": "B2",
+     "curve": "B",
+     "amps": "2",
+     "priceNo": "83",
+     "nameRu": "Автоматический выключатель YCB7-63N 1P B02A 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-1p-b1-006",
+     "label": "B6",
+     "curve": "B",
+     "amps": "6",
+     "priceNo": "84",
+     "nameRu": "Автоматический выключатель YCB7-63N 1P B06А 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-1p-b1-010",
+     "label": "B10",
+     "curve": "B",
+     "amps": "10",
+     "priceNo": "85",
+     "nameRu": "Автоматический выключатель YCB7-63N 1P B10A 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-1p-b1-016",
+     "label": "B16",
+     "curve": "B",
+     "amps": "16",
+     "priceNo": "86",
+     "nameRu": "Автоматический выключатель YCB7-63N 1P B16A 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-1p-b1-025",
+     "label": "B25",
+     "curve": "B",
+     "amps": "25",
+     "priceNo": "87",
+     "nameRu": "Автоматический выключатель YCB7-63N 1P B25A 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-1p-b1-032",
+     "label": "B32",
+     "curve": "B",
+     "amps": "32",
+     "priceNo": "88",
+     "nameRu": "Автоматический выключатель YCB7-63N 1P B32A 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-1p-b1-040",
+     "label": "B40",
+     "curve": "B",
+     "amps": "40",
+     "priceNo": "89",
+     "nameRu": "Автоматический выключатель YCB7-63N 1P B40A 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-1p-b1-063",
+     "label": "B63",
+     "curve": "B",
+     "amps": "63",
+     "priceNo": "90",
+     "nameRu": "Автоматический выключатель YCB7-63N 1P B63A 6kA"
+    }
+   ],
+   "icn": "6 kA"
+  },
+  {
+   "id": "cnc-ycb6-63h-1p",
+   "brand": "CNC Electric",
+   "series": "YCB6-63H",
+   "poles": "1P",
+   "kind": "mcb",
+   "prefix": "QF",
+   "name": {
+    "uz": "Avtomatik o‘chirgich YCB6-63H 1P",
+    "ru": "Автоматический выключатель YCB6-63H 1P"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 17.8,
+    "modules": 1.0,
+    "source": "CNC katalogi (Drive: tavsiflar, \"Ширина, мм\")",
+    "verified": true
+   },
+   "image": {
+    "front": "devices/front/cnc-ycb6-63h-1p.webp",
+    "ratio": 4.2667,
+    "isFront": true,
+    "card": "devices/card/cnc-ycb6-63h-1p.webp"
+   },
+   "variants": [
+    {
+     "id": "mcb-ycb6-63H-1p-c1-001",
+     "label": "C1",
+     "curve": "C",
+     "amps": "1",
+     "priceNo": "12",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 1P C1A"
+    },
+    {
+     "id": "mcb-ycb6-63H-1p-c1-002",
+     "label": "C2",
+     "curve": "C",
+     "amps": "2",
+     "priceNo": "13",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 1P C2A"
+    },
+    {
+     "id": "mcb-ycb6-63H-1p-c1-004",
+     "label": "C4",
+     "curve": "C",
+     "amps": "4",
+     "priceNo": "14",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 1P C4A"
+    },
+    {
+     "id": "mcb-ycb6-63H-1p-c1-006",
+     "label": "C6",
+     "curve": "C",
+     "amps": "6",
+     "priceNo": "15",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 1P C6A"
+    },
+    {
+     "id": "mcb-ycb6-63H-1p-c1-010",
+     "label": "C10",
+     "curve": "C",
+     "amps": "10",
+     "priceNo": "16",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 1P C10A"
+    },
+    {
+     "id": "mcb-ycb6-63H-1p-c1-016",
+     "label": "C16",
+     "curve": "C",
+     "amps": "16",
+     "priceNo": "17",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 1P C16A"
+    },
+    {
+     "id": "mcb-ycb6-63H-1p-c1-020",
+     "label": "C20",
+     "curve": "C",
+     "amps": "20",
+     "priceNo": "18",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 1P C20A"
+    },
+    {
+     "id": "mcb-ycb6-63H-1p-c1-025",
+     "label": "C25",
+     "curve": "C",
+     "amps": "25",
+     "priceNo": "19",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 1P C25A"
+    },
+    {
+     "id": "mcb-ycb6-63H-1p-c1-032",
+     "label": "C32",
+     "curve": "C",
+     "amps": "32",
+     "priceNo": "20",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 1P C32A"
+    },
+    {
+     "id": "mcb-ycb6-63H-1p-c1-040",
+     "label": "C40",
+     "curve": "C",
+     "amps": "40",
+     "priceNo": "21",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 1P C40A"
+    },
+    {
+     "id": "mcb-ycb6-63H-1p-c1-050",
+     "label": "C50",
+     "curve": "C",
+     "amps": "50",
+     "priceNo": "22",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 1P C50A"
+    },
+    {
+     "id": "mcb-ycb6-63H-1p-c1-063",
+     "label": "C63",
+     "curve": "C",
+     "amps": "63",
+     "priceNo": "23",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 1P C63A"
+    },
+    {
+     "id": "mcb-ycb6-63H-1p-b1-004",
+     "label": "B4",
+     "curve": "B",
+     "amps": "4",
+     "priceNo": "91",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 1P B4A"
+    },
+    {
+     "id": "mcb-ycb6-63H-1p-b1-006",
+     "label": "B6",
+     "curve": "B",
+     "amps": "6",
+     "priceNo": "92",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 1P B6A"
+    },
+    {
+     "id": "mcb-ycb6-63H-1p-b1-010",
+     "label": "B10",
+     "curve": "B",
+     "amps": "10",
+     "priceNo": "93",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 1P B10A"
+    },
+    {
+     "id": "mcb-ycb6-63H-1p-b1-016",
+     "label": "B16",
+     "curve": "B",
+     "amps": "16",
+     "priceNo": "94",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 1P B16A"
+    },
+    {
+     "id": "mcb-ycb6-63H-1p-b1-025",
+     "label": "B25",
+     "curve": "B",
+     "amps": "25",
+     "priceNo": "95",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 1P B25A"
+    },
+    {
+     "id": "mcb-ycb6-63H-1p-b1-032",
+     "label": "B32",
+     "curve": "B",
+     "amps": "32",
+     "priceNo": "96",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 1P B32A"
+    },
+    {
+     "id": "mcb-ycb6-63H-1p-b1-040",
+     "label": "B40",
+     "curve": "B",
+     "amps": "40",
+     "priceNo": "97",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 1P B40A"
+    },
+    {
+     "id": "mcb-ycb6-63H-1p-b1-063",
+     "label": "B63",
+     "curve": "B",
+     "amps": "63",
+     "priceNo": "98",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 1P B63A"
+    }
+   ],
+   "icn": "6 kA"
+  },
+  {
+   "id": "cnc-ycb7-63n-2p",
+   "brand": "CNC Electric",
+   "series": "YCB7-63N",
+   "poles": "2P",
+   "kind": "mcb",
+   "prefix": "QF",
+   "name": {
+    "uz": "Avtomatik o‘chirgich YCB7-63N 2P",
+    "ru": "Автоматический выключатель YCB7-63N 2P"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 35.6,
+    "modules": 2.0,
+    "source": "CNC katalogi (Drive: tavsiflar, \"Ширина, мм\")",
+    "verified": true
+   },
+   "image": {
+    "front": "devices/front/cnc-ycb7-63n-2p.webp",
+    "ratio": 2.1333,
+    "isFront": true,
+    "card": "devices/card/cnc-ycb7-63n-2p.webp"
+   },
+   "variants": [
+    {
+     "id": "mcb-ycb7-63N-2p-c1-002",
+     "label": "C2",
+     "curve": "C",
+     "amps": "2",
+     "priceNo": "25",
+     "nameRu": "Автоматический выключатель YCB7-63N 2P C02А 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-2p-c1-004",
+     "label": "C4",
+     "curve": "C",
+     "amps": "4",
+     "priceNo": "26",
+     "nameRu": "Автоматический выключатель YCB7-63N 2P C04А 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-2p-c1-006",
+     "label": "C6",
+     "curve": "C",
+     "amps": "6",
+     "priceNo": "27",
+     "nameRu": "Автоматический выключатель YCB7-63N 2P C06А 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-2p-c1-010",
+     "label": "C10",
+     "curve": "C",
+     "amps": "10",
+     "priceNo": "28",
+     "nameRu": "Автоматический выключатель YCB7-63N 2P C10А 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-2p-c1-016",
+     "label": "C16",
+     "curve": "C",
+     "amps": "16",
+     "priceNo": "29",
+     "nameRu": "Автоматический выключатель YCB7-63N 2P C16А 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-2p-c1-025",
+     "label": "C25",
+     "curve": "C",
+     "amps": "25",
+     "priceNo": "30",
+     "nameRu": "Автоматический выключатель YCB7-63N 2P C25А 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-2p-c1-032",
+     "label": "C32",
+     "curve": "C",
+     "amps": "32",
+     "priceNo": "31",
+     "nameRu": "Автоматический выключатель YCB7-63N 2P C32А 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-2p-c1-040",
+     "label": "C40",
+     "curve": "C",
+     "amps": "40",
+     "priceNo": "32",
+     "nameRu": "Автоматический выключатель YCB7-63N 2P C40А 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-2p-c1-050",
+     "label": "C50",
+     "curve": "C",
+     "amps": "50",
+     "priceNo": "33",
+     "nameRu": "Автоматический выключатель YCB7-63N 2P C50А 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-2p-c1-063",
+     "label": "C63",
+     "curve": "C",
+     "amps": "63",
+     "priceNo": "34",
+     "nameRu": "Автоматический выключатель YCB7-63N 2P C63А 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-2p-b1-002",
+     "label": "B2",
+     "curve": "B",
+     "amps": "2",
+     "priceNo": "99",
+     "nameRu": "Автоматический выключатель YCB7-63N 2P B02A 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-2p-b1-004",
+     "label": "B4",
+     "curve": "B",
+     "amps": "4",
+     "priceNo": "100",
+     "nameRu": "Автоматический выключатель YCB7-63N 2P B04A 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-2p-b1-006",
+     "label": "B6",
+     "curve": "B",
+     "amps": "6",
+     "priceNo": "101",
+     "nameRu": "Автоматический выключатель YBC7-63N 2P B06А 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-2p-b1-016",
+     "label": "B16",
+     "curve": "B",
+     "amps": "16",
+     "priceNo": "102",
+     "nameRu": "Автоматический выключатель YCB7-63N 2P B16A 6kA"
+    }
+   ],
+   "icn": "6 kA"
+  },
+  {
+   "id": "cnc-ycb6-63h-2p",
+   "brand": "CNC Electric",
+   "series": "YCB6-63H",
+   "poles": "2P",
+   "kind": "mcb",
+   "prefix": "QF",
+   "name": {
+    "uz": "Avtomatik o‘chirgich YCB6-63H 2P",
+    "ru": "Автоматический выключатель YCB6-63H 2P"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 35.6,
+    "modules": 2.0,
+    "source": "CNC katalogi (Drive: tavsiflar, \"Ширина, мм\")",
+    "verified": true
+   },
+   "image": {
+    "front": "devices/front/cnc-ycb6-63h-2p.webp",
+    "ratio": 2.2,
+    "isFront": true,
+    "card": "devices/card/cnc-ycb6-63h-2p.webp"
+   },
+   "variants": [
+    {
+     "id": "mcb-ycb6-63H-2p-c1-002",
+     "label": "C2",
+     "curve": "C",
+     "amps": "2",
+     "priceNo": "35",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 2P C2A"
+    },
+    {
+     "id": "mcb-ycb6-63H-2p-c1-004",
+     "label": "C4",
+     "curve": "C",
+     "amps": "4",
+     "priceNo": "36",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 2P C4A"
+    },
+    {
+     "id": "mcb-ycb6-63H-2p-c1-006",
+     "label": "C6",
+     "curve": "C",
+     "amps": "6",
+     "priceNo": "37",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 2P C6A"
+    },
+    {
+     "id": "mcb-ycb6-63H-2p-c1-010",
+     "label": "C10",
+     "curve": "C",
+     "amps": "10",
+     "priceNo": "38",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 2P C10A"
+    },
+    {
+     "id": "mcb-ycb6-63H-2p-c1-016",
+     "label": "C16",
+     "curve": "C",
+     "amps": "16",
+     "priceNo": "39",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 2P C16A"
+    },
+    {
+     "id": "mcb-ycb6-63H-2p-c1-025",
+     "label": "C25",
+     "curve": "C",
+     "amps": "25",
+     "priceNo": "40",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 2P C25A"
+    },
+    {
+     "id": "mcb-ycb6-63H-2p-c1-032",
+     "label": "C32",
+     "curve": "C",
+     "amps": "32",
+     "priceNo": "41",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 2P C32A"
+    },
+    {
+     "id": "mcb-ycb6-63H-2p-c1-040",
+     "label": "C40",
+     "curve": "C",
+     "amps": "40",
+     "priceNo": "42",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 2P C40A"
+    },
+    {
+     "id": "mcb-ycb6-63H-2p-c1-050",
+     "label": "C50",
+     "curve": "C",
+     "amps": "50",
+     "priceNo": "43",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 2P C50A"
+    },
+    {
+     "id": "mcb-ycb6-63H-2p-c1-063",
+     "label": "C63",
+     "curve": "C",
+     "amps": "63",
+     "priceNo": "44",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 2P C63A"
+    },
+    {
+     "id": "mcb-ycb6-63H-2p-b1-002",
+     "label": "B2",
+     "curve": "B",
+     "amps": "2",
+     "priceNo": "103",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 2P B2A"
+    },
+    {
+     "id": "mcb-ycb6-63H-2p-b1-004",
+     "label": "B4",
+     "curve": "B",
+     "amps": "4",
+     "priceNo": "104",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 2P B4A"
+    },
+    {
+     "id": "mcb-ycb6-63H-2p-b1-006",
+     "label": "B6",
+     "curve": "B",
+     "amps": "6",
+     "priceNo": "105",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 2P B6A"
+    },
+    {
+     "id": "mcb-ycb6-63H-2p-b1-010",
+     "label": "B10",
+     "curve": "B",
+     "amps": "10",
+     "priceNo": "106",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 2P B10A"
+    },
+    {
+     "id": "mcb-ycb6-63H-2p-b1-016",
+     "label": "B16",
+     "curve": "B",
+     "amps": "16",
+     "priceNo": "107",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 2P B16A"
+    },
+    {
+     "id": "mcb-ycb6-63H-2p-b1-025",
+     "label": "B25",
+     "curve": "B",
+     "amps": "25",
+     "priceNo": "108",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 2P B25A"
+    },
+    {
+     "id": "mcb-ycb6-63H-2p-b1-032",
+     "label": "B32",
+     "curve": "B",
+     "amps": "32",
+     "priceNo": "109",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 2P B32A"
+    },
+    {
+     "id": "mcb-ycb6-63H-2p-b1-040",
+     "label": "B40",
+     "curve": "B",
+     "amps": "40",
+     "priceNo": "110",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 2P B40A"
+    },
+    {
+     "id": "mcb-ycb6-63H-2p-b1-063",
+     "label": "B63",
+     "curve": "B",
+     "amps": "63",
+     "priceNo": "111",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 2P B63A"
+    }
+   ],
+   "icn": "6 kA"
+  },
+  {
+   "id": "cnc-ycb7-63n-3p",
+   "brand": "CNC Electric",
+   "series": "YCB7-63N",
+   "poles": "3P",
+   "kind": "mcb",
+   "prefix": "QF",
+   "name": {
+    "uz": "Avtomatik o‘chirgich YCB7-63N 3P",
+    "ru": "Автоматический выключатель YCB7-63N 3P"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 53.4,
+    "modules": 3.0,
+    "source": "CNC katalogi (Drive: tavsiflar, \"Ширина, мм\")",
+    "verified": true
+   },
+   "image": {
+    "front": "devices/front/cnc-ycb7-63n-3p.webp",
+    "ratio": 1.4309,
+    "isFront": true,
+    "card": "devices/card/cnc-ycb7-63n-3p.webp"
+   },
+   "variants": [
+    {
+     "id": "mcb-ycb7-63N-3p-c1-002",
+     "label": "C2",
+     "curve": "C",
+     "amps": "2",
+     "priceNo": "45",
+     "nameRu": "Автоматический выключатель YCB7-63N 3P C02А 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-3p-c1-003",
+     "label": "C3",
+     "curve": "C",
+     "amps": "3",
+     "priceNo": "46",
+     "nameRu": "Автоматический выключатель YCB7-63N 3P C03А 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-3p-c1-004",
+     "label": "C4",
+     "curve": "C",
+     "amps": "4",
+     "priceNo": "47",
+     "nameRu": "Автоматический выключатель YCB7-63N 3P C04А 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-3p-c1-006",
+     "label": "C6",
+     "curve": "C",
+     "amps": "6",
+     "priceNo": "48",
+     "nameRu": "Автоматический выключатель YCB7-63N 3P C06А 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-3p-c1-010",
+     "label": "C10",
+     "curve": "C",
+     "amps": "10",
+     "priceNo": "49",
+     "nameRu": "Автоматический выключатель YCB7-63N 3P C10А 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-3p-c1-016",
+     "label": "C16",
+     "curve": "C",
+     "amps": "16",
+     "priceNo": "50",
+     "nameRu": "Автоматический выключатель YCB7-63N 3P C16А 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-3p-c1-020",
+     "label": "C20",
+     "curve": "C",
+     "amps": "20",
+     "priceNo": "51",
+     "nameRu": "Автоматический выключатель YCB7-63N 3P C20А 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-3p-c1-025",
+     "label": "C25",
+     "curve": "C",
+     "amps": "25",
+     "priceNo": "52",
+     "nameRu": "Автоматический выключатель YCB7-63N 3P C25А 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-3p-c1-032",
+     "label": "C32",
+     "curve": "C",
+     "amps": "32",
+     "priceNo": "53",
+     "nameRu": "Автоматический выключатель YCB7-63N 3P C32А 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-3p-c1-040",
+     "label": "C40",
+     "curve": "C",
+     "amps": "40",
+     "priceNo": "54",
+     "nameRu": "Автоматический выключатель YCB7-63N 3P C40А 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-3p-c1-050",
+     "label": "C50",
+     "curve": "C",
+     "amps": "50",
+     "priceNo": "55",
+     "nameRu": "Автоматический выключатель YCB7-63N 3P C50А 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-3p-c1-063",
+     "label": "C63",
+     "curve": "C",
+     "amps": "63",
+     "priceNo": "56",
+     "nameRu": "Автоматический выключатель YCB7-63N 3P C63А 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-3p-b1-002",
+     "label": "B2",
+     "curve": "B",
+     "amps": "2",
+     "priceNo": "112",
+     "nameRu": "Автоматический выключатель YBC7-63N 3P B2А 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-3p-b1-010",
+     "label": "B10",
+     "curve": "B",
+     "amps": "10",
+     "priceNo": "113",
+     "nameRu": "Автоматический выключатель YCB7-63N 3P B10A 6kA"
+    }
+   ],
+   "icn": "6 kA"
+  },
+  {
+   "id": "cnc-ycb6-63h-3p",
+   "brand": "CNC Electric",
+   "series": "YCB6-63H",
+   "poles": "3P",
+   "kind": "mcb",
+   "prefix": "QF",
+   "name": {
+    "uz": "Avtomatik o‘chirgich YCB6-63H 3P",
+    "ru": "Автоматический выключатель YCB6-63H 3P"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 53.4,
+    "modules": 3.0,
+    "source": "CNC katalogi (Drive: tavsiflar, \"Ширина, мм\")",
+    "verified": true
+   },
+   "image": {
+    "front": "devices/front/cnc-ycb6-63h-3p.webp",
+    "ratio": 1.4697,
+    "isFront": true,
+    "card": "devices/card/cnc-ycb6-63h-3p.webp"
+   },
+   "variants": [
+    {
+     "id": "mcb-ycb6-63H-3p-c1-002",
+     "label": "C2",
+     "curve": "C",
+     "amps": "2",
+     "priceNo": "57",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 3P C2A"
+    },
+    {
+     "id": "mcb-ycb6-63H-3p-c1-004",
+     "label": "C4",
+     "curve": "C",
+     "amps": "4",
+     "priceNo": "58",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 3P C4A"
+    },
+    {
+     "id": "mcb-ycb6-63H-3p-c1-006",
+     "label": "C6",
+     "curve": "C",
+     "amps": "6",
+     "priceNo": "59",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 3P C6A"
+    },
+    {
+     "id": "mcb-ycb6-63H-3p-c1-010",
+     "label": "C10",
+     "curve": "C",
+     "amps": "10",
+     "priceNo": "60",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 3P C10A"
+    },
+    {
+     "id": "mcb-ycb6-63H-3p-c1-016",
+     "label": "C16",
+     "curve": "C",
+     "amps": "16",
+     "priceNo": "61",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 3P C16A"
+    },
+    {
+     "id": "mcb-ycb6-63H-3p-c1-020",
+     "label": "C20",
+     "curve": "C",
+     "amps": "20",
+     "priceNo": "62",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 3P C20A"
+    },
+    {
+     "id": "mcb-ycb6-63H-3p-c1-025",
+     "label": "C25",
+     "curve": "C",
+     "amps": "25",
+     "priceNo": "63",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 3P C25A"
+    },
+    {
+     "id": "mcb-ycb6-63H-3p-c1-032",
+     "label": "C32",
+     "curve": "C",
+     "amps": "32",
+     "priceNo": "64",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 3P C32A"
+    },
+    {
+     "id": "mcb-ycb6-63H-3p-c1-040",
+     "label": "C40",
+     "curve": "C",
+     "amps": "40",
+     "priceNo": "65",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 3P C40A"
+    },
+    {
+     "id": "mcb-ycb6-63H-3p-c1-050",
+     "label": "C50",
+     "curve": "C",
+     "amps": "50",
+     "priceNo": "66",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 3P C50A"
+    },
+    {
+     "id": "mcb-ycb6-63H-3p-c1-063",
+     "label": "C63",
+     "curve": "C",
+     "amps": "63",
+     "priceNo": "67",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 3P C63A"
+    },
+    {
+     "id": "mcb-ycb6-63H-3p-b1-002",
+     "label": "B2",
+     "curve": "B",
+     "amps": "2",
+     "priceNo": "114",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 3P B2A"
+    },
+    {
+     "id": "mcb-ycb6-63H-3p-b1-004",
+     "label": "B4",
+     "curve": "B",
+     "amps": "4",
+     "priceNo": "115",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 3P B4A"
+    },
+    {
+     "id": "mcb-ycb6-63H-3p-b1-006",
+     "label": "B6",
+     "curve": "B",
+     "amps": "6",
+     "priceNo": "116",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 3P B6A"
+    },
+    {
+     "id": "mcb-ycb6-63H-3p-b1-010",
+     "label": "B10",
+     "curve": "B",
+     "amps": "10",
+     "priceNo": "117",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 3P B10A"
+    },
+    {
+     "id": "mcb-ycb6-63H-3p-b1-016",
+     "label": "B16",
+     "curve": "B",
+     "amps": "16",
+     "priceNo": "118",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 3P B16A"
+    },
+    {
+     "id": "mcb-ycb6-63H-3p-b1-025",
+     "label": "B25",
+     "curve": "B",
+     "amps": "25",
+     "priceNo": "119",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 3P B25A"
+    },
+    {
+     "id": "mcb-ycb6-63H-3p-b1-032",
+     "label": "B32",
+     "curve": "B",
+     "amps": "32",
+     "priceNo": "120",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 3P B32A"
+    },
+    {
+     "id": "mcb-ycb6-63H-3p-b1-040",
+     "label": "B40",
+     "curve": "B",
+     "amps": "40",
+     "priceNo": "121",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 3P B40A"
+    },
+    {
+     "id": "mcb-ycb6-63H-3p-b1-063",
+     "label": "B63",
+     "curve": "B",
+     "amps": "63",
+     "priceNo": "122",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 3P B63A"
+    }
+   ],
+   "icn": "6 kA"
+  },
+  {
+   "id": "cnc-ycb7-63n-4p",
+   "brand": "CNC Electric",
+   "series": "YCB7-63N",
+   "poles": "4P",
+   "kind": "mcb",
+   "prefix": "QF",
+   "name": {
+    "uz": "Avtomatik o‘chirgich YCB7-63N 4P",
+    "ru": "Автоматический выключатель YCB7-63N 4P"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 71.2,
+    "modules": 4.0,
+    "source": "CNC katalogi (Drive: tavsiflar, \"Ширина, мм\")",
+    "verified": true
+   },
+   "image": {
+    "front": "devices/front/cnc-ycb7-63n-4p.webp",
+    "ratio": 1.0732,
+    "isFront": true,
+    "card": "devices/card/cnc-ycb7-63n-4p.webp"
+   },
+   "variants": [
+    {
+     "id": "mcb-ycb7-63N-4p-c1-004",
+     "label": "C4",
+     "curve": "C",
+     "amps": "4",
+     "priceNo": "68",
+     "nameRu": "Автоматический выключатель YCB7-63N 4P C04А 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-4p-c1-010",
+     "label": "C10",
+     "curve": "C",
+     "amps": "10",
+     "priceNo": "69",
+     "nameRu": "Автоматический выключатель YCB7-63N 4P C10А 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-4p-c1-016",
+     "label": "C16",
+     "curve": "C",
+     "amps": "16",
+     "priceNo": "70",
+     "nameRu": "Автоматический выключатель YCB7-63N 4P C16А 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-4p-c1-025",
+     "label": "C25",
+     "curve": "C",
+     "amps": "25",
+     "priceNo": "71",
+     "nameRu": "Автоматический выключатель YCB7-63N 4P C25А 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-4p-c1-032",
+     "label": "C32",
+     "curve": "C",
+     "amps": "32",
+     "priceNo": "72",
+     "nameRu": "Автоматический выключатель YCB7-63N 4P C32А 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-4p-c1-040",
+     "label": "C40",
+     "curve": "C",
+     "amps": "40",
+     "priceNo": "73",
+     "nameRu": "Автоматический выключатель YCB7-63N 4P C40А 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-4p-c1-050",
+     "label": "C50",
+     "curve": "C",
+     "amps": "50",
+     "priceNo": "74",
+     "nameRu": "Автоматический выключатель YCB7-63N 4P C50А 6kA"
+    },
+    {
+     "id": "mcb-ycb7-63N-4p-c1-063",
+     "label": "C63",
+     "curve": "C",
+     "amps": "63",
+     "priceNo": "75",
+     "nameRu": "Автоматический выключатель YCB7-63N 4P C63А 6kA"
+    }
+   ],
+   "icn": "6 kA"
+  },
+  {
+   "id": "cnc-ycb6-63h-4p",
+   "brand": "CNC Electric",
+   "series": "YCB6-63H",
+   "poles": "4P",
+   "kind": "mcb",
+   "prefix": "QF",
+   "name": {
+    "uz": "Avtomatik o‘chirgich YCB6-63H 4P",
+    "ru": "Автоматический выключатель YCB6-63H 4P"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 71.2,
+    "modules": 4.0,
+    "source": "CNC katalogi (Drive: tavsiflar, \"Ширина, мм\")",
+    "verified": true
+   },
+   "image": {
+    "front": "devices/front/cnc-ycb6-63h-4p.webp",
+    "ratio": 1.1157,
+    "isFront": true,
+    "card": "devices/card/cnc-ycb6-63h-4p.webp"
+   },
+   "variants": [
+    {
+     "id": "mcb-ycb6-63H-4p-c1-004",
+     "label": "C4",
+     "curve": "C",
+     "amps": "4",
+     "priceNo": "76",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 4P C4A"
+    },
+    {
+     "id": "mcb-ycb6-63H-4p-c1-006",
+     "label": "C6",
+     "curve": "C",
+     "amps": "6",
+     "priceNo": "77",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 4P C6A"
+    },
+    {
+     "id": "mcb-ycb6-63H-4p-c1-010",
+     "label": "C10",
+     "curve": "C",
+     "amps": "10",
+     "priceNo": "78",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 4P C10A"
+    },
+    {
+     "id": "mcb-ycb6-63H-4p-c1-016",
+     "label": "C16",
+     "curve": "C",
+     "amps": "16",
+     "priceNo": "79",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 4P C16A"
+    },
+    {
+     "id": "mcb-ycb6-63H-4p-c1-025",
+     "label": "C25",
+     "curve": "C",
+     "amps": "25",
+     "priceNo": "80",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 4P C25A"
+    },
+    {
+     "id": "mcb-ycb6-63H-4p-c1-032",
+     "label": "C32",
+     "curve": "C",
+     "amps": "32",
+     "priceNo": "81",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 4P C32A"
+    },
+    {
+     "id": "mcb-ycb6-63H-4p-c1-050",
+     "label": "C50",
+     "curve": "C",
+     "amps": "50",
+     "priceNo": "82",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB6-63H 4P C50A"
+    }
+   ],
+   "icn": "6 kA"
+  },
+  {
+   "id": "cnc-ycb9-80m-1p",
+   "brand": "CNC Electric",
+   "series": "YCB9-80M",
+   "poles": "1P",
+   "kind": "mcb",
+   "prefix": "QF",
+   "name": {
+    "uz": "Avtomatik o‘chirgich YCB9-80M 1P",
+    "ru": "Автоматический выключатель YCB9-80M 1P"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 17.8,
+    "modules": 1.0,
+    "source": "CNC katalogi (Drive: tavsiflar, \"Ширина, мм\")",
+    "verified": true
+   },
+   "image": {
+    "front": "devices/front/cnc-ycb9-80m-1p.webp",
+    "ratio": 4.2025,
+    "isFront": true,
+    "card": "devices/card/cnc-ycb9-80m-1p.webp"
+   },
+   "variants": [
+    {
+     "id": "mcb-ycb9-80M-1p-c1-001",
+     "label": "C1",
+     "curve": "C",
+     "amps": "1",
+     "priceNo": "128",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB9-80M 1P 1A 10kA"
+    },
+    {
+     "id": "mcb-ycb9-80M-1p-c1-002",
+     "label": "C2",
+     "curve": "C",
+     "amps": "2",
+     "priceNo": "129",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB9-80M 1P 2A 10kA"
+    },
+    {
+     "id": "mcb-ycb9-80M-1p-c1-004",
+     "label": "C4",
+     "curve": "C",
+     "amps": "4",
+     "priceNo": "130",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB9-80M 1P 4A 10kA"
+    },
+    {
+     "id": "mcb-ycb9-80M-1p-c1-006",
+     "label": "C6",
+     "curve": "C",
+     "amps": "6",
+     "priceNo": "131",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB9-80M 1P 6A 10kA"
+    },
+    {
+     "id": "mcb-ycb9-80M-1p-c1-010",
+     "label": "C10",
+     "curve": "C",
+     "amps": "10",
+     "priceNo": "132",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB9-80M 1P 10A 10kA"
+    },
+    {
+     "id": "mcb-ycb9-80M-1p-c1-016",
+     "label": "C16",
+     "curve": "C",
+     "amps": "16",
+     "priceNo": "133",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB9-80M 1P 16A 10kA"
+    },
+    {
+     "id": "mcb-ycb9-80M-1p-c1-025",
+     "label": "C25",
+     "curve": "C",
+     "amps": "25",
+     "priceNo": "134",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB9-80M 1P 25A 10kA"
+    },
+    {
+     "id": "mcb-ycb9-80M-1p-c1-032",
+     "label": "C32",
+     "curve": "C",
+     "amps": "32",
+     "priceNo": "135",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB9-80M 1P 32A 10kA"
+    },
+    {
+     "id": "mcb-ycb9-80M-1p-c1-040",
+     "label": "C40",
+     "curve": "C",
+     "amps": "40",
+     "priceNo": "136",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB9-80M 1P 40A 10kA"
+    },
+    {
+     "id": "mcb-ycb9-80M-1p-c1-050",
+     "label": "C50",
+     "curve": "C",
+     "amps": "50",
+     "priceNo": "137",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB9-80M 1P 50A 10kA"
+    },
+    {
+     "id": "mcb-ycb9-80M-1p-c1-063",
+     "label": "C63",
+     "curve": "C",
+     "amps": "63",
+     "priceNo": "138",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB9-80M 1P 63A 10kA"
+    },
+    {
+     "id": "mcb-ycb9-80M-1p-c1-080",
+     "label": "C80",
+     "curve": "C",
+     "amps": "80",
+     "priceNo": "139",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB9-80M 1P 80A 10kA"
+    }
+   ],
+   "icn": "10 kA"
+  },
+  {
+   "id": "cnc-ycb9-80m-2p",
+   "brand": "CNC Electric",
+   "series": "YCB9-80M",
+   "poles": "2P",
+   "kind": "mcb",
+   "prefix": "QF",
+   "name": {
+    "uz": "Avtomatik o‘chirgich YCB9-80M 2P",
+    "ru": "Автоматический выключатель YCB9-80M 2P"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 35.6,
+    "modules": 2.0,
+    "source": "CNC katalogi (Drive: tavsiflar, \"Ширина, мм\")",
+    "verified": true
+   },
+   "image": {
+    "front": "devices/front/cnc-ycb9-80m-2p.webp",
+    "ratio": 2.1224,
+    "isFront": true,
+    "card": "devices/card/cnc-ycb9-80m-2p.webp"
+   },
+   "variants": [
+    {
+     "id": "mcb-ycb9-80M-2p-c1-001",
+     "label": "C1",
+     "curve": "C",
+     "amps": "1",
+     "priceNo": "140",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB9-80M 2P 1A 10kA"
+    },
+    {
+     "id": "mcb-ycb9-80M-2p-c1-002",
+     "label": "C2",
+     "curve": "C",
+     "amps": "2",
+     "priceNo": "141",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB9-80M 2P 2A 10kA"
+    },
+    {
+     "id": "mcb-ycb9-80M-2p-c1-004",
+     "label": "C4",
+     "curve": "C",
+     "amps": "4",
+     "priceNo": "142",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB9-80M 2P 4A 10kA"
+    },
+    {
+     "id": "mcb-ycb9-80M-2p-c1-006",
+     "label": "C6",
+     "curve": "C",
+     "amps": "6",
+     "priceNo": "143",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB9-80M 2P 6A 10kA"
+    },
+    {
+     "id": "mcb-ycb9-80M-2p-c1-010",
+     "label": "C10",
+     "curve": "C",
+     "amps": "10",
+     "priceNo": "144",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB9-80M 2P 10A 10kA"
+    },
+    {
+     "id": "mcb-ycb9-80M-2p-c1-016",
+     "label": "C16",
+     "curve": "C",
+     "amps": "16",
+     "priceNo": "145",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB9-80M 2P 16A 10kA"
+    },
+    {
+     "id": "mcb-ycb9-80M-2p-c1-020",
+     "label": "C20",
+     "curve": "C",
+     "amps": "20",
+     "priceNo": "146",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB9-80M 2P 20A 10kA"
+    },
+    {
+     "id": "mcb-ycb9-80M-2p-c1-025",
+     "label": "C25",
+     "curve": "C",
+     "amps": "25",
+     "priceNo": "147",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB9-80M 2P 25A 10kA"
+    },
+    {
+     "id": "mcb-ycb9-80M-2p-c1-032",
+     "label": "C32",
+     "curve": "C",
+     "amps": "32",
+     "priceNo": "148",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB9-80M 2P 32A 10kA"
+    },
+    {
+     "id": "mcb-ycb9-80M-2p-c1-040",
+     "label": "C40",
+     "curve": "C",
+     "amps": "40",
+     "priceNo": "149",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB9-80M 2P 40A 10kA"
+    },
+    {
+     "id": "mcb-ycb9-80M-2p-c1-050",
+     "label": "C50",
+     "curve": "C",
+     "amps": "50",
+     "priceNo": "150",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB9-80M 2P 50A 10kA"
+    },
+    {
+     "id": "mcb-ycb9-80M-2p-c1-063",
+     "label": "C63",
+     "curve": "C",
+     "amps": "63",
+     "priceNo": "151",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB9-80M 2P 63A 10kA"
+    },
+    {
+     "id": "mcb-ycb9-80M-2p-c1-080",
+     "label": "C80",
+     "curve": "C",
+     "amps": "80",
+     "priceNo": "152",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB9-80M 2P 80A 10kA"
+    }
+   ],
+   "icn": "10 kA"
+  },
+  {
+   "id": "cnc-ycb9-80m-3p",
+   "brand": "CNC Electric",
+   "series": "YCB9-80M",
+   "poles": "3P",
+   "kind": "mcb",
+   "prefix": "QF",
+   "name": {
+    "uz": "Avtomatik o‘chirgich YCB9-80M 3P",
+    "ru": "Автоматический выключатель YCB9-80M 3P"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 53.4,
+    "modules": 3.0,
+    "source": "CNC katalogi (Drive: tavsiflar, \"Ширина, мм\")",
+    "verified": true
+   },
+   "image": {
+    "front": "devices/front/cnc-ycb9-80m-3p.webp",
+    "ratio": 1.455,
+    "isFront": true,
+    "card": "devices/card/cnc-ycb9-80m-3p.webp"
+   },
+   "variants": [
+    {
+     "id": "mcb-ycb9-80M-3p-c1-001",
+     "label": "C1",
+     "curve": "C",
+     "amps": "1",
+     "priceNo": "153",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB9-80M 3P 1A 10kA"
+    },
+    {
+     "id": "mcb-ycb9-80M-3p-c1-002",
+     "label": "C2",
+     "curve": "C",
+     "amps": "2",
+     "priceNo": "154",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB9-80M 3P 2A 10kA"
+    },
+    {
+     "id": "mcb-ycb9-80M-3p-c1-004",
+     "label": "C4",
+     "curve": "C",
+     "amps": "4",
+     "priceNo": "155",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB9-80M 3P 4A 10kA"
+    },
+    {
+     "id": "mcb-ycb9-80M-3p-c1-006",
+     "label": "C6",
+     "curve": "C",
+     "amps": "6",
+     "priceNo": "156",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB9-80M 3P 6A 10kA"
+    },
+    {
+     "id": "mcb-ycb9-80M-3p-c1-010",
+     "label": "C10",
+     "curve": "C",
+     "amps": "10",
+     "priceNo": "157",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB9-80M 3P 10A 10kA"
+    },
+    {
+     "id": "mcb-ycb9-80M-3p-c1-016",
+     "label": "C16",
+     "curve": "C",
+     "amps": "16",
+     "priceNo": "158",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB9-80M 3P 16A 10kA"
+    },
+    {
+     "id": "mcb-ycb9-80M-3p-c1-020",
+     "label": "C20",
+     "curve": "C",
+     "amps": "20",
+     "priceNo": "159",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB9-80M 3P 20A 10kA"
+    },
+    {
+     "id": "mcb-ycb9-80M-3p-c1-025",
+     "label": "C25",
+     "curve": "C",
+     "amps": "25",
+     "priceNo": "160",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB9-80M 3P 25A 10kA"
+    },
+    {
+     "id": "mcb-ycb9-80M-3p-c1-032",
+     "label": "C32",
+     "curve": "C",
+     "amps": "32",
+     "priceNo": "161",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB9-80M 3P 32A 10kA"
+    },
+    {
+     "id": "mcb-ycb9-80M-3p-c1-040",
+     "label": "C40",
+     "curve": "C",
+     "amps": "40",
+     "priceNo": "162",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB9-80M 3P 40A 10kA"
+    },
+    {
+     "id": "mcb-ycb9-80M-3p-c1-050",
+     "label": "C50",
+     "curve": "C",
+     "amps": "50",
+     "priceNo": "163",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB9-80M 3P 50A 10kA"
+    },
+    {
+     "id": "mcb-ycb9-80M-3p-c1-063",
+     "label": "C63",
+     "curve": "C",
+     "amps": "63",
+     "priceNo": "164",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB9-80M 3P 63A 10kA"
+    },
+    {
+     "id": "mcb-ycb9-80M-3p-c1-080",
+     "label": "C80",
+     "curve": "C",
+     "amps": "80",
+     "priceNo": "165",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB9-80M 3P 80A 10kA"
+    }
+   ],
+   "icn": "10 kA"
+  },
+  {
+   "id": "cnc-ycb9-80m-4p",
+   "brand": "CNC Electric",
+   "series": "YCB9-80M",
+   "poles": "4P",
+   "kind": "mcb",
+   "prefix": "QF",
+   "name": {
+    "uz": "Avtomatik o‘chirgich YCB9-80M 4P",
+    "ru": "Автоматический выключатель YCB9-80M 4P"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 71.2,
+    "modules": 4.0,
+    "source": "CNC katalogi (Drive: tavsiflar, \"Ширина, мм\")",
+    "verified": true
+   },
+   "image": {
+    "front": "devices/front/cnc-ycb9-80m-4p.webp",
+    "ratio": 1.1052,
+    "isFront": true,
+    "card": "devices/card/cnc-ycb9-80m-4p.webp"
+   },
+   "variants": [
+    {
+     "id": "mcb-ycb9-80M-4p-c1-020",
+     "label": "C20",
+     "curve": "C",
+     "amps": "20",
+     "priceNo": "166",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB9-80M 4P 20A 10kA"
+    },
+    {
+     "id": "mcb-ycb9-80M-4p-c1-032",
+     "label": "C32",
+     "curve": "C",
+     "amps": "32",
+     "priceNo": "167",
+     "nameRu": "АВТОМ. ВЫКЛ. YCB9-80M 4P 32A 10kA"
+    }
+   ],
+   "icn": "10 kA"
+  },
+  {
+   "id": "cnc-ycb9nl-40-1pn",
+   "brand": "CNC Electric",
+   "series": "YCB9NL-40",
+   "poles": "1P+N",
+   "kind": "rcbo",
+   "prefix": "QFD",
+   "name": {
+    "uz": "Difavtomat YCB9NL-40 1P+N",
+    "ru": "Дифавтомат YCB9NL-40 1P+N"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 18.0,
+    "modules": 1.0,
+    "source": "CNC katalogi (Drive: tavsiflar, \"Ширина, мм\")",
+    "verified": true
+   },
+   "image": {
+    "front": "devices/front/cnc-ycb9nl-40-1pn.webp",
+    "ratio": 4.5128,
+    "isFront": true,
+    "card": "devices/card/cnc-ycb9nl-40-1pn.webp"
+   },
+   "variants": [
+    {
+     "id": "rcbo-ycb9nl-40-1pn-c1-ac30-016",
+     "label": "C16",
+     "curve": "C",
+     "amps": "16",
+     "leakage": "",
+     "priceNo": "266",
+     "nameRu": "Автоматы дифф. YCB9NL-40 1P+N 16A"
+    },
+    {
+     "id": "rcbo-ycb9nl-40-1pn-c1-ac30-025",
+     "label": "C25",
+     "curve": "C",
+     "amps": "25",
+     "leakage": "",
+     "priceNo": "267",
+     "nameRu": "Автоматы дифф. YCB9NL-40 1P+N 25A"
+    },
+    {
+     "id": "rcbo-ycb9nl-40-1pn-c1-ac30-032",
+     "label": "C32",
+     "curve": "C",
+     "amps": "32",
+     "leakage": "",
+     "priceNo": "268",
+     "nameRu": "Автоматы дифф. YCB9NL-40 1P+N 32A"
+    },
+    {
+     "id": "rcbo-ycb9nl-40-1pn-c1-ac30-040",
+     "label": "C40",
+     "curve": "C",
+     "amps": "40",
+     "leakage": "",
+     "priceNo": "269",
+     "nameRu": "Автоматы дифф. YCB9NL-40 1P+N 40A"
+    }
+   ]
+  },
+  {
+   "id": "cnc-ycb7le-63y-1pn",
+   "brand": "CNC Electric",
+   "series": "YCB7LE-63Y",
+   "poles": "1P+N",
+   "kind": "rcbo",
+   "prefix": "QFD",
+   "name": {
+    "uz": "Difavtomat YCB7LE-63Y 1P+N",
+    "ru": "Дифавтомат YCB7LE-63Y 1P+N"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 35.4,
+    "modules": 2.0,
+    "source": "CNC katalogi (Drive: tavsiflar, \"Ширина, мм\")",
+    "verified": true
+   },
+   "image": {
+    "front": "devices/front/cnc-ycb7le-63y-1pn.webp",
+    "ratio": 2.0465,
+    "isFront": true,
+    "card": "devices/card/cnc-ycb7le-63y-1pn.webp"
+   },
+   "variants": [
+    {
+     "id": "rcbo-ycb7le-63Y-1pn-c1-ac30-010",
+     "label": "C10",
+     "curve": "C",
+     "amps": "10",
+     "leakage": "",
+     "priceNo": "270",
+     "nameRu": "Автоматы дифф. YCB7LE-63Y 1P+N C10A NEW TYPE"
+    },
+    {
+     "id": "rcbo-ycb7le-63Y-1pn-c1-ac30-016",
+     "label": "C16",
+     "curve": "C",
+     "amps": "16",
+     "leakage": "",
+     "priceNo": "271",
+     "nameRu": "Автоматы дифф. YCB7LE-63Y 1P+N C16A NEW TYPE"
+    },
+    {
+     "id": "rcbo-ycb7le-63Y-1pn-c1-ac30-020",
+     "label": "C20",
+     "curve": "C",
+     "amps": "20",
+     "leakage": "",
+     "priceNo": "272",
+     "nameRu": "Автоматы дифф. YCB7LE-63Y 1P+N C20A NEW TYPE"
+    },
+    {
+     "id": "rcbo-ycb7le-63Y-1pn-c1-ac30-025",
+     "label": "C25",
+     "curve": "C",
+     "amps": "25",
+     "leakage": "",
+     "priceNo": "273",
+     "nameRu": "Автоматы дифф. YCB7LE-63Y 1P+N C25A NEW TYPE"
+    },
+    {
+     "id": "rcbo-ycb7le-63Y-1pn-c1-ac30-032",
+     "label": "C32",
+     "curve": "C",
+     "amps": "32",
+     "leakage": "",
+     "priceNo": "274",
+     "nameRu": "Автоматы дифф. YCB7LE-63Y 1P+N C32A NEW TYPE"
+    },
+    {
+     "id": "rcbo-ycb7le-63Y-1pn-c1-ac30-040",
+     "label": "C40",
+     "curve": "C",
+     "amps": "40",
+     "leakage": "",
+     "priceNo": "275",
+     "nameRu": "Автоматы дифф. YCB7LE-63Y 1P+N C40A NEW TYPE"
+    },
+    {
+     "id": "rcbo-ycb7le-63Y-1pn-c1-ac30-050",
+     "label": "C50",
+     "curve": "C",
+     "amps": "50",
+     "leakage": "",
+     "priceNo": "276",
+     "nameRu": "Автоматы дифф. YCB7LE-63Y 1P+N C50A NEW TYPE"
+    },
+    {
+     "id": "rcbo-ycb7le-63Y-1pn-c1-ac30-063",
+     "label": "C63",
+     "curve": "C",
+     "amps": "63",
+     "leakage": "",
+     "priceNo": "277",
+     "nameRu": "Автоматы дифф. YCB7LE-63Y 1P+N C63A NEW TYPE"
+    }
+   ]
+  },
+  {
+   "id": "cnc-ycb6hle-63-1pn",
+   "brand": "CNC Electric",
+   "series": "YCB6HLE-63",
+   "poles": "1P+N",
+   "kind": "rcbo",
+   "prefix": "QFD",
+   "name": {
+    "uz": "Difavtomat YCB6HLE-63 1P+N",
+    "ru": "Дифавтомат YCB6HLE-63 1P+N"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 53.3,
+    "modules": 3.0,
+    "source": "CNC katalogi (Drive: tavsiflar, \"Ширина, мм\")",
+    "verified": true
+   },
+   "image": {
+    "front": "devices/front/cnc-ycb6hle-63-1pn.webp",
+    "ratio": 1.287,
+    "isFront": false,
+    "card": "devices/card/cnc-ycb6hle-63-1pn.webp"
+   },
+   "variants": [
+    {
+     "id": "rcbo-ycb6hle-63-1pn-c1-ac30-010",
+     "label": "C10",
+     "curve": "C",
+     "amps": "10",
+     "leakage": "",
+     "priceNo": "278",
+     "nameRu": "Автоматы дифф. YCB6HLE-63 1P+N C10A"
+    },
+    {
+     "id": "rcbo-ycb6hle-63-1pn-c1-ac30-025",
+     "label": "C25",
+     "curve": "C",
+     "amps": "25",
+     "leakage": "",
+     "priceNo": "279",
+     "nameRu": "Автоматы дифф. YCB6HLE-63 1P+N C25A"
+    },
+    {
+     "id": "rcbo-ycb6hle-63-1pn-c1-ac30-032",
+     "label": "C32",
+     "curve": "C",
+     "amps": "32",
+     "leakage": "",
+     "priceNo": "280",
+     "nameRu": "Автоматы дифф. YCB6HLE-63 1P+N C32A"
+    },
+    {
+     "id": "rcbo-ycb6hle-63-1pn-c1-ac30-040",
+     "label": "C40",
+     "curve": "C",
+     "amps": "40",
+     "leakage": "",
+     "priceNo": "281",
+     "nameRu": "Автоматы дифф. YCB6HLE-63 1P+N C40A"
+    },
+    {
+     "id": "rcbo-ycb6hle-63-1pn-c1-ac30-063",
+     "label": "C63",
+     "curve": "C",
+     "amps": "63",
+     "leakage": "",
+     "priceNo": "282",
+     "nameRu": "Автоматы дифф. YCB6HLE-63 1P+N C63A"
+    }
+   ]
+  },
+  {
+   "id": "cnc-ycb6hln-63-1pn",
+   "brand": "CNC Electric",
+   "series": "YCB6HLN-63",
+   "poles": "1P+N",
+   "kind": "rcbo",
+   "prefix": "QFD",
+   "name": {
+    "uz": "Difavtomat YCB6HLN-63 1P+N",
+    "ru": "Дифавтомат YCB6HLN-63 1P+N"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 36.0,
+    "modules": 2.0,
+    "source": "CNC katalogi (Drive: tavsiflar, \"Ширина, мм\")",
+    "verified": true
+   },
+   "image": {
+    "front": "devices/front/cnc-ycb6hln-63-1pn.webp",
+    "ratio": 2.0706,
+    "isFront": true,
+    "card": "devices/card/cnc-ycb6hln-63-1pn.webp"
+   },
+   "variants": [
+    {
+     "id": "rcbo-ycb6hln-63-1pn-c1-ac30-016",
+     "label": "C16",
+     "curve": "C",
+     "amps": "16",
+     "leakage": "",
+     "priceNo": "283",
+     "nameRu": "Автоматы дифф. YCB6HLN-63 1P+N C16A NEW TYPE"
+    },
+    {
+     "id": "rcbo-ycb6hln-63-1pn-c1-ac30-025",
+     "label": "C25",
+     "curve": "C",
+     "amps": "25",
+     "leakage": "",
+     "priceNo": "284",
+     "nameRu": "Автоматы дифф. YCB6HLN-63 1P+N C25A NEW TYPE"
+    },
+    {
+     "id": "rcbo-ycb6hln-63-1pn-c1-ac30-032",
+     "label": "C32",
+     "curve": "C",
+     "amps": "32",
+     "leakage": "",
+     "priceNo": "285",
+     "nameRu": "Автоматы дифф. YCB6HLN-63 1P+N C32A NEW TYPE"
+    },
+    {
+     "id": "rcbo-ycb6hln-63-1pn-c1-ac30-040",
+     "label": "C40",
+     "curve": "C",
+     "amps": "40",
+     "leakage": "",
+     "priceNo": "286",
+     "nameRu": "Автоматы дифф. YCB6HLN-63 1P+N C40A NEW TYPE"
+    },
+    {
+     "id": "rcbo-ycb6hln-63-1pn-c1-ac30-050",
+     "label": "C50",
+     "curve": "C",
+     "amps": "50",
+     "leakage": "",
+     "priceNo": "287",
+     "nameRu": "Автоматы дифф. YCB6HLN-63 1P+N C50A NEW TYPE"
+    },
+    {
+     "id": "rcbo-ycb6hln-63-1pn-c1-ac30-063",
+     "label": "C63",
+     "curve": "C",
+     "amps": "63",
+     "leakage": "",
+     "priceNo": "288",
+     "nameRu": "Автоматы дифф. YCB6HLN-63 1P+N C63A NEW TYPE"
+    }
+   ]
+  },
+  {
+   "id": "cnc-ycb7rl-63-1p-n",
+   "brand": "CNC Electric",
+   "series": "YCB7RL-63",
+   "poles": "1P+N",
+   "kind": "rccb",
+   "prefix": "QD",
+   "name": {
+    "uz": "UZO YCB7RL-63 1P+N",
+    "ru": "УЗО YCB7RL-63 1P+N"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 36.0,
+    "modules": 2.0,
+    "source": "CNC katalogi (Drive: tavsiflar, \"Ширина, мм\")",
+    "verified": true
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "rccb-ycb7rl-63-1pn-ac30-016",
+     "label": "16A 30mA",
+     "amps": "16",
+     "leakage": "30",
+     "priceNo": "234",
+     "nameRu": "Автоматы УЗО YCB7RL-63 6kA 1P+N 16A AC 30mA"
+    },
+    {
+     "id": "rccb-ycb7rl-63-1pn-ac30-025",
+     "label": "25A 30mA",
+     "amps": "25",
+     "leakage": "30",
+     "priceNo": "235",
+     "nameRu": "Автоматы УЗО YCB7RL-63 6kA 1P+N 25A AC 30mA"
+    },
+    {
+     "id": "rccb-ycb7rl-63-1pn-ac30-032",
+     "label": "32A 30mA",
+     "amps": "32",
+     "leakage": "30",
+     "priceNo": "236",
+     "nameRu": "Автоматы УЗО YCB7RL-63 6kA 1P+N 32A AC 30mA"
+    },
+    {
+     "id": "rccb-ycb7rl-63-1pn-ac30-040",
+     "label": "40A 30mA",
+     "amps": "40",
+     "leakage": "30",
+     "priceNo": "237",
+     "nameRu": "Автоматы УЗО YCB7RL-63 6kA 1P+N 40A AC 30mA"
+    },
+    {
+     "id": "rccb-ycb7rl-63-1pn-ac30-063",
+     "label": "63A 30mA",
+     "amps": "63",
+     "leakage": "30",
+     "priceNo": "238",
+     "nameRu": "Автоматы УЗО YCB7RL-63 6kA 1P+N 63A AC 30mA"
+    }
+   ]
+  },
+  {
+   "id": "cnc-ycb7rl-100-1p-n",
+   "brand": "CNC Electric",
+   "series": "YCB7RL-100",
+   "poles": "1P+N",
+   "kind": "rccb",
+   "prefix": "QD",
+   "name": {
+    "uz": "UZO YCB7RL-100 1P+N",
+    "ru": "УЗО YCB7RL-100 1P+N"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 36.0,
+    "modules": 2.0,
+    "source": "CNC katalogi (Drive: tavsiflar, \"Ширина, мм\")",
+    "verified": true
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "rccb-ycb7rl-100-1pn-ac30-016",
+     "label": "16A 30mA",
+     "amps": "16",
+     "leakage": "30",
+     "priceNo": "239",
+     "nameRu": "Автоматы УЗО YCB7RL-100 6kA 1P+N 16A AC 30mA"
+    },
+    {
+     "id": "rccb-ycb7rl-100-1pn-ac30-025",
+     "label": "25A 30mA",
+     "amps": "25",
+     "leakage": "30",
+     "priceNo": "240",
+     "nameRu": "Автоматы УЗО YCB7RL-100 6kA 1P+N 25A AC 30mA"
+    },
+    {
+     "id": "rccb-ycb7rl-100-1pn-ac30-032",
+     "label": "32A 30mA",
+     "amps": "32",
+     "leakage": "30",
+     "priceNo": "241",
+     "nameRu": "Автоматы УЗО YCB7RL-100 6kA 1P+N 32A AC 30mA"
+    },
+    {
+     "id": "rccb-ycb7rl-100-1pn-ac30-040",
+     "label": "40A 30mA",
+     "amps": "40",
+     "leakage": "30",
+     "priceNo": "242",
+     "nameRu": "Автоматы УЗО YCB7RL-100 6kA 1P+N 40A AC 30mA"
+    },
+    {
+     "id": "rccb-ycb7rl-100-1pn-ac30-063",
+     "label": "63A 30mA",
+     "amps": "63",
+     "leakage": "30",
+     "priceNo": "243",
+     "nameRu": "Автоматы УЗО YCB7RL-100 6kA 1P+N 63A AC 30mA"
+    }
+   ]
+  },
+  {
+   "id": "cnc-ycb9rl-100-2p",
+   "brand": "CNC Electric",
+   "series": "YCB9RL-100",
+   "poles": "2P",
+   "kind": "rccb",
+   "prefix": "QD",
+   "name": {
+    "uz": "UZO YCB9RL-100 2P",
+    "ru": "УЗО YCB9RL-100 2P"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 36.0,
+    "modules": 2.0,
+    "source": "CNC katalogi (Drive: tavsiflar, \"Ширина, мм\")",
+    "verified": true
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "rccb-ycb9rl-100-2p-ac30-016",
+     "label": "16A 30mA",
+     "amps": "16",
+     "leakage": "30",
+     "priceNo": "244",
+     "nameRu": "Автоматы УЗО YCB9RL-100 6kA 2P 16A AC 30mA"
+    },
+    {
+     "id": "rccb-ycb9rl-100-2p-ac30-025",
+     "label": "25A 30mA",
+     "amps": "25",
+     "leakage": "30",
+     "priceNo": "245",
+     "nameRu": "Автоматы УЗО YCB9RL-100 6kA 2P 25A AC 30mA"
+    },
+    {
+     "id": "rccb-ycb9rl-100-2p-ac30-032",
+     "label": "32A 30mA",
+     "amps": "32",
+     "leakage": "30",
+     "priceNo": "246",
+     "nameRu": "Автоматы УЗО YCB9RL-100 6kA 2P 32A AC 30mA"
+    },
+    {
+     "id": "rccb-ycb9rl-100-2p-ac30-040",
+     "label": "40A 30mA",
+     "amps": "40",
+     "leakage": "30",
+     "priceNo": "247",
+     "nameRu": "Автоматы УЗО YCB9RL-100 6kA 2P 40A AC 30mA"
+    },
+    {
+     "id": "rccb-ycb9rl-100-2p-ac30-063",
+     "label": "63A 30mA",
+     "amps": "63",
+     "leakage": "30",
+     "priceNo": "248",
+     "nameRu": "Автоматы УЗО YCB9RL-100 6kA 2P 63A AC 30mA"
+    }
+   ]
+  },
+  {
+   "id": "cnc-ycb9rl-100-4p",
+   "brand": "CNC Electric",
+   "series": "YCB9RL-100",
+   "poles": "4P",
+   "kind": "rccb",
+   "prefix": "QD",
+   "name": {
+    "uz": "UZO YCB9RL-100 4P",
+    "ru": "УЗО YCB9RL-100 4P"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 72.0,
+    "modules": 4.0,
+    "source": "CNC katalogi (Drive: tavsiflar, \"Ширина, мм\")",
+    "verified": true
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "rccb-ycb9rl-100-4p-ac30-025",
+     "label": "25A 30mA",
+     "amps": "25",
+     "leakage": "30",
+     "priceNo": "249",
+     "nameRu": "Автоматы УЗО YCB9RL-100 6kA 4P 25A AC 30mA"
+    },
+    {
+     "id": "rccb-ycb9rl-100-4p-ac30-032",
+     "label": "32A 30mA",
+     "amps": "32",
+     "leakage": "30",
+     "priceNo": "250",
+     "nameRu": "Автоматы УЗО YCB9RL-100 6kA 4P 32A AC 30mA"
+    },
+    {
+     "id": "rccb-ycb9rl-100-4p-ac30-063",
+     "label": "63A 30mA",
+     "amps": "63",
+     "leakage": "30",
+     "priceNo": "253",
+     "nameRu": "Автоматы УЗО YCB9RL-100 6kA 4P 63A AC 30mA"
+    },
+    {
+     "id": "rccb-ycb9rl-100-4p-ac100-040",
+     "label": "40A 100mA",
+     "amps": "40",
+     "leakage": "100",
+     "priceNo": "259",
+     "nameRu": "Автоматы УЗО YCB9RL-100 6kA 4P 40A AC 100mA"
+    },
+    {
+     "id": "rccb-ycb9rl-100-4p-ac100-080",
+     "label": "80A 100mA",
+     "amps": "80",
+     "leakage": "100",
+     "priceNo": "260",
+     "nameRu": "Автоматы УЗО YCB9RL-100 6kA 4P 80A AC 100mA"
+    },
+    {
+     "id": "rccb-ycb9rl-100-4p-ac100-100",
+     "label": "100A 100mA",
+     "amps": "100",
+     "leakage": "100",
+     "priceNo": "261",
+     "nameRu": "Автоматы УЗО YCB9RL-100 6kA 4P 100A AC 100mA"
+    },
+    {
+     "id": "rccb-ycb9rl-100-4p-ac300-063",
+     "label": "63A 300mA",
+     "amps": "63",
+     "leakage": "300",
+     "priceNo": "264",
+     "nameRu": "Автоматы УЗО YCB9RL-100 6kA 4P 63A AC 300mA"
+    }
+   ]
+  },
+  {
+   "id": "cnc-ycb7rl-100-3p-n",
+   "brand": "CNC Electric",
+   "series": "YCB7RL-100",
+   "poles": "3P+N",
+   "kind": "rccb",
+   "prefix": "QD",
+   "name": {
+    "uz": "UZO YCB7RL-100 3P+N",
+    "ru": "УЗО YCB7RL-100 3P+N"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 72.0,
+    "modules": 4.0,
+    "source": "CNC katalogi (Drive: tavsiflar, \"Ширина, мм\")",
+    "verified": true
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "rccb-ycb7rl-100-3pn-ac30-040",
+     "label": "40A 30mA",
+     "amps": "40",
+     "leakage": "30",
+     "priceNo": "251",
+     "nameRu": "Автоматы УЗО YCB7RL-100 6kA 3P+N 40A AC 30mA"
+    },
+    {
+     "id": "rccb-ycb7rl-100-3pn-ac30-063",
+     "label": "63A 30mA",
+     "amps": "63",
+     "leakage": "30",
+     "priceNo": "252",
+     "nameRu": "Автоматы УЗО YCB7RL-100 6kA 3P+N 63A AC 30mA"
+    },
+    {
+     "id": "rccb-ycb7rl-100-3pn-ac100-063",
+     "label": "63A 100mA",
+     "amps": "63",
+     "leakage": "100",
+     "priceNo": "254",
+     "nameRu": "Автоматы УЗО YCB7RL-100 6kA 3P+N 63A AC 100mA"
+    },
+    {
+     "id": "rccb-ycb7rl-100-3pn-ac100-080",
+     "label": "80A 100mA",
+     "amps": "80",
+     "leakage": "100",
+     "priceNo": "255",
+     "nameRu": "Автоматы УЗО YCB7RL-100 6kA 3P+N 80A AC 100mA"
+    },
+    {
+     "id": "rccb-ycb7rl-100-3pn-ac100-100",
+     "label": "100A 100mA",
+     "amps": "100",
+     "leakage": "100",
+     "priceNo": "256",
+     "nameRu": "Автоматы УЗО YCB7RL-100 6kA 3P+N 100A AC 100mA"
+    },
+    {
+     "id": "rccb-ycb7rl-100-3pn-ac300-100",
+     "label": "100A 300mA",
+     "amps": "100",
+     "leakage": "300",
+     "priceNo": "265",
+     "nameRu": "Автоматы УЗО YCB7RL-100 6kA 3P+N 100A AC 300mA"
+    }
+   ]
+  },
+  {
+   "id": "cnc-ycb7rl-100-4p",
+   "brand": "CNC Electric",
+   "series": "YCB7RL-100",
+   "poles": "4P",
+   "kind": "rccb",
+   "prefix": "QD",
+   "name": {
+    "uz": "UZO YCB7RL-100 4P",
+    "ru": "УЗО YCB7RL-100 4P"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 72.0,
+    "modules": 4.0,
+    "source": "CNC katalogi (Drive: tavsiflar, \"Ширина, мм\")",
+    "verified": true
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "rccb-ycb7rl-100-4p-ac100-080",
+     "label": "80A 100mA",
+     "amps": "80",
+     "leakage": "100",
+     "priceNo": "257",
+     "nameRu": "Автоматы УЗО YCB7RL-100 6kA 4P 80A AC 100mA"
+    },
+    {
+     "id": "rccb-ycb7rl-100-4p-ac100-100",
+     "label": "100A 100mA",
+     "amps": "100",
+     "leakage": "100",
+     "priceNo": "258",
+     "nameRu": "Автоматы УЗО YCB7RL-100 6kA 4P 100A AC 100mA"
+    },
+    {
+     "id": "rccb-ycb7rl-100-4p-ac300-063",
+     "label": "63A 300mA",
+     "amps": "63",
+     "leakage": "300",
+     "priceNo": "263",
+     "nameRu": "Автоматы УЗО YCB7RL-100 6kA 4P 63A AC 300mA"
+    }
+   ]
+  },
+  {
+   "id": "cnc-ycb7rl-63-3p-n",
+   "brand": "CNC Electric",
+   "series": "YCB7RL-63",
+   "poles": "3P+N",
+   "kind": "rccb",
+   "prefix": "QD",
+   "name": {
+    "uz": "UZO YCB7RL-63 3P+N",
+    "ru": "УЗО YCB7RL-63 3P+N"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 72.0,
+    "modules": 4.0,
+    "source": "CNC katalogi (Drive: tavsiflar, \"Ширина, мм\")",
+    "verified": true
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "rccb-ycb7rl-63-3pn-ac300-063",
+     "label": "63A 300mA",
+     "amps": "63",
+     "leakage": "300",
+     "priceNo": "262",
+     "nameRu": "Автоматы УЗО YCB7RL-63 6kA 3P+N 63A AC 300mA"
+    }
+   ]
+  },
+  {
+   "id": "cnc-ych7-125n-1p",
+   "brand": "CNC Electric",
+   "series": "YCH7-125N",
+   "poles": "1P",
+   "kind": "switch",
+   "prefix": "QS",
+   "name": {
+    "uz": "Yuklama uzgich YCH7-125N 1P",
+    "ru": "Выключатель нагрузки YCH7-125N 1P"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 18.0,
+    "modules": 1.0,
+    "source": "CNC katalogi (Drive: tavsiflar, \"Ширина, мм\")",
+    "verified": true
+   },
+   "image": {
+    "front": "devices/front/cnc-ych7-125n-1p.webp",
+    "ratio": 4.093,
+    "isFront": true,
+    "card": "devices/card/cnc-ych7-125n-1p.webp"
+   },
+   "variants": [
+    {
+     "id": "isw-ych7-125-1p-032",
+     "label": "32A",
+     "amps": "32",
+     "priceNo": "326",
+     "nameRu": "Выключатели нагрузки YCH7-125 1P 32A"
+    },
+    {
+     "id": "isw-ych7-125-1p-063",
+     "label": "63A",
+     "amps": "63",
+     "priceNo": "327",
+     "nameRu": "Выключатели нагрузки YCH7-125 1P 63A"
+    }
+   ]
+  },
+  {
+   "id": "cnc-ych7-125n-2p",
+   "brand": "CNC Electric",
+   "series": "YCH7-125N",
+   "poles": "2P",
+   "kind": "switch",
+   "prefix": "QS",
+   "name": {
+    "uz": "Yuklama uzgich YCH7-125N 2P",
+    "ru": "Выключатель нагрузки YCH7-125N 2P"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 36.0,
+    "modules": 2.0,
+    "source": "CNC katalogi (Drive: tavsiflar, \"Ширина, мм\")",
+    "verified": true
+   },
+   "image": {
+    "front": "devices/front/cnc-ych7-125n-2p.webp",
+    "ratio": 2.0676,
+    "isFront": true,
+    "card": "devices/card/cnc-ych7-125n-2p.webp"
+   },
+   "variants": [
+    {
+     "id": "isw-ych7-125-2p-032",
+     "label": "32A",
+     "amps": "32",
+     "priceNo": "329",
+     "nameRu": "Выключатели нагрузки YCH7-125 2P 32A"
+    },
+    {
+     "id": "isw-ych7-125-2p-063",
+     "label": "63A",
+     "amps": "63",
+     "priceNo": "330",
+     "nameRu": "Выключатели нагрузки YCH7-125 2P 63A"
+    }
+   ]
+  },
+  {
+   "id": "cnc-ych7-125n-3p",
+   "brand": "CNC Electric",
+   "series": "YCH7-125N",
+   "poles": "3P",
+   "kind": "switch",
+   "prefix": "QS",
+   "name": {
+    "uz": "Yuklama uzgich YCH7-125N 3P",
+    "ru": "Выключатель нагрузки YCH7-125N 3P"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 54.0,
+    "modules": 3.0,
+    "source": "CNC katalogi (Drive: tavsiflar, \"Ширина, мм\")",
+    "verified": true
+   },
+   "image": {
+    "front": "devices/front/cnc-ych7-125n-3p.webp",
+    "ratio": 1.4004,
+    "isFront": true,
+    "card": "devices/card/cnc-ych7-125n-3p.webp"
+   },
+   "variants": [
+    {
+     "id": "isw-ych7-125-3p-032",
+     "label": "32A",
+     "amps": "32",
+     "priceNo": "332",
+     "nameRu": "Выключатели нагрузки YCH7-125 3P 32A"
+    },
+    {
+     "id": "isw-ych7-125-3p-063",
+     "label": "63A",
+     "amps": "63",
+     "priceNo": "333",
+     "nameRu": "Выключатели нагрузки YCH7-125 3P 63A"
+    },
+    {
+     "id": "isw-ych7-125-3p-125",
+     "label": "125A",
+     "amps": "125",
+     "priceNo": "334",
+     "nameRu": "Выключатели нагрузки YCH7-125 3P 125A"
+    }
+   ]
+  },
+  {
+   "id": "cnc-ych7-125n-4p",
+   "brand": "CNC Electric",
+   "series": "YCH7-125N",
+   "poles": "4P",
+   "kind": "switch",
+   "prefix": "QS",
+   "name": {
+    "uz": "Yuklama uzgich YCH7-125N 4P",
+    "ru": "Выключатель нагрузки YCH7-125N 4P"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 72.0,
+    "modules": 4.0,
+    "source": "CNC katalogi (Drive: tavsiflar, \"Ширина, мм\")",
+    "verified": true
+   },
+   "image": {
+    "front": "devices/front/cnc-ych7-125n-4p.webp",
+    "ratio": 1.0668,
+    "isFront": true,
+    "card": "devices/card/cnc-ych7-125n-4p.webp"
+   },
+   "variants": [
+    {
+     "id": "isw-ych7-125-4p-032",
+     "label": "32A",
+     "amps": "32",
+     "priceNo": "335",
+     "nameRu": "Выключатели нагрузки YCH7-125 4P 32A"
+    },
+    {
+     "id": "isw-ych7-125-4p-063",
+     "label": "63A",
+     "amps": "63",
+     "priceNo": "336",
+     "nameRu": "Выключатели нагрузки YCH7-125 4P 63A"
+    },
+    {
+     "id": "isw-ych7-125-4p-125",
+     "label": "125A",
+     "amps": "125",
+     "priceNo": "337",
+     "nameRu": "Выключатели нагрузки YCH7-125 4P 125A"
+    }
+   ]
+  },
+  {
+   "id": "cnc-ycch7-25-20",
+   "brand": "CNC Electric",
+   "series": "YCCH7-25/20",
+   "poles": "",
+   "kind": "contactor",
+   "prefix": "KM",
+   "name": {
+    "uz": "Modulli kontaktor YCCH7-25/20",
+    "ru": "Модульный контактор YCCH7-25/20"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 18.0,
+    "modules": 1.0,
+    "source": "CNC katalogi (Drive: tavsiflar, \"Ширина, мм\")",
+    "verified": true
+   },
+   "image": {
+    "front": "devices/front/cnc-ycch7-25-20.webp",
+    "ratio": 1.582,
+    "isFront": false,
+    "card": "devices/card/cnc-ycch7-25-20.webp"
+   },
+   "variants": [
+    {
+     "id": "mct-ycch7-25-20-ac220",
+     "label": "25/20",
+     "priceNo": "365",
+     "nameRu": "Модульный контактор YCCH7-25/20 AC 220V"
+    }
+   ]
+  },
+  {
+   "id": "cnc-ycch7-40-20",
+   "brand": "CNC Electric",
+   "series": "YCCH7-40/20",
+   "poles": "",
+   "kind": "contactor",
+   "prefix": "KM",
+   "name": {
+    "uz": "Modulli kontaktor YCCH7-40/20",
+    "ru": "Модульный контактор YCCH7-40/20"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 36.0,
+    "modules": 2.0,
+    "source": "CNC katalogi (Drive: tavsiflar, \"Ширина, мм\")",
+    "verified": true
+   },
+   "image": {
+    "front": "devices/front/cnc-ycch7-40-20.webp",
+    "ratio": 1.582,
+    "isFront": false,
+    "card": "devices/card/cnc-ycch7-40-20.webp"
+   },
+   "variants": [
+    {
+     "id": "mct-ycch7-40-20-ac220",
+     "label": "40/20",
+     "priceNo": "366",
+     "nameRu": "Модульный контактор YCCH7-40/20 AC 220V"
+    }
+   ]
+  },
+  {
+   "id": "cnc-ycch7-40-40",
+   "brand": "CNC Electric",
+   "series": "YCCH7-40/40",
+   "poles": "",
+   "kind": "contactor",
+   "prefix": "KM",
+   "name": {
+    "uz": "Modulli kontaktor YCCH7-40/40",
+    "ru": "Модульный контактор YCCH7-40/40"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 54.0,
+    "modules": 3.0,
+    "source": "CNC katalogi (Drive: tavsiflar, \"Ширина, мм\")",
+    "verified": true
+   },
+   "image": {
+    "front": "devices/front/cnc-ycch7-40-40.webp",
+    "ratio": 1.582,
+    "isFront": false,
+    "card": "devices/card/cnc-ycch7-40-40.webp"
+   },
+   "variants": [
+    {
+     "id": "mct-ycch7-40-40-ac220",
+     "label": "40/40",
+     "priceNo": "367",
+     "nameRu": "Модульный контактор YCCH7-40/40 AC 220V"
+    }
+   ]
+  },
+  {
+   "id": "cnc-ycch7-63-20",
+   "brand": "CNC Electric",
+   "series": "YCCH7-63/20",
+   "poles": "",
+   "kind": "contactor",
+   "prefix": "KM",
+   "name": {
+    "uz": "Modulli kontaktor YCCH7-63/20",
+    "ru": "Модульный контактор YCCH7-63/20"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 36.0,
+    "modules": 2.0,
+    "source": "CNC katalogi (Drive: tavsiflar, \"Ширина, мм\")",
+    "verified": true
+   },
+   "image": {
+    "front": "devices/front/cnc-ycch7-63-20.webp",
+    "ratio": 1.582,
+    "isFront": false,
+    "card": "devices/card/cnc-ycch7-63-20.webp"
+   },
+   "variants": [
+    {
+     "id": "mct-ycch7-63-20-ac220",
+     "label": "63/20",
+     "priceNo": "368",
+     "nameRu": "Модульный контактор YCCH7-63/20 AC 220V"
+    }
+   ]
+  },
+  {
+   "id": "cnc-ycch7-63-40",
+   "brand": "CNC Electric",
+   "series": "YCCH7-63/40",
+   "poles": "",
+   "kind": "contactor",
+   "prefix": "KM",
+   "name": {
+    "uz": "Modulli kontaktor YCCH7-63/40",
+    "ru": "Модульный контактор YCCH7-63/40"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 54.0,
+    "modules": 3.0,
+    "source": "CNC katalogi (Drive: tavsiflar, \"Ширина, мм\")",
+    "verified": true
+   },
+   "image": {
+    "front": "devices/front/cnc-ycch7-63-40.webp",
+    "ratio": 1.582,
+    "isFront": false,
+    "card": "devices/card/cnc-ycch7-63-40.webp"
+   },
+   "variants": [
+    {
+     "id": "mct-ycch7-63-40-ac220",
+     "label": "63/40",
+     "priceNo": "369",
+     "nameRu": "Модульный контактор YCCH7-63/40 AC 220V"
+    }
+   ]
+  },
+  {
+   "id": "cnc-ycir-16-10",
+   "brand": "CNC Electric",
+   "series": "YCIR-16/10",
+   "poles": "",
+   "kind": "impulse",
+   "prefix": "KK",
+   "name": {
+    "uz": "Impulsli rele YCIR-16/10",
+    "ru": "Импульсное реле YCIR-16/10"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 18.0,
+    "modules": 1.0,
+    "source": "CNC katalogi (Drive: tavsiflar, \"Ширина, мм\")",
+    "verified": true
+   },
+   "image": {
+    "front": "devices/front/cnc-ycir-16-10.webp",
+    "ratio": 2.2605,
+    "isFront": false,
+    "card": "devices/card/cnc-ycir-16-10.webp"
+   },
+   "variants": [
+    {
+     "id": "ir-ycir-16-10",
+     "label": "16A",
+     "priceNo": "371",
+     "nameRu": "Импульсное реле YCIR 16/10 1P NO AC220V/DC110V"
+    }
+   ]
+  },
+  {
+   "id": "cnc-ycir-16-11",
+   "brand": "CNC Electric",
+   "series": "YCIR-16/11",
+   "poles": "",
+   "kind": "impulse",
+   "prefix": "KK",
+   "name": {
+    "uz": "Impulsli rele YCIR-16/11",
+    "ru": "Импульсное реле YCIR-16/11"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 18.0,
+    "modules": 1.0,
+    "source": "CNC katalogi (Drive: tavsiflar, \"Ширина, мм\")",
+    "verified": true
+   },
+   "image": {
+    "front": "devices/front/cnc-ycir-16-11.webp",
+    "ratio": 2.1631,
+    "isFront": false,
+    "card": "devices/card/cnc-ycir-16-11.webp"
+   },
+   "variants": [
+    {
+     "id": "ir-ycir-16-11",
+     "label": "16A",
+     "priceNo": "372",
+     "nameRu": "Импульсное реле YCIR 16/11 1P NO/NC AC220V/DC110V"
+    }
+   ]
+  },
+  {
+   "id": "cnc-ycir-16-1c",
+   "brand": "CNC Electric",
+   "series": "YCIR-16/1C",
+   "poles": "",
+   "kind": "impulse",
+   "prefix": "KK",
+   "name": {
+    "uz": "Impulsli rele YCIR-16/1C",
+    "ru": "Импульсное реле YCIR-16/1C"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 18.0,
+    "modules": 1.0,
+    "source": "CNC katalogi (Drive: tavsiflar, \"Ширина, мм\")",
+    "verified": true
+   },
+   "image": {
+    "front": "devices/front/cnc-ycir-16-1c.webp",
+    "ratio": 2.2637,
+    "isFront": false,
+    "card": "devices/card/cnc-ycir-16-1c.webp"
+   },
+   "variants": [
+    {
+     "id": "ir-ycir-16-1c",
+     "label": "16A",
+     "priceNo": "373",
+     "nameRu": "Импульсное реле YCIR 16/1C 1P NO/NC AC220V/DC110V"
+    }
+   ]
+  },
+  {
+   "id": "digitop-vp-m2w",
+   "brand": "DigiTOP",
+   "series": "VP M2W",
+   "poles": "",
+   "kind": "voltage",
+   "prefix": "KV",
+   "name": {
+    "uz": "Kuchlanish relesi VP M2W",
+    "ru": "Реле напряжения VP M2W"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 36.0,
+    "modules": 2.0,
+    "source": "DigiTOP kartochkasi: modul soni × 18 mm (mm da tekshirilmagan)",
+    "verified": false
+   },
+   "image": {
+    "front": "devices/front/digitop-vp-m2w.webp",
+    "ratio": 2.5018,
+    "isFront": true,
+    "card": "devices/card/digitop-vp-m2w.webp"
+   },
+   "variants": [
+    {
+     "id": "dt-digitop-vp-16a-m2w",
+     "label": "16A",
+     "amps": "16",
+     "priceNo": "12",
+     "nameRu": "Реле напряжения DigiTOP VP-16A M2W",
+     "modules": "2"
+    },
+    {
+     "id": "dt-digitop-vp-32a-m2w",
+     "label": "32A",
+     "amps": "32",
+     "priceNo": "13",
+     "nameRu": "Реле напряжения DigiTOP VP-32A M2W",
+     "modules": "2"
+    },
+    {
+     "id": "dt-digitop-vp-40a-m2w",
+     "label": "40A",
+     "amps": "40",
+     "priceNo": "14",
+     "nameRu": "Реле напряжения DigiTOP VP-40A M2W",
+     "modules": "2"
+    },
+    {
+     "id": "dt-digitop-vp-63a-m2w",
+     "label": "63A",
+     "amps": "63",
+     "priceNo": "15",
+     "nameRu": "Реле напряжения DigiTOP VP-63A M2W",
+     "modules": "2"
+    }
+   ]
+  },
+  {
+   "id": "digitop-vp-m2r",
+   "brand": "DigiTOP",
+   "series": "VP M2R",
+   "poles": "",
+   "kind": "voltage",
+   "prefix": "KV",
+   "name": {
+    "uz": "Kuchlanish relesi VP M2R",
+    "ru": "Реле напряжения VP M2R"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 36.0,
+    "modules": 2.0,
+    "source": "DigiTOP kartochkasi: modul soni × 18 mm (mm da tekshirilmagan)",
+    "verified": false
+   },
+   "image": {
+    "front": "devices/front/digitop-vp-m2r.webp",
+    "ratio": 2.5107,
+    "isFront": true,
+    "card": "devices/card/digitop-vp-m2r.webp"
+   },
+   "variants": [
+    {
+     "id": "dt-digitop-vp-16a-m2r",
+     "label": "16A",
+     "amps": "16",
+     "priceNo": "16",
+     "nameRu": "Реле напряжения DigiTOP VP-16A M2R",
+     "modules": "2"
+    },
+    {
+     "id": "dt-digitop-vp-25a-m2r",
+     "label": "25A",
+     "amps": "25",
+     "priceNo": "17",
+     "nameRu": "Реле напряжения DigiTOP VP-25A M2R",
+     "modules": "2"
+    },
+    {
+     "id": "dt-digitop-vp-32a-m2r",
+     "label": "32A",
+     "amps": "32",
+     "priceNo": "18",
+     "nameRu": "Реле напряжения DigiTOP VP-32A M2R",
+     "modules": "2"
+    },
+    {
+     "id": "dt-digitop-vp-40a-m2r",
+     "label": "40A",
+     "amps": "40",
+     "priceNo": "19",
+     "nameRu": "Реле напряжения DigiTOP VP-40A M2R",
+     "modules": "2"
+    },
+    {
+     "id": "dt-digitop-vp-63a-m2r",
+     "label": "63A",
+     "amps": "63",
+     "priceNo": "20",
+     "nameRu": "Реле напряжения DigiTOP VP-63A M2R",
+     "modules": "2"
+    }
+   ]
+  },
+  {
+   "id": "digitop-vp-m3r",
+   "brand": "DigiTOP",
+   "series": "VP M3R",
+   "poles": "",
+   "kind": "voltage",
+   "prefix": "KV",
+   "name": {
+    "uz": "Kuchlanish relesi VP M3R",
+    "ru": "Реле напряжения VP M3R"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 54.0,
+    "modules": 3.0,
+    "source": "DigiTOP kartochkasi: modul soni × 18 mm (mm da tekshirilmagan)",
+    "verified": false
+   },
+   "image": {
+    "front": "devices/front/digitop-vp-m3r.webp",
+    "ratio": 1.641,
+    "isFront": true,
+    "card": "devices/card/digitop-vp-m3r.webp"
+   },
+   "variants": [
+    {
+     "id": "dt-digitop-vp-25a-m3r",
+     "label": "25A",
+     "amps": "25",
+     "priceNo": "21",
+     "nameRu": "Реле напряжения DigiTOP VP-25A M3R",
+     "modules": "3"
+    },
+    {
+     "id": "dt-digitop-vp-32a-m3r",
+     "label": "32A",
+     "amps": "32",
+     "priceNo": "22",
+     "nameRu": "Реле напряжения DigiTOP VP-32A M3R",
+     "modules": "3"
+    },
+    {
+     "id": "dt-digitop-vp-40a-m3r",
+     "label": "40A",
+     "amps": "40",
+     "priceNo": "23",
+     "nameRu": "Реле напряжения DigiTOP VP-40A M3R",
+     "modules": "3"
+    },
+    {
+     "id": "dt-digitop-vp-63a-m3r",
+     "label": "63A",
+     "amps": "63",
+     "priceNo": "24",
+     "nameRu": "Реле напряжения DigiTOP VP-63A M3R",
+     "modules": "3"
+    }
+   ]
+  },
+  {
+   "id": "digitop-va-m2w",
+   "brand": "DigiTOP",
+   "series": "VA M2W",
+   "poles": "",
+   "kind": "voltage",
+   "prefix": "KV",
+   "name": {
+    "uz": "Kuchlanish relesi VA M2W",
+    "ru": "Реле напряжения VA M2W"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 36.0,
+    "modules": 2.0,
+    "source": "DigiTOP kartochkasi: modul soni × 18 mm (mm da tekshirilmagan)",
+    "verified": false
+   },
+   "image": {
+    "front": "devices/front/digitop-va-m2w.webp",
+    "ratio": 2.3959,
+    "isFront": true,
+    "card": "devices/card/digitop-va-m2w.webp"
+   },
+   "variants": [
+    {
+     "id": "dt-digitop-va-32a-m2w",
+     "label": "32A",
+     "amps": "32",
+     "priceNo": "27",
+     "nameRu": "Реле напряжения DigiTOP VA-32A M2W",
+     "modules": "2"
+    },
+    {
+     "id": "dt-digitop-va-40a-m2w",
+     "label": "40A",
+     "amps": "40",
+     "priceNo": "28",
+     "nameRu": "Реле напряжения DigiTOP VA-40A M2W",
+     "modules": "2"
+    },
+    {
+     "id": "dt-digitop-va-63a-m2w",
+     "label": "63A",
+     "amps": "63",
+     "priceNo": "29",
+     "nameRu": "Реле напряжения DigiTOP VA-63A M2W",
+     "modules": "2"
+    }
+   ]
+  },
+  {
+   "id": "digitop-va-m2r",
+   "brand": "DigiTOP",
+   "series": "VA M2R",
+   "poles": "",
+   "kind": "voltage",
+   "prefix": "KV",
+   "name": {
+    "uz": "Kuchlanish relesi VA M2R",
+    "ru": "Реле напряжения VA M2R"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 36.0,
+    "modules": 2.0,
+    "source": "DigiTOP kartochkasi: modul soni × 18 mm (mm da tekshirilmagan)",
+    "verified": false
+   },
+   "image": {
+    "front": "devices/front/digitop-va-m2r.webp",
+    "ratio": 2.3912,
+    "isFront": true,
+    "card": "devices/card/digitop-va-m2r.webp"
+   },
+   "variants": [
+    {
+     "id": "dt-digitop-va-32a-m2r",
+     "label": "32A",
+     "amps": "32",
+     "priceNo": "30",
+     "nameRu": "Реле напряжения DigiTOP VA-32A M2R",
+     "modules": "2"
+    },
+    {
+     "id": "dt-digitop-va-40a-m2r",
+     "label": "40A",
+     "amps": "40",
+     "priceNo": "31",
+     "nameRu": "Реле напряжения DigiTOP VA-40A M2R",
+     "modules": "2"
+    },
+    {
+     "id": "dt-digitop-va-63a-m2r",
+     "label": "63A",
+     "amps": "63",
+     "priceNo": "32",
+     "nameRu": "Реле напряжения DigiTOP VA-63A M2R",
+     "modules": "2"
+    }
+   ]
+  },
+  {
+   "id": "digitop-ps-63a-m6w",
+   "brand": "DigiTOP",
+   "series": "PS-63A M6W",
+   "poles": "",
+   "kind": "phase",
+   "prefix": "KV",
+   "name": {
+    "uz": "Faza almashtirgich PS-63A M6W",
+    "ru": "Переключатель фаз PS-63A M6W"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 108.0,
+    "modules": 6.0,
+    "source": "DigiTOP kartochkasi: modul soni × 18 mm (mm da tekshirilmagan)",
+    "verified": false
+   },
+   "image": {
+    "front": "devices/front/digitop-ps-63a-m6w.webp",
+    "ratio": 0.8153,
+    "isFront": true,
+    "card": "devices/card/digitop-ps-63a-m6w.webp"
+   },
+   "variants": [
+    {
+     "id": "dt-digitop-ps-63a-m6w",
+     "label": "63A",
+     "amps": "63",
+     "priceNo": "42",
+     "nameRu": "Переключатель Фаз DigiTOP PS-63A M6W",
+     "modules": "6"
+    }
+   ]
+  },
+  {
+   "id": "digitop-ps-63a-m6r",
+   "brand": "DigiTOP",
+   "series": "PS-63A M6R",
+   "poles": "",
+   "kind": "phase",
+   "prefix": "KV",
+   "name": {
+    "uz": "Faza almashtirgich PS-63A M6R",
+    "ru": "Переключатель фаз PS-63A M6R"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 108.0,
+    "modules": 6.0,
+    "source": "DigiTOP kartochkasi: modul soni × 18 mm (mm da tekshirilmagan)",
+    "verified": false
+   },
+   "image": {
+    "front": "devices/front/digitop-ps-63a-m6r.webp",
+    "ratio": 0.8153,
+    "isFront": true,
+    "card": "devices/card/digitop-ps-63a-m6r.webp"
+   },
+   "variants": [
+    {
+     "id": "dt-digitop-ps-63a-m6r",
+     "label": "63A",
+     "amps": "63",
+     "priceNo": "43",
+     "nameRu": "Переключатель Фаз DigiTOP PS-63A M6R",
+     "modules": "6"
+    }
+   ]
+  },
+  {
+   "id": "cnc-bypass-dz47-hs-1p",
+   "brand": "CNC Electric",
+   "series": "DZ47 HS",
+   "poles": "1P",
+   "kind": "bypass",
+   "prefix": "QS",
+   "name": {
+    "uz": "Bypass avtomati DZ47 HS 1P",
+    "ru": "Автомат байпас DZ47 HS 1P"
+   },
+   "placement": "din",
+   "width": {
+    "mm": null,
+    "modules": 1,
+    "source": "Kartochka va katalog yo‘q — eni noma’lum",
+    "verified": false
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "byp-dz47-hs-1p-25a",
+     "label": "25A",
+     "amps": "25",
+     "priceNo": "223",
+     "nameRu": "Автоматический выключатель БАЙПАС DZ47 HS 1P 25A"
+    },
+    {
+     "id": "byp-dz47-hs-1p-40a",
+     "label": "40A",
+     "amps": "40",
+     "priceNo": "224",
+     "nameRu": "Автоматический выключатель БАЙПАС DZ47 HS 1P 40A"
+    },
+    {
+     "id": "byp-dz47-hs-1p-63a",
+     "label": "63A",
+     "amps": "63",
+     "priceNo": "225",
+     "nameRu": "Автоматический выключатель БАЙПАС DZ47 HS 1P 63A"
+    }
+   ]
+  },
+  {
+   "id": "cnc-bypass-ycb6-hs-1p",
+   "brand": "CNC Electric",
+   "series": "YCB6 HS",
+   "poles": "1P",
+   "kind": "bypass",
+   "prefix": "QS",
+   "name": {
+    "uz": "Bypass avtomati YCB6 HS 1P",
+    "ru": "Автомат байпас YCB6 HS 1P"
+   },
+   "placement": "din",
+   "width": {
+    "mm": null,
+    "modules": 1,
+    "source": "Kartochka va katalog yo‘q — eni noma’lum",
+    "verified": false
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "byp-ycb6-hs-1p-40a",
+     "label": "40A",
+     "amps": "40",
+     "priceNo": "226",
+     "nameRu": "Автоматический выключатель БАЙПАС YCB6 HS 1P 40A"
+    },
+    {
+     "id": "byp-ycb6-hs-1p-63a",
+     "label": "63A",
+     "amps": "63",
+     "priceNo": "227",
+     "nameRu": "Автоматический выключатель БАЙПАС YCB6 HS 1P 63A"
+    }
+   ]
+  },
+  {
+   "id": "cnc-bypass-ycb6-hs-2p",
+   "brand": "CNC Electric",
+   "series": "YCB6 HS",
+   "poles": "2P",
+   "kind": "bypass",
+   "prefix": "QS",
+   "name": {
+    "uz": "Bypass avtomati YCB6 HS 2P",
+    "ru": "Автомат байпас YCB6 HS 2P"
+   },
+   "placement": "din",
+   "width": {
+    "mm": null,
+    "modules": 2,
+    "source": "Kartochka va katalog yo‘q — eni noma’lum",
+    "verified": false
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "byp-ycb6hs-63-2p-63a",
+     "label": "63A",
+     "amps": "63",
+     "priceNo": "228",
+     "nameRu": "АВТОМ. ВЫКЛ. БАЙПАС YCB6HS-63 2P 63A"
+    }
+   ]
+  },
+  {
+   "id": "cnc-bypass-dz47-hs-3p",
+   "brand": "CNC Electric",
+   "series": "DZ47 HS",
+   "poles": "3P",
+   "kind": "bypass",
+   "prefix": "QS",
+   "name": {
+    "uz": "Bypass avtomati DZ47 HS 3P",
+    "ru": "Автомат байпас DZ47 HS 3P"
+   },
+   "placement": "din",
+   "width": {
+    "mm": null,
+    "modules": 3,
+    "source": "Kartochka va katalog yo‘q — eni noma’lum",
+    "verified": false
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "byp-dz47-hs-3p-63a",
+     "label": "63A",
+     "amps": "63",
+     "priceNo": "229",
+     "nameRu": "Автоматический выключатель БАЙПАС DZ47 HS 3P 63A"
+    }
+   ]
+  },
+  {
+   "id": "cnc-bypass-ycb6-hs-3p",
+   "brand": "CNC Electric",
+   "series": "YCB6 HS",
+   "poles": "3P",
+   "kind": "bypass",
+   "prefix": "QS",
+   "name": {
+    "uz": "Bypass avtomati YCB6 HS 3P",
+    "ru": "Автомат байпас YCB6 HS 3P"
+   },
+   "placement": "din",
+   "width": {
+    "mm": null,
+    "modules": 3,
+    "source": "Kartochka va katalog yo‘q — eni noma’lum",
+    "verified": false
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "byp-ycb6-hs-3p-63a",
+     "label": "63A",
+     "amps": "63",
+     "priceNo": "230",
+     "nameRu": "Автоматический выключатель БАЙПАС YCB6 HS 3P 63A"
+    }
+   ]
+  },
+  {
+   "id": "cnc-bypass-ycb1-125-hs-1p",
+   "brand": "CNC Electric",
+   "series": "YCB1-125 HS",
+   "poles": "1P",
+   "kind": "bypass",
+   "prefix": "QS",
+   "name": {
+    "uz": "Bypass avtomati YCB1-125 HS 1P",
+    "ru": "Автомат байпас YCB1-125 HS 1P"
+   },
+   "placement": "din",
+   "width": {
+    "mm": null,
+    "modules": 1,
+    "source": "Kartochka va katalog yo‘q — eni noma’lum",
+    "verified": false
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "byp-ycb1-125-hs-1p-125a",
+     "label": "125A",
+     "amps": "125",
+     "priceNo": "231",
+     "nameRu": "Автоматический выключатель БАЙПАС YCB1-125 HS 1P 125A"
+    }
+   ]
+  },
+  {
+   "id": "cnc-bypass-ycb1-125-hs-3p",
+   "brand": "CNC Electric",
+   "series": "YCB1-125 HS",
+   "poles": "3P",
+   "kind": "bypass",
+   "prefix": "QS",
+   "name": {
+    "uz": "Bypass avtomati YCB1-125 HS 3P",
+    "ru": "Автомат байпас YCB1-125 HS 3P"
+   },
+   "placement": "din",
+   "width": {
+    "mm": null,
+    "modules": 3,
+    "source": "Kartochka va katalog yo‘q — eni noma’lum",
+    "verified": false
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "byp-ycb1-125-hs-3p-100a",
+     "label": "100A",
+     "amps": "100",
+     "priceNo": "232",
+     "nameRu": "Автоматический выключатель БАЙПАС YCB1-125 HS 3P 100A"
+    },
+    {
+     "id": "byp-ycb1-125-hs-3p-125a",
+     "label": "125A",
+     "amps": "125",
+     "priceNo": "233",
+     "nameRu": "Автоматический выключатель БАЙПАС YCB1-125 HS 3P 125A"
+    }
+   ]
+  },
+  {
+   "id": "upower-usb-1000va",
+   "brand": "Upower",
+   "series": "USB-1000VA",
+   "poles": "",
+   "kind": "stabilizer",
+   "prefix": "TV",
+   "name": {
+    "uz": "Kuchlanish stabilizatori USB-1000VA",
+    "ru": "Стабилизатор напряжения USB-1000VA"
+   },
+   "placement": "external",
+   "width": {
+    "mm": null,
+    "modules": null,
+    "source": "Shchitdan tashqarida",
+    "verified": true
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "usb-1000va-100-260v-220v-10-upower",
+     "label": "USB-1000VA · 100-260V/220V±10%",
+     "priceNo": "1123",
+     "nameRu": "Стабилизатор напряжения релейный USB-1000VA (100- 260V/220V±10%) UPOWER"
+    }
+   ],
+   "stabilizer": {
+    "type": "rele",
+    "range": "100- 260V/220V±10%",
+    "wall": false,
+    "source": "prays nomi (pasport bilan tekshiriladi)"
+   }
+  },
+  {
+   "id": "upower-usb-2000va",
+   "brand": "Upower",
+   "series": "USB-2000VA",
+   "poles": "",
+   "kind": "stabilizer",
+   "prefix": "TV",
+   "name": {
+    "uz": "Kuchlanish stabilizatori USB-2000VA",
+    "ru": "Стабилизатор напряжения USB-2000VA"
+   },
+   "placement": "external",
+   "width": {
+    "mm": null,
+    "modules": null,
+    "source": "Shchitdan tashqarida",
+    "verified": true
+   },
+   "image": {
+    "front": "devices/front/upower-usb-2000va.webp",
+    "ratio": 1.1985,
+    "isFront": false,
+    "card": "devices/card/upower-usb-2000va.webp"
+   },
+   "variants": [
+    {
+     "id": "usb-2000va-100-260v-220v-10-upower",
+     "label": "USB-2000VA · 100-260V/220V±10%",
+     "priceNo": "1124",
+     "nameRu": "Стабилизатор напряжения релейный USB-2000VA (100- 260V/220V±10%) UPOWER"
+    }
+   ],
+   "stabilizer": {
+    "type": "rele",
+    "range": "100- 260V/220V±10%",
+    "wall": false,
+    "source": "prays nomi (pasport bilan tekshiriladi)"
+   }
+  },
+  {
+   "id": "upower-utm-5kva",
+   "brand": "Upower",
+   "series": "UTM-5KVA",
+   "poles": "",
+   "kind": "stabilizer",
+   "prefix": "TV",
+   "name": {
+    "uz": "Kuchlanish stabilizatori UTM-5KVA",
+    "ru": "Стабилизатор напряжения UTM-5KVA"
+   },
+   "placement": "external",
+   "width": {
+    "mm": null,
+    "modules": null,
+    "source": "Shchitdan tashqarida",
+    "verified": true
+   },
+   "image": {
+    "front": "devices/front/upower-utm-5kva.webp",
+    "ratio": 1.3646,
+    "isFront": false,
+    "card": "devices/card/upower-utm-5kva.webp"
+   },
+   "variants": [
+    {
+     "id": "utm-5kva-95-280v-220v-10-upower",
+     "label": "UTM-5KVA · 95-280V/220V±10%",
+     "priceNo": "1125",
+     "nameRu": "Стабилизатор напряжения релейный UTM-5KVA (95- 280V/220V±10%) UPOWER"
+    }
+   ],
+   "stabilizer": {
+    "type": "rele",
+    "range": "95- 280V/220V±10%",
+    "wall": false,
+    "source": "prays nomi (pasport bilan tekshiriladi)"
+   }
+  },
+  {
+   "id": "upower-utm-10kva",
+   "brand": "Upower",
+   "series": "UTM-10KVA",
+   "poles": "",
+   "kind": "stabilizer",
+   "prefix": "TV",
+   "name": {
+    "uz": "Kuchlanish stabilizatori UTM-10KVA",
+    "ru": "Стабилизатор напряжения UTM-10KVA"
+   },
+   "placement": "external",
+   "width": {
+    "mm": null,
+    "modules": null,
+    "source": "Shchitdan tashqarida",
+    "verified": true
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "utm-10kva-95-280v-220v-10-upower",
+     "label": "UTM-10KVA · 95-280V/220V±10%",
+     "priceNo": "1126",
+     "nameRu": "Стабилизатор напряжения релейный UTM-10KVA (95- 280V/220V±10%) UPOWER"
+    }
+   ],
+   "stabilizer": {
+    "type": "rele",
+    "range": "95- 280V/220V±10%",
+    "wall": false,
+    "source": "prays nomi (pasport bilan tekshiriladi)"
+   }
+  },
+  {
+   "id": "upower-utm-15kva",
+   "brand": "Upower",
+   "series": "UTM-15KVA",
+   "poles": "",
+   "kind": "stabilizer",
+   "prefix": "TV",
+   "name": {
+    "uz": "Kuchlanish stabilizatori UTM-15KVA",
+    "ru": "Стабилизатор напряжения UTM-15KVA"
+   },
+   "placement": "external",
+   "width": {
+    "mm": null,
+    "modules": null,
+    "source": "Shchitdan tashqarida",
+    "verified": true
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "utm-15kva-95-280v-220v-10-upower",
+     "label": "UTM-15KVA · 95-280V/220V±10%",
+     "priceNo": "1127",
+     "nameRu": "Стабилизатор напряжения релейный UTM-15KVA (95- 280V/220V±10%) UPOWER"
+    }
+   ],
+   "stabilizer": {
+    "type": "rele",
+    "range": "95- 280V/220V±10%",
+    "wall": false,
+    "source": "prays nomi (pasport bilan tekshiriladi)"
+   }
+  },
+  {
+   "id": "upower-utm-20kva",
+   "brand": "Upower",
+   "series": "UTM-20KVA",
+   "poles": "",
+   "kind": "stabilizer",
+   "prefix": "TV",
+   "name": {
+    "uz": "Kuchlanish stabilizatori UTM-20KVA",
+    "ru": "Стабилизатор напряжения UTM-20KVA"
+   },
+   "placement": "external",
+   "width": {
+    "mm": null,
+    "modules": null,
+    "source": "Shchitdan tashqarida",
+    "verified": true
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "utm-20kva-95-280v-220v-10-upower",
+     "label": "UTM-20KVA · 95-280V/220V±10%",
+     "priceNo": "1128",
+     "nameRu": "Стабилизатор напряжения релейный UTM-20KVA (95- 280V/220V±10%) UPOWER"
+    }
+   ],
+   "stabilizer": {
+    "type": "rele",
+    "range": "95- 280V/220V±10%",
+    "wall": false,
+    "source": "prays nomi (pasport bilan tekshiriladi)"
+   }
+  },
+  {
+   "id": "upower-utm-30kva",
+   "brand": "Upower",
+   "series": "UTM-30KVA",
+   "poles": "",
+   "kind": "stabilizer",
+   "prefix": "TV",
+   "name": {
+    "uz": "Kuchlanish stabilizatori UTM-30KVA",
+    "ru": "Стабилизатор напряжения UTM-30KVA"
+   },
+   "placement": "external",
+   "width": {
+    "mm": null,
+    "modules": null,
+    "source": "Shchitdan tashqarida",
+    "verified": true
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "utm-30kva-95-280v-220v-10-upower",
+     "label": "UTM-30KVA · 95-280V/220V±10%",
+     "priceNo": "1129",
+     "nameRu": "Стабилизатор напряжения релейный UTM-30KVA (95- 280V/220V±10%) UPOWER"
+    }
+   ],
+   "stabilizer": {
+    "type": "rele",
+    "range": "95- 280V/220V±10%",
+    "wall": false,
+    "source": "prays nomi (pasport bilan tekshiriladi)"
+   }
+  },
+  {
+   "id": "upower-utb-20kva",
+   "brand": "Upower",
+   "series": "UTB-20KVA",
+   "poles": "",
+   "kind": "stabilizer",
+   "prefix": "TV",
+   "name": {
+    "uz": "Kuchlanish stabilizatori UTB-20KVA",
+    "ru": "Стабилизатор напряжения UTB-20KVA"
+   },
+   "placement": "external",
+   "width": {
+    "mm": null,
+    "modules": null,
+    "source": "Shchitdan tashqarida",
+    "verified": true
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "utb-20kva-45-280v-220v-10-upower",
+     "label": "UTB-20KVA · 45-280V/220V±10%",
+     "priceNo": "1130",
+     "nameRu": "Стабилизатор напряжения релейный UTB-20KVA (45- 280V/220V±10%) UPOWER"
+    }
+   ],
+   "stabilizer": {
+    "type": "rele",
+    "range": "45- 280V/220V±10%",
+    "wall": false,
+    "source": "prays nomi (pasport bilan tekshiriladi)"
+   }
+  },
+  {
+   "id": "upower-utb-30kva",
+   "brand": "Upower",
+   "series": "UTB-30KVA",
+   "poles": "",
+   "kind": "stabilizer",
+   "prefix": "TV",
+   "name": {
+    "uz": "Kuchlanish stabilizatori UTB-30KVA",
+    "ru": "Стабилизатор напряжения UTB-30KVA"
+   },
+   "placement": "external",
+   "width": {
+    "mm": null,
+    "modules": null,
+    "source": "Shchitdan tashqarida",
+    "verified": true
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "utb-30kva-45-280v-220v-10-upower",
+     "label": "UTB-30KVA · 45-280V/220V±10%",
+     "priceNo": "1131",
+     "nameRu": "Стабилизатор напряжения релейный UTB-30KVA (45- 280V/220V±10%) UPOWER"
+    }
+   ],
+   "stabilizer": {
+    "type": "rele",
+    "range": "45- 280V/220V±10%",
+    "wall": false,
+    "source": "prays nomi (pasport bilan tekshiriladi)"
+   }
+  },
+  {
+   "id": "upower-svc-500va",
+   "brand": "Upower",
+   "series": "SVC-500VA",
+   "poles": "",
+   "kind": "stabilizer",
+   "prefix": "TV",
+   "name": {
+    "uz": "Kuchlanish stabilizatori SVC-500VA",
+    "ru": "Стабилизатор напряжения SVC-500VA"
+   },
+   "placement": "external",
+   "width": {
+    "mm": null,
+    "modules": null,
+    "source": "Shchitdan tashqarida",
+    "verified": true
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "svc-500va-110-270v-220v-3-upower",
+     "label": "SVC-500VA · 110-270V/220V±3%",
+     "priceNo": "1139",
+     "nameRu": "Стабилизатор напряжения латорный SVC-500VA (110- 270V/220V±3%) UPOWER"
+    }
+   ],
+   "stabilizer": {
+    "type": "lator",
+    "range": "110- 270V/220V±3%",
+    "wall": false,
+    "source": "prays nomi (pasport bilan tekshiriladi)"
+   }
+  },
+  {
+   "id": "upower-svc-1000va",
+   "brand": "Upower",
+   "series": "SVC-1000VA",
+   "poles": "",
+   "kind": "stabilizer",
+   "prefix": "TV",
+   "name": {
+    "uz": "Kuchlanish stabilizatori SVC-1000VA",
+    "ru": "Стабилизатор напряжения SVC-1000VA"
+   },
+   "placement": "external",
+   "width": {
+    "mm": null,
+    "modules": null,
+    "source": "Shchitdan tashqarida",
+    "verified": true
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "svc-1000va-110-270v-220v-3-upower",
+     "label": "SVC-1000VA · 110-270V/220V±3%",
+     "priceNo": "1140",
+     "nameRu": "Стабилизатор напряжения латорный SVC-1000VA (110- 270V/220V±3%) UPOWER"
+    }
+   ],
+   "stabilizer": {
+    "type": "lator",
+    "range": "110- 270V/220V±3%",
+    "wall": false,
+    "source": "prays nomi (pasport bilan tekshiriladi)"
+   }
+  },
+  {
+   "id": "upower-svc-2000va",
+   "brand": "Upower",
+   "series": "SVC-2000VA",
+   "poles": "",
+   "kind": "stabilizer",
+   "prefix": "TV",
+   "name": {
+    "uz": "Kuchlanish stabilizatori SVC-2000VA",
+    "ru": "Стабилизатор напряжения SVC-2000VA"
+   },
+   "placement": "external",
+   "width": {
+    "mm": null,
+    "modules": null,
+    "source": "Shchitdan tashqarida",
+    "verified": true
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "svc-2000va-110-270v-220v-3-upower",
+     "label": "SVC-2000VA · 110-270V/220V±3%",
+     "priceNo": "1141",
+     "nameRu": "Стабилизатор напряжения латорный SVC-2000VA (110- 270V/220V±3%) UPOWER"
+    }
+   ],
+   "stabilizer": {
+    "type": "lator",
+    "range": "110- 270V/220V±3%",
+    "wall": false,
+    "source": "prays nomi (pasport bilan tekshiriladi)"
+   }
+  },
+  {
+   "id": "upower-svc-5kva",
+   "brand": "Upower",
+   "series": "SVC-5KVA",
+   "poles": "",
+   "kind": "stabilizer",
+   "prefix": "TV",
+   "name": {
+    "uz": "Kuchlanish stabilizatori SVC-5KVA",
+    "ru": "Стабилизатор напряжения SVC-5KVA"
+   },
+   "placement": "external",
+   "width": {
+    "mm": null,
+    "modules": null,
+    "source": "Shchitdan tashqarida",
+    "verified": true
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "svc-5kva-110-270v-220v-3-upower",
+     "label": "SVC-5KVA · 110-270V/220V±3%",
+     "priceNo": "1142",
+     "nameRu": "Стабилизатор напряжения латорный SVC-5KVA (110- 270V/220V±3%) UPOWER"
+    }
+   ],
+   "stabilizer": {
+    "type": "lator",
+    "range": "110- 270V/220V±3%",
+    "wall": false,
+    "source": "prays nomi (pasport bilan tekshiriladi)"
+   }
+  },
+  {
+   "id": "upower-svc-10kva",
+   "brand": "Upower",
+   "series": "SVC-10KVA",
+   "poles": "",
+   "kind": "stabilizer",
+   "prefix": "TV",
+   "name": {
+    "uz": "Kuchlanish stabilizatori SVC-10KVA",
+    "ru": "Стабилизатор напряжения SVC-10KVA"
+   },
+   "placement": "external",
+   "width": {
+    "mm": null,
+    "modules": null,
+    "source": "Shchitdan tashqarida",
+    "verified": true
+   },
+   "image": {
+    "front": "devices/front/upower-svc-10kva.webp",
+    "ratio": 1.4747,
+    "isFront": false,
+    "card": "devices/card/upower-svc-10kva.webp"
+   },
+   "variants": [
+    {
+     "id": "svc-10kva-110-270v-220v-3-upower",
+     "label": "SVC-10KVA · 110-270V/220V±3%",
+     "priceNo": "1143",
+     "nameRu": "Стабилизатор напряжения латорный SVC-10KVA (110- 270V/220V±3%) UPOWER"
+    }
+   ],
+   "stabilizer": {
+    "type": "lator",
+    "range": "110- 270V/220V±3%",
+    "wall": false,
+    "source": "prays nomi (pasport bilan tekshiriladi)"
+   }
+  },
+  {
+   "id": "upower-svc-15kva",
+   "brand": "Upower",
+   "series": "SVC-15KVA",
+   "poles": "",
+   "kind": "stabilizer",
+   "prefix": "TV",
+   "name": {
+    "uz": "Kuchlanish stabilizatori SVC-15KVA",
+    "ru": "Стабилизатор напряжения SVC-15KVA"
+   },
+   "placement": "external",
+   "width": {
+    "mm": null,
+    "modules": null,
+    "source": "Shchitdan tashqarida",
+    "verified": true
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "svc-15kva-110-270v-220v-3-upower",
+     "label": "SVC-15KVA · 110-270V/220V±3%",
+     "priceNo": "1144",
+     "nameRu": "Стабилизатор напряжения латорный SVC-15KVA (110- 270V/220V±3%) UPOWER"
+    },
+    {
+     "id": "svc-15kva-110-250v-upower",
+     "label": "SVC-15KVA · 110-250V",
+     "priceNo": "1152",
+     "nameRu": "Стабилизатор напряжения латорный напольный SVC-15KVA (110-250V) UPOWER"
+    }
+   ],
+   "stabilizer": {
+    "type": "lator",
+    "range": "110- 270V/220V±3%",
+    "wall": false,
+    "source": "prays nomi (pasport bilan tekshiriladi)"
+   }
+  },
+  {
+   "id": "upower-svc-20kva",
+   "brand": "Upower",
+   "series": "SVC-20KVA",
+   "poles": "",
+   "kind": "stabilizer",
+   "prefix": "TV",
+   "name": {
+    "uz": "Kuchlanish stabilizatori SVC-20KVA",
+    "ru": "Стабилизатор напряжения SVC-20KVA"
+   },
+   "placement": "external",
+   "width": {
+    "mm": null,
+    "modules": null,
+    "source": "Shchitdan tashqarida",
+    "verified": true
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "svc-20kva-110-270v-220v-3-upower",
+     "label": "SVC-20KVA · 110-270V/220V±3%",
+     "priceNo": "1145",
+     "nameRu": "Стабилизатор напряжения латорный SVC-20KVA (110- 270V/220V±3%) UPOWER"
+    },
+    {
+     "id": "svc-20kva-110-250v-upower",
+     "label": "SVC-20KVA · 110-250V",
+     "priceNo": "1153",
+     "nameRu": "Стабилизатор напряжения латорный напольный SVC-20KVA (110-250V) UPOWER"
+    }
+   ],
+   "stabilizer": {
+    "type": "lator",
+    "range": "110- 270V/220V±3%",
+    "wall": false,
+    "source": "prays nomi (pasport bilan tekshiriladi)"
+   }
+  },
+  {
+   "id": "upower-svc-30kva",
+   "brand": "Upower",
+   "series": "SVC-30KVA",
+   "poles": "",
+   "kind": "stabilizer",
+   "prefix": "TV",
+   "name": {
+    "uz": "Kuchlanish stabilizatori SVC-30KVA",
+    "ru": "Стабилизатор напряжения SVC-30KVA"
+   },
+   "placement": "external",
+   "width": {
+    "mm": null,
+    "modules": null,
+    "source": "Shchitdan tashqarida",
+    "verified": true
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "svc-30kva-110-270v-220v-3-upower",
+     "label": "SVC-30KVA · 110-270V/220V±3%",
+     "priceNo": "1146",
+     "nameRu": "Стабилизатор напряжения латорный SVC-30KVA (110- 270V/220V±3%) UPOWER"
+    },
+    {
+     "id": "svc-30kva-110-250v-upower",
+     "label": "SVC-30KVA · 110-250V",
+     "priceNo": "1154",
+     "nameRu": "Стабилизатор напряжения латорный напольный SVC-30KVA (110-250V) UPOWER"
+    }
+   ],
+   "stabilizer": {
+    "type": "lator",
+    "range": "110- 270V/220V±3%",
+    "wall": false,
+    "source": "prays nomi (pasport bilan tekshiriladi)"
+   }
+  },
+  {
+   "id": "upower-tsd-1000va",
+   "brand": "Upower",
+   "series": "TSD-1000VA",
+   "poles": "",
+   "kind": "stabilizer",
+   "prefix": "TV",
+   "name": {
+    "uz": "Kuchlanish stabilizatori TSD-1000VA",
+    "ru": "Стабилизатор напряжения TSD-1000VA"
+   },
+   "placement": "external",
+   "width": {
+    "mm": null,
+    "modules": null,
+    "source": "Shchitdan tashqarida",
+    "verified": true
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "tsd-1000va-110-250v-upower",
+     "label": "TSD-1000VA · 110-250V",
+     "priceNo": "1147",
+     "nameRu": "Стабилизатор напряжения латорный настенный TSD-1000VA (110-250V) UPOWER"
+    }
+   ],
+   "stabilizer": {
+    "type": "lator",
+    "range": "110-250V",
+    "wall": true,
+    "source": "prays nomi (pasport bilan tekshiriladi)"
+   }
+  },
+  {
+   "id": "upower-tsd-3000va",
+   "brand": "Upower",
+   "series": "TSD-3000VA",
+   "poles": "",
+   "kind": "stabilizer",
+   "prefix": "TV",
+   "name": {
+    "uz": "Kuchlanish stabilizatori TSD-3000VA",
+    "ru": "Стабилизатор напряжения TSD-3000VA"
+   },
+   "placement": "external",
+   "width": {
+    "mm": null,
+    "modules": null,
+    "source": "Shchitdan tashqarida",
+    "verified": true
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "tsd-3000va-110-250v-upower",
+     "label": "TSD-3000VA · 110-250V",
+     "priceNo": "1148",
+     "nameRu": "Стабилизатор напряжения латорный настенный TSD-3000VA (110-250V) UPOWER"
+    }
+   ],
+   "stabilizer": {
+    "type": "lator",
+    "range": "110-250V",
+    "wall": true,
+    "source": "prays nomi (pasport bilan tekshiriladi)"
+   }
+  },
+  {
+   "id": "upower-tsd-5000va",
+   "brand": "Upower",
+   "series": "TSD-5000VA",
+   "poles": "",
+   "kind": "stabilizer",
+   "prefix": "TV",
+   "name": {
+    "uz": "Kuchlanish stabilizatori TSD-5000VA",
+    "ru": "Стабилизатор напряжения TSD-5000VA"
+   },
+   "placement": "external",
+   "width": {
+    "mm": null,
+    "modules": null,
+    "source": "Shchitdan tashqarida",
+    "verified": true
+   },
+   "image": {
+    "front": "devices/front/upower-tsd-5000va.webp",
+    "ratio": 1.4849,
+    "isFront": false,
+    "card": "devices/card/upower-tsd-5000va.webp"
+   },
+   "variants": [
+    {
+     "id": "tsd-5000va-110-250v-upower",
+     "label": "TSD-5000VA · 110-250V",
+     "priceNo": "1149",
+     "nameRu": "Стабилизатор напряжения латорный настенный TSD-5000VA (110-250V) UPOWER"
+    }
+   ],
+   "stabilizer": {
+    "type": "lator",
+    "range": "110-250V",
+    "wall": true,
+    "source": "prays nomi (pasport bilan tekshiriladi)"
+   }
+  },
+  {
+   "id": "upower-tsd-10000va",
+   "brand": "Upower",
+   "series": "TSD-10000VA",
+   "poles": "",
+   "kind": "stabilizer",
+   "prefix": "TV",
+   "name": {
+    "uz": "Kuchlanish stabilizatori TSD-10000VA",
+    "ru": "Стабилизатор напряжения TSD-10000VA"
+   },
+   "placement": "external",
+   "width": {
+    "mm": null,
+    "modules": null,
+    "source": "Shchitdan tashqarida",
+    "verified": true
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "tsd-10000va-110-250v-upower",
+     "label": "TSD-10000VA · 110-250V",
+     "priceNo": "1150",
+     "nameRu": "Стабилизатор напряжения латорный настенный TSD-10000VA (110-250V) UPOWER"
+    }
+   ],
+   "stabilizer": {
+    "type": "lator",
+    "range": "110-250V",
+    "wall": true,
+    "source": "prays nomi (pasport bilan tekshiriladi)"
+   }
+  },
+  {
+   "id": "upower-tsd-15000va",
+   "brand": "Upower",
+   "series": "TSD-15000VA",
+   "poles": "",
+   "kind": "stabilizer",
+   "prefix": "TV",
+   "name": {
+    "uz": "Kuchlanish stabilizatori TSD-15000VA",
+    "ru": "Стабилизатор напряжения TSD-15000VA"
+   },
+   "placement": "external",
+   "width": {
+    "mm": null,
+    "modules": null,
+    "source": "Shchitdan tashqarida",
+    "verified": true
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "tsd-15000va-110-250v-upower",
+     "label": "TSD-15000VA · 110-250V",
+     "priceNo": "1151",
+     "nameRu": "Стабилизатор напряжения латорный настенный TSD-15000VA (110-250V) UPOWER"
+    }
+   ],
+   "stabilizer": {
+    "type": "lator",
+    "range": "110-250V",
+    "wall": true,
+    "source": "prays nomi (pasport bilan tekshiriladi)"
+   }
+  },
+  {
+   "id": "upower-scr-20kva",
+   "brand": "Upower",
+   "series": "SCR-20KVA",
+   "poles": "",
+   "kind": "stabilizer",
+   "prefix": "TV",
+   "name": {
+    "uz": "Kuchlanish stabilizatori SCR-20KVA",
+    "ru": "Стабилизатор напряжения SCR-20KVA"
+   },
+   "placement": "external",
+   "width": {
+    "mm": null,
+    "modules": null,
+    "source": "Shchitdan tashqarida",
+    "verified": true
+   },
+   "image": {
+    "front": "devices/front/upower-scr-20kva.webp",
+    "ratio": 1.3763,
+    "isFront": false,
+    "card": "devices/card/upower-scr-20kva.webp"
+   },
+   "variants": [
+    {
+     "id": "scr-20kva-95-280v-220v-3-upower",
+     "label": "SCR-20KVA · 95-280V/220V±3%",
+     "priceNo": "1155",
+     "nameRu": "Стабилизатор напряжения тиристорный SCR-20KVA (95- 280V/220V±3%) UPOWER"
+    }
+   ],
+   "stabilizer": {
+    "type": "tiristor",
+    "range": "95- 280V/220V±3%",
+    "wall": false,
+    "source": "prays nomi (pasport bilan tekshiriladi)"
+   }
+  },
+  {
+   "id": "upower-scr-30kva",
+   "brand": "Upower",
+   "series": "SCR-30KVA",
+   "poles": "",
+   "kind": "stabilizer",
+   "prefix": "TV",
+   "name": {
+    "uz": "Kuchlanish stabilizatori SCR-30KVA",
+    "ru": "Стабилизатор напряжения SCR-30KVA"
+   },
+   "placement": "external",
+   "width": {
+    "mm": null,
+    "modules": null,
+    "source": "Shchitdan tashqarida",
+    "verified": true
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "scr-30kva-95-280v-220v-3-upower",
+     "label": "SCR-30KVA · 95-280V/220V±3%",
+     "priceNo": "1156",
+     "nameRu": "Стабилизатор напряжения тиристорный SCR-30KVA (95- 280V/220V±3%) UPOWER"
+    }
+   ],
+   "stabilizer": {
+    "type": "tiristor",
+    "range": "95- 280V/220V±3%",
+    "wall": false,
+    "source": "prays nomi (pasport bilan tekshiriladi)"
+   }
+  }
+ ]
+}

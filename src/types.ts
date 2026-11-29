@@ -1,0 +1,68 @@
+// Ma'lumot turlari. Qurilma ma'lumoti data/devices.json dan (scripts/build_devices.py).
+
+export type Lang = 'uz' | 'ru';
+export type Kind =
+  | 'mcb' | 'rcbo' | 'rccb' | 'switch' | 'contactor' | 'impulse'
+  | 'voltage' | 'phase' | 'bypass' | 'stabilizer';
+
+export interface Variant {
+  id: string;
+  label: string;        // C16, 40A, 63A …
+  curve?: string;
+  amps?: string;
+  leakage?: string;     // mA
+  priceNo?: string;     // praysdagi raqam
+  nameRu?: string;      // praysdagi nom
+}
+
+export interface Device {
+  id: string;
+  brand: 'CNC Electric' | 'DigiTOP' | 'Upower';
+  series: string;
+  poles: string;
+  kind: Kind;
+  prefix: string;
+  name: Record<Lang, string>;
+  placement: 'din' | 'external';
+  width: { mm: number | null; modules: number | null; source: string; verified: boolean };
+  image: { front?: string; ratio?: number; card?: string; isFront?: boolean };
+  variants: Variant[];
+  icn?: string;
+  stabilizer?: { type: string; range: string; wall: boolean; source: string };
+}
+
+export type Feed = 'stab' | 'direct';
+
+export interface Item {
+  id: string;
+  deviceId: string;
+  variantId: string;      // '' — nominal tanlanmagan (elektrik tanlaydi)
+  code: string;
+  load: string;          // yuklama kaliti (i18n: load.*) yoki ''
+  text: string;          // qo'lda yozilgan yorliq matni (bo'sh bo'lsa — yuklama nomi)
+  room: string;          // '@kitchen' yoki erkin matn
+  icon: string | null;   // null — yuklamaga qarab
+  color: number | null;  // null — yuklamaga qarab
+  feed?: Feed;           // stabilizatorli shchitda
+}
+
+export interface Row { id: string; items: Item[] }
+
+export type PanelType = 'home' | 'stab';
+
+export interface Project {
+  v: 1;
+  name: string;
+  type: PanelType;
+  modulesPerRow: number; // qator sig'imi, modul (18 mm)
+  labelHeight: number;   // mm
+  showNominal: boolean;
+  showIcon: boolean;
+  labelLang: Lang;
+  stabilizer: { deviceId: string; variantId: string } | null;
+  rows: Row[];
+}
+
+export type Mode = 'build' | 'label' | 'result';
+export type Paper = 'a4l' | 'a4p' | 'a3l';
+export type Category = 'mcb' | 'rcbo' | 'rccb' | 'switch' | 'relay';
