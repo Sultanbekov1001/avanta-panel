@@ -236,5 +236,13 @@
   "site.open": "Saytda ko‘rish",
   "site.price": "narxni saytdan ko‘ring",
   "kind.changeover": "Uch holatli almashtirgich",
-  "site.search": "saytda qidirish"
+  "site.search": "saytda qidirish",
+  "stab.passport": "pasport",
+  "stab.priceName": "tekshirilmagan",
+  "stab.bypassBuiltIn": "O‘rnatilgan bypass avtomati bor (pasport)",
+  "stab.current": "Maks. tok: {a} A",
+  "stab.floor": "polga qo‘yiladigan",
+  "stab.derate": "Kirish kuchlanishi pasayganda quvvat kamayadi: 80 V da 30%, 160 V dan yuqorida 100% (pasport grafigi).",
+  "stab.sourcePassport": "Xususiyatlar Upower pasportidan.",
+  "stab.listNote": "SVC va TSD xususiyatlari Upower pasportidan. UTM, UTB, USB, SCR — prays nomidan, pasport bilan tekshiriladi."
 }

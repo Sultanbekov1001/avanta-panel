@@ -42,6 +42,13 @@ export const BRANDS = ['CNC Electric', 'DigiTOP'] as const;
 export const DIN_DEVICES = DEVICES.filter(d => d.placement === 'din');
 export const STABILIZERS = DEVICES.filter(d => d.kind === 'stabilizer');
 
+/** Stabilizator ko'rinishi: pasport bo'lsa — pasportdan, bo'lmasa prays nomidan (tekshirilmagan). */
+export function stabSpec(d: Device): string {
+  const st = d.stabilizer;
+  if (!st) return '';
+  return st.verified ? `${st.input} → ${st.output}` : st.input;
+}
+
 /** Qisqa nom kartochka uchun: "YCB7-63N 1P". */
 export const shortName = (d: Device): string => [d.series, d.poles].filter(Boolean).join(' ');
 

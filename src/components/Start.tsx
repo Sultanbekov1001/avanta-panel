@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { asset, STABILIZERS } from '../data';
+import { asset, STABILIZERS, stabSpec } from '../data';
 import { useApp } from '../state/store';
 import { useT } from '../state/useT';
 import type { PanelType } from '../types';
@@ -74,18 +74,18 @@ export function Start() {
               {STABILIZERS.filter(d => filter === 'all' || d.stabilizer?.type === filter).flatMap(d => d.variants.map(v => {
                 const on = stab?.variantId === v.id;
                 const img = asset(d.image.card);
-                const [model, rng] = v.label.split('·').map(s => s.trim());
                 return (
                   <button key={v.id} className={'scard' + (on ? ' on' : '')} onClick={() => setStab({ deviceId: d.id, variantId: v.id })} title={v.nameRu}>
                     {img ? <img src={img} alt="" /> : <span className="noimg">{t('cat.noImage')}</span>}
-                    <b>{model}</b>
-                    <small>{t('stab.' + (d.stabilizer?.type || 'all'))} · {rng}{/настенный/i.test(v.nameRu ?? '') ? ' · ' + t('stab.wall') : ''}</small>
+                    <b>{v.label}{v.form === 'floor' ? ' · ' + t('stab.floor') : ''}</b>
+                    <small>{t('stab.' + (d.stabilizer?.type || 'all'))} · {stabSpec(d)}</small>
+                    <span className={'tag ' + (d.stabilizer?.verified ? 'ok' : 'warn')}>{d.stabilizer?.verified ? t('stab.passport') : t('stab.priceName')}</span>
                   </button>
                 );
               }))}
             </div>
             <div className="sfoot">
-              <span className="fnote">{t('stab.source')}</span>
+              <span className="fnote">{t('stab.listNote')}</span>
               <button className="btn red lg" disabled={!stab} onClick={() => go('stab')}>{t('start.create')}<span className="ar"><Icon n="arrow" s={20} w={2.2} /></span></button>
             </div>
           </>

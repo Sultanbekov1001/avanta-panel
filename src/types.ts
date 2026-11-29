@@ -13,6 +13,8 @@ export interface Variant {
   leakage?: string;     // mA
   priceNo?: string;     // praysdagi raqam
   nameRu?: string;      // praysdagi nom
+  form?: string;        // stabilizator: floor | wall | ''
+  priceRange?: string;  // stabilizator: prays nomidagi diapazon (taqqoslash uchun)
 }
 
 export interface Device {
@@ -28,7 +30,14 @@ export interface Device {
   image: { front?: string; ratio?: number; card?: string; isFront?: boolean };
   variants: Variant[];
   icn?: string;
-  stabilizer?: { type: string; range: string; wall: boolean; source: string };
+  stabilizer?: {
+    type: string; power: number | null; wall: boolean;
+    input: string; output: string; cutoff: string;   // pasportdan (verified) yoki prays nomidan
+    source: string; verified: boolean;
+    bypass: boolean;                                  // pasport: o'rnatilgan bypass avtomati bor
+    current: number | null;                           // pasport: maks. tok, A
+    derate: [number, number][] | null;                // pasport grafigi: [kirish V, % quvvat]
+  };
 }
 
 export type Feed = 'stab' | 'direct';

@@ -255,7 +255,32 @@ for (series, poles), rows in byp.items():
     add_series(slug(f'cnc-bypass-{series}-{poles}'), 'CNC Electric', series, poles, 'bypass', rows, None, p,
                'Kartochka va katalog yo‘q — eni noma’lum', False, {})
 
-# ---------- Upower stabilizatorlari (praysdan) ----------
+# ---------- Upower stabilizatorlari (praysdan + rasmiy pasportlar) ----------
+# Pasportlar: loyiha egasi 2026-11-29 da yubordi («Паспорт … SVC 500–30000 UPOWER», «TSD 500–10000 UPOWER»).
+# TM pasporti ham bor, lekin praysda TM yo'q (UTM/UTB/USB bor, xususiyatlari boshqacha) — moslik tasdiqlanmaguncha qo'llanmaydi.
+UPOWER_PASSPORT = {
+    'SVC': {'input': '110–250 V', 'output': '220 V ±3%', 'cutoff': '260±5 V',
+            'powers': [500, 1000, 1500, 2000, 3000, 5000, 8000, 10000, 12000, 15000, 20000, 30000],
+            'bypass': (3000, 10000), 'current': {},
+            'source': 'Upower pasporti «SVC 500–30000»'},
+    'TSD': {'input': '110–250 V', 'output': '220 V ±3%', 'cutoff': '245±5 V',
+            'powers': [500, 1000, 2000, 3000, 5000, 7000, 10000, 15000],
+            'bypass': (3000, 10000),
+            'current': {500: 2.3, 1000: 4.5, 2000: 9.1, 3000: 13.6, 5000: 22.7, 7000: 31.8, 10000: 45.5, 15000: 68.2},
+            'source': 'Upower pasporti «TSD 500–10000» (jadvalda 15000 VA ham bor)'},
+}
+# Pasport grafigi (uchala pasportda bir xil): kirish 80 V da 30%, 160 V dan yuqorida 100% quvvat.
+DERATE = [[80, 30], [160, 100], [265, 100]]
+
+
+def power_va(model):
+    m = re.search(r'-([\d.,]+)(K?)VA', model)
+    if not m:
+        return None
+    v = float(m.group(1).replace(',', '.'))
+    return int(v * 1000) if m.group(2) else int(v)
+
+
 STAB_IMG = {'SVC-10KVA': 'svc10', 'TSD-5000VA': 'tsd5', 'UTM-5KVA': 'utm5', 'USB-2000VA': 'usb2', 'SCR-20KVA': 'scr20'}
 for r in list(wb['UPOWER'].iter_rows(values_only=True))[1:]:
     if not r or not r[1] or 'Стабилизатор' not in str(r[1]) or not r[2]: continue
@@ -264,18 +289,28 @@ for r in list(wb['UPOWER'].iter_rows(values_only=True))[1:]:
     if not m: continue
     model = m.group(1)
     rng = re.search(r'\(([^)]*)\)', n)
+    price_rng = rng.group(1).replace(' ', '') if rng else ''
     typ = 'lator' if 'латор' in n.lower() else 'rele' if 'релейн' in n.lower() else 'tiristor' if 'тиристор' in n.lower() else ''
-    img = {}
-    if model in STAB_IMG:
-        src = os.path.join(a.extra, STAB_IMG[model] + '.png')
-        img = save_images(slug('upower-' + model), src, src, False)
+    form = 'floor' if 'напольн' in n.lower() else 'wall' if 'настенн' in n.lower() else ''
+    variant = {'id': slug(n), 'label': model, 'form': form, 'priceRange': price_rng, 'priceNo': str(r[0]), 'nameRu': n}
     sid = slug('upower-' + model)
     prev = next((d for d in devices if d['id'] == sid), None)
     if prev:
-        prev['variants'].append({'id': slug(n), 'label': f"{model} · {rng.group(1).replace(' ', '')}" if rng else model, 'priceNo': str(r[0]), 'nameRu': n}); continue
-    add_series(sid, 'Upower', model, '', 'stabilizer', [{'id': slug(n), 'label': f"{model} · {rng.group(1).replace(' ', '')}" if rng else model, 'priceNo': str(r[0]), 'nameRu': n}],
-               None, None, 'Shchitdan tashqarida', True, img,
-               {'stabilizer': {'type': typ, 'range': rng.group(1) if rng else '', 'wall': 'настенный' in n.lower(), 'source': 'prays nomi (pasport bilan tekshiriladi)'}})
+        prev['variants'].append(variant); continue
+    img = {}
+    if model in STAB_IMG:
+        src = os.path.join(a.extra, STAB_IMG[model] + '.png')
+        img = save_images(sid, src, src, False)
+    fam = model.split('-')[0]
+    pw = power_va(model)
+    pp = UPOWER_PASSPORT.get(fam)
+    st = {'type': typ, 'power': pw, 'wall': form == 'wall' or fam == 'TSD', 'derate': None, 'bypass': False, 'current': None}
+    if pp and pw in pp['powers']:
+        st.update({'input': pp['input'], 'output': pp['output'], 'cutoff': pp['cutoff'], 'source': pp['source'], 'verified': True,
+                   'bypass': pp['bypass'][0] <= pw <= pp['bypass'][1], 'current': pp['current'].get(pw), 'derate': DERATE})
+    else:
+        st.update({'input': price_rng, 'output': '', 'cutoff': '', 'source': 'prays nomi (pasport bilan tekshiriladi)', 'verified': False})
+    add_series(sid, 'Upower', model, '', 'stabilizer', [variant], None, None, 'Shchitdan tashqarida', True, img, {'stabilizer': st})
 
 json.dump({'generated': 'Drive eksportidan', 'note': 'Narx yozilmaydi; eni manbasi har qurilmada', 'devices': devices}, open(OUT_JSON, 'w'), ensure_ascii=False, indent=1)
 from collections import Counter

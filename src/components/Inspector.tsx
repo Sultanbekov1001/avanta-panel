@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react';
-import { asset, fmtMm, getDevice, getVariant, shortName, sourceKey, widthOf } from '../data';
+import { asset, fmtMm, getDevice, getVariant, shortName, sourceKey, stabSpec, widthOf } from '../data';
 import { loadText, roomText } from '../i18n';
 import { cellOf, stripOpts } from '../lib/cells';
 import { ICON_KEYS, LOAD_KEYS, LOADS, PAL, ROOM_KEYS } from '../lib/icons';
@@ -161,15 +161,17 @@ function ProjectPanel() {
           <input className="inp" value={p.name} placeholder={t('untitled')} onChange={e => commit(np => { np.name = e.target.value; }, 'name')} />
         </Field>
         {p.type === 'stab' && (
-          <Field label={t('stab.title')} note={t('stab.source')}>
+          <Field label={t('stab.title')} note={sd?.stabilizer?.verified ? t('stab.sourcePassport') + ' ' + t('stab.derate') : t('stab.source')}>
             <div className="stabsel">
               {sd && asset(sd.image.card) ? <img src={asset(sd.image.card)} alt="" /> : <div className="noimg sm">{sd ? t('cat.noImage') : ''}</div>}
               <div>
-                <div className="dname">{sv ? sv.label.split('·')[0].trim() : t('stab.none')}</div>
-                {sv && <div className="dmeta">{(sv.label.split('·')[1] ?? '').trim()}</div>}
+                <div className="dname">{sv ? sv.label + (sv.form === 'floor' ? ' · ' + t('stab.floor') : '') : t('stab.none')}</div>
+                {sd && <div className="dmeta">{stabSpec(sd)}{sd.stabilizer?.current ? ' · ' + t('stab.current', { a: String(sd.stabilizer.current).replace('.', ',') }) : ''}</div>}
+                {sd && <div className="dmeta"><Tag kind={sd.stabilizer?.verified ? 'ok' : 'warn'}>{sd.stabilizer?.verified ? t('stab.passport') : t('stab.priceName')}</Tag></div>}
               </div>
               <button className="btn lt" onClick={() => setUi({ brand: 'Upower', q: '', mode: 'build' })}>{sd ? t('stab.change') : t('stab.choose')}</button>
             </div>
+            {sd?.stabilizer?.bypass && <div className="hint">{t('stab.bypassBuiltIn')}</div>}
           </Field>
         )}
       </section>

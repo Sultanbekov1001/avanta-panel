@@ -2,7 +2,7 @@ import { useMemo } from 'react';
 import cncLogo from '../assets/brand/logo-cnc.png';
 import digitopLogo from '../assets/brand/logo-digitop.png';
 import upowerLogo from '../assets/brand/logo-upower.png';
-import { asset, CATEGORIES, DIN_DEVICES, fmtMm, shortName, sourceKey, STABILIZERS, widthOf } from '../data';
+import { asset, CATEGORIES, DIN_DEVICES, fmtMm, shortName, sourceKey, STABILIZERS, stabSpec, widthOf } from '../data';
 import { startDrag } from '../state/drag';
 import { useApp } from '../state/store';
 import { useT } from '../state/useT';
@@ -47,15 +47,17 @@ function StabCard({ d, vi }: { d: Device; vi: number }) {
   const v = d.variants[vi];
   const on = project.stabilizer?.deviceId === d.id && project.stabilizer.variantId === v.id;
   const img = asset(d.image.card);
-  const [model, rng] = v.label.split('·').map(s => s.trim());
   return (
     <div className={'pc' + (on ? ' on' : '')} role="button" tabIndex={0}
       onClick={() => commit(p => { p.stabilizer = { deviceId: d.id, variantId: v.id }; })}>
       {img ? <img src={img} alt="" draggable={false} /> : <div className="noimg">{t('cat.noImage')}</div>}
       <div className="pct">
-        <div className="t">{model}</div>
-        <div className="m">{t('stab.' + (d.stabilizer?.type || 'all'))} · {rng ?? d.stabilizer?.range}{/настенный/i.test(v.nameRu ?? '') ? ' · ' + t('stab.wall') : ''}</div>
-        <div className="p"><small>{t('site.' + siteState(d, v.id))}</small></div>
+        <div className="t">{v.label}{v.form === 'floor' ? ' · ' + t('stab.floor') : ''}</div>
+        <div className="m">{t('stab.' + (d.stabilizer?.type || 'all'))} · {stabSpec(d)}</div>
+        <div className="p">
+          <Tag kind={d.stabilizer?.verified ? 'ok' : 'warn'}>{d.stabilizer?.verified ? t('stab.passport') : t('stab.priceName')}</Tag>
+          <small>{t('site.' + siteState(d, v.id))}</small>
+        </div>
       </div>
       {on && <span className="okmark"><Icon n="check" s={18} w={2.4} /></span>}
     </div>
@@ -118,7 +120,7 @@ export function Catalog() {
           : list.map(d => <DeviceCard key={d.id} d={d} />)}
         {!stabList && !list.length && <div className="empty">{t('cat.empty')}</div>}
       </div>
-      <div className="hint">{stabList ? t('stab.source') : t('cat.hint')}</div>
+      <div className="hint">{stabList ? t('stab.listNote') : t('cat.hint')}</div>
     </aside>
   );
 }

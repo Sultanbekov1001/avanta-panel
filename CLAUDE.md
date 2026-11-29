@@ -40,7 +40,7 @@ Egasi: AVANTA (CNC Electric / EMG Group), marketing bo'limi. Bozor: O'zbekiston.
   mos sxema va shchit yig'a olishi kerak (mahsulotlarimiz bor: BSMJ, CJ19, JKW9,
   YCQ, YCS1 va boshqalar).
 - Stabilizatorlar — o'zimizniki, Upower (SVC, TSD, USB, UTM, UTB, SCR). Drive'da
-  rasm papkalari bor, tavsif jadvallarida hali yo'q.
+  rasm papkalari bor, tavsif jadvallarida hali yo'q. Xususiyatlar manbasi — Upower pasportlari.
 - AVR faqat 0,4 kV. 10–35 kV uskunalar konstruktorga kirmaydi.
 - KRM quvvati ikki usulda: konstruktor hisoblaydi va foydalanuvchi qo'lda kiritishi
   ham mumkin. Hisob usuli va zaxira texnik elektriklardan.
@@ -81,7 +81,8 @@ Egasi: AVANTA (CNC Electric / EMG Group), marketing bo'limi. Bozor: O'zbekiston.
 - Domen yoki subdomen nomi.
 - Bypass avtomatlari (YCB6 HS va boshqalar) praysda bor, kartochkasi va rasmi yo'q; «HS» ma'nosi va eni
   CNC manbalarida topilmadi — yetkazib beruvchidan pasport kerak. Katalogda YCBZ 1-0-2 almashtirgich bor.
-- Upower stabilizatorlarining rasmiy xususiyatlari topilmadi; prays nomidagi diapazon pasport bilan tekshiriladi.
+- Upower: SVC va TSD pasportlari olindi (2026-11-29), xususiyatlar `data/devices.json` da. TM pasporti praysdagi
+  UTM uchunmi — tasdiqlanmagan; USB, UTB, SCR pasportlari yo'q. Praysdagi SVC «110–270V» pasportdagi 110–250 V ga zid.
 - Sayt va Drive artikullari ayrim seriyalarda farq qiladi (`docs/sayt-moslik.md`) — marketing tuzatadi.
 
 ## 5. Aniqlik qoidalari (buzilmaydi)

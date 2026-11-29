@@ -1,5 +1,5 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
-import { asset, getDevice, getVariant, itemWidth, MODULE_MM, shortName, widthOf } from '../data';
+import { asset, getDevice, getVariant, itemWidth, MODULE_MM, shortName, stabSpec, widthOf } from '../data';
 import { rowStrip } from '../lib/cells';
 import { Prims } from '../lib/svg';
 import { setHitTest, startDrag, useDrag, type Target } from '../state/drag';
@@ -113,8 +113,9 @@ function StabBox({ p, x, y, onClick }: { p: Project; x: number; y: number; onCli
             </g>
           )}
           <text x={8} y={116} fontFamily="Geist, sans-serif" fontWeight={700} fontSize={6} fill="#0B0B0B">{d.series}</text>
-          <text x={8} y={124} fontFamily="Geist, sans-serif" fontSize={3.6} fill="#6b7280">{(v?.label.split('·')[1] ?? d.stabilizer?.range ?? '').trim()}</text>
-          <text x={8} y={140} fontFamily="Geist, sans-serif" fontSize={3.3} fill="#8a8f96">{t('stab.external')}</text>
+          <text x={8} y={124} fontFamily="Geist, sans-serif" fontSize={3.6} fill="#6b7280">{stabSpec(d)}</text>
+          <text x={8} y={131} fontFamily="Geist, sans-serif" fontSize={3.2} fill={d.stabilizer?.verified ? '#13723A' : '#8A5A00'}>{d.stabilizer?.verified ? t('stab.passport') : t('stab.priceName')}{v?.form === 'floor' ? ' · ' + t('stab.floor') : ''}</text>
+          <text x={8} y={142} fontFamily="Geist, sans-serif" fontSize={3.3} fill="#8a8f96">{t('stab.external')}</text>
         </>
       ) : (
         <text x={STAB_W / 2} y={h / 2} textAnchor="middle" fontFamily="Geist, sans-serif" fontWeight={600} fontSize={5} fill="#F70001">{t('stab.choose')}</text>

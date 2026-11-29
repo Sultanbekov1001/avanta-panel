@@ -3800,16 +3800,25 @@
    "variants": [
     {
      "id": "usb-1000va-100-260v-220v-10-upower",
-     "label": "USB-1000VA · 100-260V/220V±10%",
+     "label": "USB-1000VA",
+     "form": "",
+     "priceRange": "100-260V/220V±10%",
      "priceNo": "1123",
      "nameRu": "Стабилизатор напряжения релейный USB-1000VA (100- 260V/220V±10%) UPOWER"
     }
    ],
    "stabilizer": {
     "type": "rele",
-    "range": "100- 260V/220V±10%",
+    "power": 1000,
     "wall": false,
-    "source": "prays nomi (pasport bilan tekshiriladi)"
+    "derate": null,
+    "bypass": false,
+    "current": null,
+    "input": "100-260V/220V±10%",
+    "output": "",
+    "cutoff": "",
+    "source": "prays nomi (pasport bilan tekshiriladi)",
+    "verified": false
    }
   },
   {
@@ -3839,16 +3848,25 @@
    "variants": [
     {
      "id": "usb-2000va-100-260v-220v-10-upower",
-     "label": "USB-2000VA · 100-260V/220V±10%",
+     "label": "USB-2000VA",
+     "form": "",
+     "priceRange": "100-260V/220V±10%",
      "priceNo": "1124",
      "nameRu": "Стабилизатор напряжения релейный USB-2000VA (100- 260V/220V±10%) UPOWER"
     }
    ],
    "stabilizer": {
     "type": "rele",
-    "range": "100- 260V/220V±10%",
+    "power": 2000,
     "wall": false,
-    "source": "prays nomi (pasport bilan tekshiriladi)"
+    "derate": null,
+    "bypass": false,
+    "current": null,
+    "input": "100-260V/220V±10%",
+    "output": "",
+    "cutoff": "",
+    "source": "prays nomi (pasport bilan tekshiriladi)",
+    "verified": false
    }
   },
   {
@@ -3878,16 +3896,25 @@
    "variants": [
     {
      "id": "utm-5kva-95-280v-220v-10-upower",
-     "label": "UTM-5KVA · 95-280V/220V±10%",
+     "label": "UTM-5KVA",
+     "form": "",
+     "priceRange": "95-280V/220V±10%",
      "priceNo": "1125",
      "nameRu": "Стабилизатор напряжения релейный UTM-5KVA (95- 280V/220V±10%) UPOWER"
     }
    ],
    "stabilizer": {
     "type": "rele",
-    "range": "95- 280V/220V±10%",
+    "power": 5000,
     "wall": false,
-    "source": "prays nomi (pasport bilan tekshiriladi)"
+    "derate": null,
+    "bypass": false,
+    "current": null,
+    "input": "95-280V/220V±10%",
+    "output": "",
+    "cutoff": "",
+    "source": "prays nomi (pasport bilan tekshiriladi)",
+    "verified": false
    }
   },
   {
@@ -3912,16 +3939,25 @@
    "variants": [
     {
      "id": "utm-10kva-95-280v-220v-10-upower",
-     "label": "UTM-10KVA · 95-280V/220V±10%",
+     "label": "UTM-10KVA",
+     "form": "",
+     "priceRange": "95-280V/220V±10%",
      "priceNo": "1126",
      "nameRu": "Стабилизатор напряжения релейный UTM-10KVA (95- 280V/220V±10%) UPOWER"
     }
    ],
    "stabilizer": {
     "type": "rele",
-    "range": "95- 280V/220V±10%",
+    "power": 10000,
     "wall": false,
-    "source": "prays nomi (pasport bilan tekshiriladi)"
+    "derate": null,
+    "bypass": false,
+    "current": null,
+    "input": "95-280V/220V±10%",
+    "output": "",
+    "cutoff": "",
+    "source": "prays nomi (pasport bilan tekshiriladi)",
+    "verified": false
    }
   },
   {
@@ -3946,16 +3982,25 @@
    "variants": [
     {
      "id": "utm-15kva-95-280v-220v-10-upower",
-     "label": "UTM-15KVA · 95-280V/220V±10%",
+     "label": "UTM-15KVA",
+     "form": "",
+     "priceRange": "95-280V/220V±10%",
      "priceNo": "1127",
      "nameRu": "Стабилизатор напряжения релейный UTM-15KVA (95- 280V/220V±10%) UPOWER"
     }
    ],
    "stabilizer": {
     "type": "rele",
-    "range": "95- 280V/220V±10%",
+    "power": 15000,
     "wall": false,
-    "source": "prays nomi (pasport bilan tekshiriladi)"
+    "derate": null,
+    "bypass": false,
+    "current": null,
+    "input": "95-280V/220V±10%",
+    "output": "",
+    "cutoff": "",
+    "source": "prays nomi (pasport bilan tekshiriladi)",
+    "verified": false
    }
   },
   {
@@ -3980,16 +4025,25 @@
    "variants": [
     {
      "id": "utm-20kva-95-280v-220v-10-upower",
-     "label": "UTM-20KVA · 95-280V/220V±10%",
+     "label": "UTM-20KVA",
+     "form": "",
+     "priceRange": "95-280V/220V±10%",
      "priceNo": "1128",
      "nameRu": "Стабилизатор напряжения релейный UTM-20KVA (95- 280V/220V±10%) UPOWER"
     }
    ],
    "stabilizer": {
     "type": "rele",
-    "range": "95- 280V/220V±10%",
+    "power": 20000,
     "wall": false,
-    "source": "prays nomi (pasport bilan tekshiriladi)"
+    "derate": null,
+    "bypass": false,
+    "current": null,
+    "input": "95-280V/220V±10%",
+    "output": "",
+    "cutoff": "",
+    "source": "prays nomi (pasport bilan tekshiriladi)",
+    "verified": false
    }
   },
   {
@@ -4014,16 +4068,25 @@
    "variants": [
     {
      "id": "utm-30kva-95-280v-220v-10-upower",
-     "label": "UTM-30KVA · 95-280V/220V±10%",
+     "label": "UTM-30KVA",
+     "form": "",
+     "priceRange": "95-280V/220V±10%",
      "priceNo": "1129",
      "nameRu": "Стабилизатор напряжения релейный UTM-30KVA (95- 280V/220V±10%) UPOWER"
     }
    ],
    "stabilizer": {
     "type": "rele",
-    "range": "95- 280V/220V±10%",
+    "power": 30000,
     "wall": false,
-    "source": "prays nomi (pasport bilan tekshiriladi)"
+    "derate": null,
+    "bypass": false,
+    "current": null,
+    "input": "95-280V/220V±10%",
+    "output": "",
+    "cutoff": "",
+    "source": "prays nomi (pasport bilan tekshiriladi)",
+    "verified": false
    }
   },
   {
@@ -4048,16 +4111,25 @@
    "variants": [
     {
      "id": "utb-20kva-45-280v-220v-10-upower",
-     "label": "UTB-20KVA · 45-280V/220V±10%",
+     "label": "UTB-20KVA",
+     "form": "",
+     "priceRange": "45-280V/220V±10%",
      "priceNo": "1130",
      "nameRu": "Стабилизатор напряжения релейный UTB-20KVA (45- 280V/220V±10%) UPOWER"
     }
    ],
    "stabilizer": {
     "type": "rele",
-    "range": "45- 280V/220V±10%",
+    "power": 20000,
     "wall": false,
-    "source": "prays nomi (pasport bilan tekshiriladi)"
+    "derate": null,
+    "bypass": false,
+    "current": null,
+    "input": "45-280V/220V±10%",
+    "output": "",
+    "cutoff": "",
+    "source": "prays nomi (pasport bilan tekshiriladi)",
+    "verified": false
    }
   },
   {
@@ -4082,16 +4154,25 @@
    "variants": [
     {
      "id": "utb-30kva-45-280v-220v-10-upower",
-     "label": "UTB-30KVA · 45-280V/220V±10%",
+     "label": "UTB-30KVA",
+     "form": "",
+     "priceRange": "45-280V/220V±10%",
      "priceNo": "1131",
      "nameRu": "Стабилизатор напряжения релейный UTB-30KVA (45- 280V/220V±10%) UPOWER"
     }
    ],
    "stabilizer": {
     "type": "rele",
-    "range": "45- 280V/220V±10%",
+    "power": 30000,
     "wall": false,
-    "source": "prays nomi (pasport bilan tekshiriladi)"
+    "derate": null,
+    "bypass": false,
+    "current": null,
+    "input": "45-280V/220V±10%",
+    "output": "",
+    "cutoff": "",
+    "source": "prays nomi (pasport bilan tekshiriladi)",
+    "verified": false
    }
   },
   {
@@ -4116,16 +4197,38 @@
    "variants": [
     {
      "id": "svc-500va-110-270v-220v-3-upower",
-     "label": "SVC-500VA · 110-270V/220V±3%",
+     "label": "SVC-500VA",
+     "form": "",
+     "priceRange": "110-270V/220V±3%",
      "priceNo": "1139",
      "nameRu": "Стабилизатор напряжения латорный SVC-500VA (110- 270V/220V±3%) UPOWER"
     }
    ],
    "stabilizer": {
     "type": "lator",
-    "range": "110- 270V/220V±3%",
+    "power": 500,
     "wall": false,
-    "source": "prays nomi (pasport bilan tekshiriladi)"
+    "derate": [
+     [
+      80,
+      30
+     ],
+     [
+      160,
+      100
+     ],
+     [
+      265,
+      100
+     ]
+    ],
+    "bypass": false,
+    "current": null,
+    "input": "110–250 V",
+    "output": "220 V ±3%",
+    "cutoff": "260±5 V",
+    "source": "Upower pasporti «SVC 500–30000»",
+    "verified": true
    }
   },
   {
@@ -4150,16 +4253,38 @@
    "variants": [
     {
      "id": "svc-1000va-110-270v-220v-3-upower",
-     "label": "SVC-1000VA · 110-270V/220V±3%",
+     "label": "SVC-1000VA",
+     "form": "",
+     "priceRange": "110-270V/220V±3%",
      "priceNo": "1140",
      "nameRu": "Стабилизатор напряжения латорный SVC-1000VA (110- 270V/220V±3%) UPOWER"
     }
    ],
    "stabilizer": {
     "type": "lator",
-    "range": "110- 270V/220V±3%",
+    "power": 1000,
     "wall": false,
-    "source": "prays nomi (pasport bilan tekshiriladi)"
+    "derate": [
+     [
+      80,
+      30
+     ],
+     [
+      160,
+      100
+     ],
+     [
+      265,
+      100
+     ]
+    ],
+    "bypass": false,
+    "current": null,
+    "input": "110–250 V",
+    "output": "220 V ±3%",
+    "cutoff": "260±5 V",
+    "source": "Upower pasporti «SVC 500–30000»",
+    "verified": true
    }
   },
   {
@@ -4184,16 +4309,38 @@
    "variants": [
     {
      "id": "svc-2000va-110-270v-220v-3-upower",
-     "label": "SVC-2000VA · 110-270V/220V±3%",
+     "label": "SVC-2000VA",
+     "form": "",
+     "priceRange": "110-270V/220V±3%",
      "priceNo": "1141",
      "nameRu": "Стабилизатор напряжения латорный SVC-2000VA (110- 270V/220V±3%) UPOWER"
     }
    ],
    "stabilizer": {
     "type": "lator",
-    "range": "110- 270V/220V±3%",
+    "power": 2000,
     "wall": false,
-    "source": "prays nomi (pasport bilan tekshiriladi)"
+    "derate": [
+     [
+      80,
+      30
+     ],
+     [
+      160,
+      100
+     ],
+     [
+      265,
+      100
+     ]
+    ],
+    "bypass": false,
+    "current": null,
+    "input": "110–250 V",
+    "output": "220 V ±3%",
+    "cutoff": "260±5 V",
+    "source": "Upower pasporti «SVC 500–30000»",
+    "verified": true
    }
   },
   {
@@ -4218,16 +4365,38 @@
    "variants": [
     {
      "id": "svc-5kva-110-270v-220v-3-upower",
-     "label": "SVC-5KVA · 110-270V/220V±3%",
+     "label": "SVC-5KVA",
+     "form": "",
+     "priceRange": "110-270V/220V±3%",
      "priceNo": "1142",
      "nameRu": "Стабилизатор напряжения латорный SVC-5KVA (110- 270V/220V±3%) UPOWER"
     }
    ],
    "stabilizer": {
     "type": "lator",
-    "range": "110- 270V/220V±3%",
+    "power": 5000,
     "wall": false,
-    "source": "prays nomi (pasport bilan tekshiriladi)"
+    "derate": [
+     [
+      80,
+      30
+     ],
+     [
+      160,
+      100
+     ],
+     [
+      265,
+      100
+     ]
+    ],
+    "bypass": true,
+    "current": null,
+    "input": "110–250 V",
+    "output": "220 V ±3%",
+    "cutoff": "260±5 V",
+    "source": "Upower pasporti «SVC 500–30000»",
+    "verified": true
    }
   },
   {
@@ -4257,16 +4426,38 @@
    "variants": [
     {
      "id": "svc-10kva-110-270v-220v-3-upower",
-     "label": "SVC-10KVA · 110-270V/220V±3%",
+     "label": "SVC-10KVA",
+     "form": "",
+     "priceRange": "110-270V/220V±3%",
      "priceNo": "1143",
      "nameRu": "Стабилизатор напряжения латорный SVC-10KVA (110- 270V/220V±3%) UPOWER"
     }
    ],
    "stabilizer": {
     "type": "lator",
-    "range": "110- 270V/220V±3%",
+    "power": 10000,
     "wall": false,
-    "source": "prays nomi (pasport bilan tekshiriladi)"
+    "derate": [
+     [
+      80,
+      30
+     ],
+     [
+      160,
+      100
+     ],
+     [
+      265,
+      100
+     ]
+    ],
+    "bypass": true,
+    "current": null,
+    "input": "110–250 V",
+    "output": "220 V ±3%",
+    "cutoff": "260±5 V",
+    "source": "Upower pasporti «SVC 500–30000»",
+    "verified": true
    }
   },
   {
@@ -4291,22 +4482,46 @@
    "variants": [
     {
      "id": "svc-15kva-110-270v-220v-3-upower",
-     "label": "SVC-15KVA · 110-270V/220V±3%",
+     "label": "SVC-15KVA",
+     "form": "",
+     "priceRange": "110-270V/220V±3%",
      "priceNo": "1144",
      "nameRu": "Стабилизатор напряжения латорный SVC-15KVA (110- 270V/220V±3%) UPOWER"
     },
     {
      "id": "svc-15kva-110-250v-upower",
-     "label": "SVC-15KVA · 110-250V",
+     "label": "SVC-15KVA",
+     "form": "floor",
+     "priceRange": "110-250V",
      "priceNo": "1152",
      "nameRu": "Стабилизатор напряжения латорный напольный SVC-15KVA (110-250V) UPOWER"
     }
    ],
    "stabilizer": {
     "type": "lator",
-    "range": "110- 270V/220V±3%",
+    "power": 15000,
     "wall": false,
-    "source": "prays nomi (pasport bilan tekshiriladi)"
+    "derate": [
+     [
+      80,
+      30
+     ],
+     [
+      160,
+      100
+     ],
+     [
+      265,
+      100
+     ]
+    ],
+    "bypass": false,
+    "current": null,
+    "input": "110–250 V",
+    "output": "220 V ±3%",
+    "cutoff": "260±5 V",
+    "source": "Upower pasporti «SVC 500–30000»",
+    "verified": true
    }
   },
   {
@@ -4331,22 +4546,46 @@
    "variants": [
     {
      "id": "svc-20kva-110-270v-220v-3-upower",
-     "label": "SVC-20KVA · 110-270V/220V±3%",
+     "label": "SVC-20KVA",
+     "form": "",
+     "priceRange": "110-270V/220V±3%",
      "priceNo": "1145",
      "nameRu": "Стабилизатор напряжения латорный SVC-20KVA (110- 270V/220V±3%) UPOWER"
     },
     {
      "id": "svc-20kva-110-250v-upower",
-     "label": "SVC-20KVA · 110-250V",
+     "label": "SVC-20KVA",
+     "form": "floor",
+     "priceRange": "110-250V",
      "priceNo": "1153",
      "nameRu": "Стабилизатор напряжения латорный напольный SVC-20KVA (110-250V) UPOWER"
     }
    ],
    "stabilizer": {
     "type": "lator",
-    "range": "110- 270V/220V±3%",
+    "power": 20000,
     "wall": false,
-    "source": "prays nomi (pasport bilan tekshiriladi)"
+    "derate": [
+     [
+      80,
+      30
+     ],
+     [
+      160,
+      100
+     ],
+     [
+      265,
+      100
+     ]
+    ],
+    "bypass": false,
+    "current": null,
+    "input": "110–250 V",
+    "output": "220 V ±3%",
+    "cutoff": "260±5 V",
+    "source": "Upower pasporti «SVC 500–30000»",
+    "verified": true
    }
   },
   {
@@ -4371,22 +4610,46 @@
    "variants": [
     {
      "id": "svc-30kva-110-270v-220v-3-upower",
-     "label": "SVC-30KVA · 110-270V/220V±3%",
+     "label": "SVC-30KVA",
+     "form": "",
+     "priceRange": "110-270V/220V±3%",
      "priceNo": "1146",
      "nameRu": "Стабилизатор напряжения латорный SVC-30KVA (110- 270V/220V±3%) UPOWER"
     },
     {
      "id": "svc-30kva-110-250v-upower",
-     "label": "SVC-30KVA · 110-250V",
+     "label": "SVC-30KVA",
+     "form": "floor",
+     "priceRange": "110-250V",
      "priceNo": "1154",
      "nameRu": "Стабилизатор напряжения латорный напольный SVC-30KVA (110-250V) UPOWER"
     }
    ],
    "stabilizer": {
     "type": "lator",
-    "range": "110- 270V/220V±3%",
+    "power": 30000,
     "wall": false,
-    "source": "prays nomi (pasport bilan tekshiriladi)"
+    "derate": [
+     [
+      80,
+      30
+     ],
+     [
+      160,
+      100
+     ],
+     [
+      265,
+      100
+     ]
+    ],
+    "bypass": false,
+    "current": null,
+    "input": "110–250 V",
+    "output": "220 V ±3%",
+    "cutoff": "260±5 V",
+    "source": "Upower pasporti «SVC 500–30000»",
+    "verified": true
    }
   },
   {
@@ -4411,16 +4674,38 @@
    "variants": [
     {
      "id": "tsd-1000va-110-250v-upower",
-     "label": "TSD-1000VA · 110-250V",
+     "label": "TSD-1000VA",
+     "form": "wall",
+     "priceRange": "110-250V",
      "priceNo": "1147",
      "nameRu": "Стабилизатор напряжения латорный настенный TSD-1000VA (110-250V) UPOWER"
     }
    ],
    "stabilizer": {
     "type": "lator",
-    "range": "110-250V",
+    "power": 1000,
     "wall": true,
-    "source": "prays nomi (pasport bilan tekshiriladi)"
+    "derate": [
+     [
+      80,
+      30
+     ],
+     [
+      160,
+      100
+     ],
+     [
+      265,
+      100
+     ]
+    ],
+    "bypass": false,
+    "current": 4.5,
+    "input": "110–250 V",
+    "output": "220 V ±3%",
+    "cutoff": "245±5 V",
+    "source": "Upower pasporti «TSD 500–10000» (jadvalda 15000 VA ham bor)",
+    "verified": true
    }
   },
   {
@@ -4445,16 +4730,38 @@
    "variants": [
     {
      "id": "tsd-3000va-110-250v-upower",
-     "label": "TSD-3000VA · 110-250V",
+     "label": "TSD-3000VA",
+     "form": "wall",
+     "priceRange": "110-250V",
      "priceNo": "1148",
      "nameRu": "Стабилизатор напряжения латорный настенный TSD-3000VA (110-250V) UPOWER"
     }
    ],
    "stabilizer": {
     "type": "lator",
-    "range": "110-250V",
+    "power": 3000,
     "wall": true,
-    "source": "prays nomi (pasport bilan tekshiriladi)"
+    "derate": [
+     [
+      80,
+      30
+     ],
+     [
+      160,
+      100
+     ],
+     [
+      265,
+      100
+     ]
+    ],
+    "bypass": true,
+    "current": 13.6,
+    "input": "110–250 V",
+    "output": "220 V ±3%",
+    "cutoff": "245±5 V",
+    "source": "Upower pasporti «TSD 500–10000» (jadvalda 15000 VA ham bor)",
+    "verified": true
    }
   },
   {
@@ -4484,16 +4791,38 @@
    "variants": [
     {
      "id": "tsd-5000va-110-250v-upower",
-     "label": "TSD-5000VA · 110-250V",
+     "label": "TSD-5000VA",
+     "form": "wall",
+     "priceRange": "110-250V",
      "priceNo": "1149",
      "nameRu": "Стабилизатор напряжения латорный настенный TSD-5000VA (110-250V) UPOWER"
     }
    ],
    "stabilizer": {
     "type": "lator",
-    "range": "110-250V",
+    "power": 5000,
     "wall": true,
-    "source": "prays nomi (pasport bilan tekshiriladi)"
+    "derate": [
+     [
+      80,
+      30
+     ],
+     [
+      160,
+      100
+     ],
+     [
+      265,
+      100
+     ]
+    ],
+    "bypass": true,
+    "current": 22.7,
+    "input": "110–250 V",
+    "output": "220 V ±3%",
+    "cutoff": "245±5 V",
+    "source": "Upower pasporti «TSD 500–10000» (jadvalda 15000 VA ham bor)",
+    "verified": true
    }
   },
   {
@@ -4518,16 +4847,38 @@
    "variants": [
     {
      "id": "tsd-10000va-110-250v-upower",
-     "label": "TSD-10000VA · 110-250V",
+     "label": "TSD-10000VA",
+     "form": "wall",
+     "priceRange": "110-250V",
      "priceNo": "1150",
      "nameRu": "Стабилизатор напряжения латорный настенный TSD-10000VA (110-250V) UPOWER"
     }
    ],
    "stabilizer": {
     "type": "lator",
-    "range": "110-250V",
+    "power": 10000,
     "wall": true,
-    "source": "prays nomi (pasport bilan tekshiriladi)"
+    "derate": [
+     [
+      80,
+      30
+     ],
+     [
+      160,
+      100
+     ],
+     [
+      265,
+      100
+     ]
+    ],
+    "bypass": true,
+    "current": 45.5,
+    "input": "110–250 V",
+    "output": "220 V ±3%",
+    "cutoff": "245±5 V",
+    "source": "Upower pasporti «TSD 500–10000» (jadvalda 15000 VA ham bor)",
+    "verified": true
    }
   },
   {
@@ -4552,16 +4903,38 @@
    "variants": [
     {
      "id": "tsd-15000va-110-250v-upower",
-     "label": "TSD-15000VA · 110-250V",
+     "label": "TSD-15000VA",
+     "form": "wall",
+     "priceRange": "110-250V",
      "priceNo": "1151",
      "nameRu": "Стабилизатор напряжения латорный настенный TSD-15000VA (110-250V) UPOWER"
     }
    ],
    "stabilizer": {
     "type": "lator",
-    "range": "110-250V",
+    "power": 15000,
     "wall": true,
-    "source": "prays nomi (pasport bilan tekshiriladi)"
+    "derate": [
+     [
+      80,
+      30
+     ],
+     [
+      160,
+      100
+     ],
+     [
+      265,
+      100
+     ]
+    ],
+    "bypass": false,
+    "current": 68.2,
+    "input": "110–250 V",
+    "output": "220 V ±3%",
+    "cutoff": "245±5 V",
+    "source": "Upower pasporti «TSD 500–10000» (jadvalda 15000 VA ham bor)",
+    "verified": true
    }
   },
   {
@@ -4591,16 +4964,25 @@
    "variants": [
     {
      "id": "scr-20kva-95-280v-220v-3-upower",
-     "label": "SCR-20KVA · 95-280V/220V±3%",
+     "label": "SCR-20KVA",
+     "form": "",
+     "priceRange": "95-280V/220V±3%",
      "priceNo": "1155",
      "nameRu": "Стабилизатор напряжения тиристорный SCR-20KVA (95- 280V/220V±3%) UPOWER"
     }
    ],
    "stabilizer": {
     "type": "tiristor",
-    "range": "95- 280V/220V±3%",
+    "power": 20000,
     "wall": false,
-    "source": "prays nomi (pasport bilan tekshiriladi)"
+    "derate": null,
+    "bypass": false,
+    "current": null,
+    "input": "95-280V/220V±3%",
+    "output": "",
+    "cutoff": "",
+    "source": "prays nomi (pasport bilan tekshiriladi)",
+    "verified": false
    }
   },
   {
@@ -4625,16 +5007,25 @@
    "variants": [
     {
      "id": "scr-30kva-95-280v-220v-3-upower",
-     "label": "SCR-30KVA · 95-280V/220V±3%",
+     "label": "SCR-30KVA",
+     "form": "",
+     "priceRange": "95-280V/220V±3%",
      "priceNo": "1156",
      "nameRu": "Стабилизатор напряжения тиристорный SCR-30KVA (95- 280V/220V±3%) UPOWER"
     }
    ],
    "stabilizer": {
     "type": "tiristor",
-    "range": "95- 280V/220V±3%",
+    "power": 30000,
     "wall": false,
-    "source": "prays nomi (pasport bilan tekshiriladi)"
+    "derate": null,
+    "bypass": false,
+    "current": null,
+    "input": "95-280V/220V±3%",
+    "output": "",
+    "cutoff": "",
+    "source": "prays nomi (pasport bilan tekshiriladi)",
+    "verified": false
    }
   }
  ]
