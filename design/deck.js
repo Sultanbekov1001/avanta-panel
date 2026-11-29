@@ -360,9 +360,9 @@ function catalogPanel(o = {}) {
 }
 
 /* ---------------- Slaydlar ---------------- */
-let PAGE = 0; const TOTAL_PAGES = 16;
+let PAGE = 0; const TOTAL_PAGES = 20;
 function foot(dark) { PAGE++; return `<div class="sf"><img src="img/${dark ? 'avanta-logo-white' : 'avanta-logo'}.svg" alt=""><span>Shchit konstruktori · dizayn konsepti</span><span class="pg">${String(PAGE).padStart(2, '0')} / ${TOTAL_PAGES}</span></div>`; }
-function head(n, kick, title, lead) { return `<div class="sh"><div class="kick"><b>${String(n).padStart(2, '0')}</b>${kick}</div><h2>${title}</h2>${lead ? `<p class="lead">${lead}</p>` : ''}</div>`; }
+function head(n, kick, title, lead) { return `<div class="sh"><div class="kick"><b>${String(PAGE).padStart(2, '0')}</b>${kick}</div><h2>${title}</h2>${lead ? `<p class="lead">${lead}</p>` : ''}</div>`; }
 
 const SLIDES = [];
 
@@ -513,7 +513,7 @@ SLIDES.push(() => {
     <div class="total"><b>${fmt(TOTAL)} so‘m</b><small>Narxlar avantagroup.uz dan · 28.11.2026</small></div><span class="btn blk">${ic('cart', 17)} Savatga ${ar()}</span></div>`;
   const inner = `<div class="app">${topbar(1)}<div class="mid" style="grid-template-columns:320px 1fr 350px">${catalogPanel()}${canvas}${insp}</div>${bb}</div>`;
   return `<section class="slide" style="background:#E9E9E9">
-    <div class="sh" style="top:40px"><div class="kick"><b>05</b>Konstruktor · Yig‘ish rejimi</div><h2 style="font-size:44px;margin-top:12px">Shchit ko‘z oldida: qopqoq, qatorlar, haqiqiy qurilmalar</h2></div>
+    <div class="sh" style="top:40px"><div class="kick"><b>${String(PAGE).padStart(2, '0')}</b>Konstruktor · Yig‘ish rejimi</div><h2 style="font-size:44px;margin-top:12px">Shchit ko‘z oldida: qopqoq, qatorlar, haqiqiy qurilmalar</h2></div>
     <div class="abs note" style="right:80px;top:96px;max-width:520px;text-align:right">Qurilma rasmlari — Drive’dagi seriya rasmlari. Rasmdagi nominal yozuvi (C16, C32…) tanlangan variantdan farq qilishi mumkin.</div>
     ${browser(X, Y, W, Hh, inner)}${foot()}</section>`;
 });

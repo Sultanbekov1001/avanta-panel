@@ -39,6 +39,11 @@ Egasi: AVANTA (CNC Electric / EMG Group), marketing bo'limi. Bozor: O'zbekiston.
 - Konstruktor faqat uy shchiti emas: stabilizatorli shchit, KRM/UKRM va AVR uchun ham
   mos sxema va shchit yig'a olishi kerak (mahsulotlarimiz bor: BSMJ, CJ19, JKW9,
   YCQ, YCS1 va boshqalar).
+- Stabilizatorlar — o'zimizniki, Upower (SVC, TSD, USB, UTM, UTB, SCR). Drive'da
+  rasm papkalari bor, tavsif jadvallarida hali yo'q.
+- AVR faqat 0,4 kV. 10–35 kV uskunalar konstruktorga kirmaydi.
+- KRM quvvati ikki usulda: konstruktor hisoblaydi va foydalanuvchi qo'lda kiritishi
+  ham mumkin. Hisob usuli va zaxira texnik elektriklardan.
 
 ## 3. Ko'rib chiqilayotgan takliflar (hali tasdiqlanmagan)
 
@@ -71,12 +76,9 @@ Egasi: AVANTA (CNC Electric / EMG Group), marketing bo'limi. Bozor: O'zbekiston.
 - Drive'dagi qurilma rasmlari seriya rasmi: rasmdagi nominal yozuvi variantga mos
   emas. Har variantga rasm kerakmi yoki seriya rasmi qoladimi?
 - Domen yoki subdomen nomi.
-- Stabilizatorni o'zimiz sotamizmi (Drive fayllarida yo'q)? Bo'lmasa, uning
-  parametrlari pasportidan foydalanuvchi kiritadi.
-- "Yuqori kuchlanishdagi AVR" — 0,4 kV katta tokli AVR (YCQ9Ms 630 A gacha, YCW)
-  yoki 10–35 kV uskunalarmi?
-- KRM quvvatini (kvar) konstruktor hisoblaydimi yoki foydalanuvchi kiritadimi? Hisob
-  qoidasi texnik elektriklardan.
+- Shchit turlari tartibi (uy va stabilizatorli → AVR → KRM) — loyiha egasi ko'rib
+  chiqmoqda.
+- Bypass avtomatlari (YCB6 HS va boshqalar) praysda bor, kartochkasi va rasmi yo'q.
 
 ## 5. Aniqlik qoidalari (buzilmaydi)
 

@@ -4,10 +4,11 @@ Holati: **loyiha egasi ko'rib chiqmoqda.** Kod shu dizayn tasdiqlangandan keyin 
 
 | Fayl | Nima |
 |---|---|
-| `Shchit-konstruktori-dizayn-konsepti.pdf` | Taqdimot, 16 sahifa, 1920×1080 (2x rastr) |
-| `deck.html`, `deck.js`, `deck2.js` | Taqdimot manbasi (HTML/SVG). Brauzerda ochib, Playwright bilan PDF qilinadi |
+| `Shchit-konstruktori-dizayn-konsepti.pdf` | Taqdimot, 20 sahifa, 1920×1080 (2x rastr) |
+| `deck.html`, `deck.js`, `deck2.js`, `deck3.js` | Taqdimot manbasi (HTML/SVG). `deck3.js` — shchit turi, stabilizator, AVR, KRM slaydlari |
 | `img/front/` | Qurilmalarning old ko'rinish PNG rasmlari (Drive), `meta.json` — rasm nisbati |
 | `img/card/` | Katalog kartasi uchun PNG rasmlar (Drive) |
+| `img/x/` | Stabilizator, AVR, KRM qurilmalari rasmlari (Drive: UPOWER, CNC) |
 | `img/` | Avanta, CNC, Upower, DigiTOP logotiplari (avantagroup.uz) |
 
 ## Ma'lumot holati
@@ -19,3 +20,4 @@ Holati: **loyiha egasi ko'rib chiqmoqda.** Kod shu dizayn tasdiqlangandan keyin 
 - **Ranglar** — Avanta brendbuki (2026): #F70001, #0B0B0B, #FBFBFE. Brendbuk shrifti TT Hoves Pro; maketda Archivo va Geist.
 - Elektr qoidalari yo'q. Tavsiya kartasi bo'sh maket (kvadrat qavsdagi matn).
 - Namuna loyihadagi nominallar misol uchun, tavsiya emas.
+- **Stabilizator, AVR, KRM slaydlari**: mahsulot nomlari va kartochka qiymatlari Drive'dan (YCQ1B-63/2P 150 × 138 × 115 mm, CJ19-25 — 12 kvar). Stabilizator xususiyatlari mahsulot nomidan. Montaj panelidagi o'lchamlar taxminiy. KRM hisobi (100 kW, cos φ 0,75 → 0,95 ≈ 55 kvar) va pog'onalar — namuna; hisob usuli texnik elektriklar tasdiqlashi kerak. Bypass YCB6 HS shartli chizilgan (rasmi yo'q).
