@@ -36,6 +36,9 @@ Egasi: AVANTA (CNC Electric / EMG Group), marketing bo'limi. Bozor: O'zbekiston.
   Forma yoki jadval ko'rinishidagi asbob emas. Electromarker ko'rinishi qaytarilmaydi.
 - Qurilma ma'lumoti (o'lcham, katalog, rasm, narx) loyiha egasining Google
   Drive'idagi fayllardan olinadi.
+- Konstruktor faqat uy shchiti emas: stabilizatorli shchit, KRM/UKRM va AVR uchun ham
+  mos sxema va shchit yig'a olishi kerak (mahsulotlarimiz bor: BSMJ, CJ19, JKW9,
+  YCQ, YCS1 va boshqalar).
 
 ## 3. Ko'rib chiqilayotgan takliflar (hali tasdiqlanmagan)
 
@@ -45,6 +48,11 @@ Egasi: AVANTA (CNC Electric / EMG Group), marketing bo'limi. Bozor: O'zbekiston.
   ma'lumot tuzilmasi sinovda o'zini oqlagandan keyin quriladi.
 - Asbob foydalanuvchi uchun to'liq bepul.
 - Asbob alohida subdomenda turadi, hub saytdan havola bilan.
+- Shchit turlari sxema shabloni orqali: avval asosiy qurilma yoki parametr tanlanadi
+  (stabilizator, kvar va pog'onalar, AVR kirishlari), shablon qolgan qismni qo'yadi,
+  elektrik o'zgartiradi. Shablonlarni texnik elektriklar tasdiqlaydi. KRM va AVR uchun
+  DIN-reykadan tashqari montaj paneli va bir chiziqli sxema ko'rinishi kerak.
+  Tartib taklifi: uy va stabilizatorli shchit → AVR → KRM; 10–35 kV keyinroq.
 - Dizayn konsepti `design/` papkasida (taqdimot PDF). Loyiha egasi ko'rib chiqmoqda;
   kod shu dizayn tasdiqlangandan keyin yoziladi. Konseptda katalog va narx
   1-bosqichga olib chiqilgan (6-bo'lim jadvalida 4-bosqich).
@@ -63,6 +71,12 @@ Egasi: AVANTA (CNC Electric / EMG Group), marketing bo'limi. Bozor: O'zbekiston.
 - Drive'dagi qurilma rasmlari seriya rasmi: rasmdagi nominal yozuvi variantga mos
   emas. Har variantga rasm kerakmi yoki seriya rasmi qoladimi?
 - Domen yoki subdomen nomi.
+- Stabilizatorni o'zimiz sotamizmi (Drive fayllarida yo'q)? Bo'lmasa, uning
+  parametrlari pasportidan foydalanuvchi kiritadi.
+- "Yuqori kuchlanishdagi AVR" — 0,4 kV katta tokli AVR (YCQ9Ms 630 A gacha, YCW)
+  yoki 10–35 kV uskunalarmi?
+- KRM quvvatini (kvar) konstruktor hisoblaydimi yoki foydalanuvchi kiritadimi? Hisob
+  qoidasi texnik elektriklardan.
 
 ## 5. Aniqlik qoidalari (buzilmaydi)
 
