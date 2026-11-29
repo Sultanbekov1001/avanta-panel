@@ -3,7 +3,7 @@
 export type Lang = 'uz' | 'ru';
 export type Kind =
   | 'mcb' | 'rcbo' | 'rccb' | 'switch' | 'contactor' | 'impulse'
-  | 'voltage' | 'phase' | 'bypass' | 'stabilizer';
+  | 'voltage' | 'phase' | 'bypass' | 'changeover' | 'stabilizer';
 
 export interface Variant {
   id: string;

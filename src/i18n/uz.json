@@ -234,5 +234,7 @@
   "res.previewOnly": "Bu ko‘rib chiqish nusxasi: bu yerda PDF yuklab olish o‘chirilgan. Varaq ko‘rinishi chopdagidek.",
   "site.missing": "saytda hali yo‘q",
   "site.open": "Saytda ko‘rish",
-  "site.price": "narxni saytdan ko‘ring"
+  "site.price": "narxni saytdan ko‘ring",
+  "kind.changeover": "Uch holatli almashtirgich",
+  "site.search": "saytda qidirish"
 }

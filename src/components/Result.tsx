@@ -1,5 +1,5 @@
 import { useLayoutEffect, useMemo, useRef, useState } from 'react';
-import { asset, deviceLink, getDevice, getVariant, SITE, shortName, variantLink } from '../data';
+import { asset, getDevice, getVariant, SITE, shortName, variantLink } from '../data';
 import { loadText, roomText } from '../i18n';
 import { makePdf, downloadPdf } from '../lib/pdf';
 import { buildSheets } from '../lib/sheets';
@@ -7,6 +7,7 @@ import { Prims } from '../lib/svg';
 import { useApp } from '../state/store';
 import { useT } from '../state/useT';
 import type { Paper } from '../types';
+import { SiteLink } from './SiteLink';
 import { Icon } from './ui';
 
 /** Bitta faylli ko'rib chiqish nusxasi (artifact): u yerda brauzer yuklab olishni bloklaydi. */
@@ -114,12 +115,7 @@ export function Result() {
                 <div className="dtx">
                   <b>{shortName(d)} · {v?.label ?? <span className="bad">{t('res.nominalNone')}</span>}</b>
                   <small>{d.name[lang]} · {e.codes.join(', ')}</small>
-                  {(() => {
-                    const url = e.variantId ? variantLink(e.variantId) : deviceLink(d);
-                    return url
-                      ? <a className="lnk" href={url} target="_blank" rel="noreferrer">{t('site.price')} <Icon n="ext" s={12} /></a>
-                      : <span className="nolnk">{t('site.missing')}</span>;
-                  })()}
+                  <SiteLink d={d} variantId={e.variantId} exact={!!e.variantId && !!variantLink(e.variantId)} />
                 </div>
                 <span className="qty">{t('res.qty', { n: e.n })}</span>
               </div>

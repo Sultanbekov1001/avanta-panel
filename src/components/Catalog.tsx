@@ -2,11 +2,12 @@ import { useMemo } from 'react';
 import cncLogo from '../assets/brand/logo-cnc.png';
 import digitopLogo from '../assets/brand/logo-digitop.png';
 import upowerLogo from '../assets/brand/logo-upower.png';
-import { asset, CATEGORIES, deviceLink, DIN_DEVICES, fmtMm, shortName, sourceKey, STABILIZERS, widthOf } from '../data';
+import { asset, CATEGORIES, DIN_DEVICES, fmtMm, shortName, sourceKey, STABILIZERS, widthOf } from '../data';
 import { startDrag } from '../state/drag';
 import { useApp } from '../state/store';
 import { useT } from '../state/useT';
 import type { Device } from '../types';
+import { siteState } from './SiteLink';
 import { Icon, Tag } from './ui';
 
 const LOGOS: Record<string, string> = { 'CNC Electric': cncLogo, DigiTOP: digitopLogo, Upower: upowerLogo };
@@ -31,7 +32,7 @@ function DeviceCard({ d }: { d: Device }) {
         <div className="m">{range(d)} · {d.variants.length > 1 ? t('cat.variants', { n: d.variants.length }) + ' · ' : ''}{t('cat.width', { mm: fmtMm(w.mm) })}</div>
         <div className="p">
           {!w.verified && <Tag kind="warn" title={t(sourceKey(d.width.source))}>{t('cat.unverified')}</Tag>}
-          <small>{deviceLink(d) ? t('site.price') : t('site.missing')}</small>
+          <small>{t('site.' + siteState(d))}</small>
         </div>
       </div>
       <span className="grip"><Icon n="grip" s={18} /></span>
@@ -54,7 +55,7 @@ function StabCard({ d, vi }: { d: Device; vi: number }) {
       <div className="pct">
         <div className="t">{model}</div>
         <div className="m">{t('stab.' + (d.stabilizer?.type || 'all'))} · {rng ?? d.stabilizer?.range}{/настенный/i.test(v.nameRu ?? '') ? ' · ' + t('stab.wall') : ''}</div>
-        <div className="p"><small>{deviceLink(d, v.id) ? t('site.price') : t('site.missing')}</small></div>
+        <div className="p"><small>{t('site.' + siteState(d, v.id))}</small></div>
       </div>
       {on && <span className="okmark"><Icon n="check" s={18} w={2.4} /></span>}
     </div>

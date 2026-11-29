@@ -3,7 +3,7 @@
 Tekshirildi: 2026-11-29. Manba: https://avantagroup.uz/catalog ochiq sahifalari (143 variant).
 Moslik faqat artikul bo‘yicha: saytdagi SKU = Drive tavsif jadvalidagi «Артикул». Narx yozilmaydi.
 
-Konstruktordagi 293 variantdan saytda artikul bo‘yicha topildi: **69**.
+Konstruktordagi 312 variantdan saytda artikul bo‘yicha topildi: **69**.
 
 ## Konstruktor qurilmalari saytda
 
@@ -36,6 +36,18 @@ Konstruktordagi 293 variantdan saytda artikul bo‘yicha topildi: **69**.
 | CNC Electric | YCH7-125N 2P | ❌ 0 | 2 |
 | CNC Electric | YCH7-125N 3P | ❌ 0 | 3 |
 | CNC Electric | YCH7-125N 4P | ❌ 0 | 3 |
+| CNC Electric | YCBZ-40 1P | ❌ 0 | 2 |
+| CNC Electric | YCBZ-63 1P | ❌ 0 | 1 |
+| CNC Electric | YCBZ-125 1P | ❌ 0 | 2 |
+| CNC Electric | YCBZ-40 2P | ❌ 0 | 2 |
+| CNC Electric | YCBZ-63 2P | ❌ 0 | 1 |
+| CNC Electric | YCBZ-125 2P | ❌ 0 | 2 |
+| CNC Electric | YCBZ-40 3P | ❌ 0 | 1 |
+| CNC Electric | YCBZ-63 3P | ❌ 0 | 1 |
+| CNC Electric | YCBZ-125 3P | ❌ 0 | 2 |
+| CNC Electric | YCBZ-40 4P | ❌ 0 | 2 |
+| CNC Electric | YCBZ-63 4P | ❌ 0 | 1 |
+| CNC Electric | YCBZ-125 4P | ❌ 0 | 2 |
 | CNC Electric | YCCH7-25/20 | ❌ 0 | 1 |
 | CNC Electric | YCCH7-40/20 | ❌ 0 | 1 |
 | CNC Electric | YCCH7-40/40 | ❌ 0 | 1 |

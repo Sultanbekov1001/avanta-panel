@@ -34,7 +34,7 @@ export const CATEGORIES: { key: Category; kinds: Device['kind'][] }[] = [
   { key: 'mcb', kinds: ['mcb'] },
   { key: 'rcbo', kinds: ['rcbo'] },
   { key: 'rccb', kinds: ['rccb'] },
-  { key: 'switch', kinds: ['switch', 'bypass'] },
+  { key: 'switch', kinds: ['switch', 'changeover', 'bypass'] },
   { key: 'relay', kinds: ['voltage', 'phase', 'impulse', 'contactor'] },
 ];
 
@@ -49,6 +49,9 @@ export const SITE = 'https://avantagroup.uz';
 
 /* ---------- Saytdagi mahsulot ssilkalari: artikul = sku (scripts/build_site_links.py). Narx yo'q. ---------- */
 const SITE_LINKS = (siteRaw as { links: Record<string, { url: string }> }).links;
+const SITE_SEARCH = (siteRaw as { search?: Record<string, string> }).search ?? {};
+/** Artikul mos kelmagan, lekin seriyasi saytda bor qurilma — saytdagi qidiruv sahifasi. */
+export const deviceSearch = (d: Device): string | undefined => SITE_SEARCH[d.id];
 export const SITE_CHECKED = (siteRaw as { checked: string }).checked;
 /** Variant saytda bo'lsa — mahsulot sahifasi. */
 export const variantLink = (variantId: string): string | undefined => SITE_LINKS[variantId]?.url;

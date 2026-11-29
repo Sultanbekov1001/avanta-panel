@@ -46,8 +46,18 @@ def main() -> None:
         s = by_sku.get(vid)
         if s:
             links[vid] = {'url': f"{SITE}/product/{s['slug']}?variant={s['variantId']}", 'sku': s['sku']}
+    # Artikul mos kelmasa, lekin seriya va qutblar saytdagi nomda bo'lsa — qidiruv ssilkasi (aniq emas)
+    norm = lambda x: re.sub(r'[^a-z0-9]', '', x.lower())
+    names = [norm(s['name']) for s in site]
+    search = {}
+    for d in dev:
+        if any(v['id'] in links for v in d['variants']):
+            continue
+        key = norm(f"{d['series']} {d['poles']}")
+        if key and any(key in n for n in names):
+            search[d['id']] = f"{SITE}/catalog?q={d['series']}"
     json.dump({'checked': today, 'source': f'{SITE}/catalog (ochiq sahifalar)', 'match': 'artikul = sku',
-               'note': 'Narx yozilmaydi', 'links': links},
+               'note': 'Narx yozilmaydi. search — artikul mos emas, seriya saytda bor: qidiruv sahifasi', 'links': links, 'search': search},
               open(os.path.join(ROOT, 'data', 'site-links.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
     # Hisobot
@@ -83,7 +93,7 @@ def main() -> None:
         seen_slug.add(s['name'])
         L.append(f"| `{s['sku']}` | {s['name']} |")
     open(os.path.join(ROOT, 'docs', 'sayt-moslik.md'), 'w', encoding='utf-8').write('\n'.join(L) + '\n')
-    print(f'site variants: {len(site)}; matched: {len(links)}; stray (our brands): {len(stray)}')
+    print(f'site variants: {len(site)}; matched: {len(links)}; search-only devices: {len(search)}; stray (our brands): {len(stray)}')
 
 
 if __name__ == '__main__':

@@ -2,7 +2,7 @@
  "checked": "2026-11-29",
  "source": "https://avantagroup.uz/catalog (ochiq sahifalar)",
  "match": "artikul = sku",
- "note": "Narx yozilmaydi",
+ "note": "Narx yozilmaydi. search — artikul mos emas, seriya saytda bor: qidiruv sahifasi",
  "links": {
   "mcb-ycb7-63N-2p-c1-002": {
    "url": "https://avantagroup.uz/product/avtomaticheskiy-vyklyuchatel-ycb7-63n-2p-s?variant=01a1e306-8ad5-75dd-97d9-a4815852f4cc",
@@ -280,5 +280,11 @@
    "url": "https://avantagroup.uz/product/avtomaticheskiy-vyklyuchatel-ycb9-80m-4p-10ka?variant=01a1f287-5a10-7019-a372-1015445c5f5b",
    "sku": "mcb-ycb9-80M-4p-c1-032"
   }
+ },
+ "search": {
+  "cnc-ycb7-63n-1p": "https://avantagroup.uz/catalog?q=YCB7-63N",
+  "cnc-ycb7le-63y-1pn": "https://avantagroup.uz/catalog?q=YCB7LE-63Y",
+  "digitop-ps-63a-m6w": "https://avantagroup.uz/catalog?q=PS-63A M6W",
+  "digitop-ps-63a-m6r": "https://avantagroup.uz/catalog?q=PS-63A M6R"
  }
 }

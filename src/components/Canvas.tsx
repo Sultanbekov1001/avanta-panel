@@ -36,7 +36,7 @@ function Screw({ cx, cy, r }: { cx: number; cy: number; r: number }) {
   );
 }
 
-const KIND_TAG: Record<string, string> = { rccb: 'RCD', bypass: 'BYPASS', contactor: 'KM', impulse: 'IMP', switch: 'QS', voltage: 'U', phase: 'PH', mcb: 'QF', rcbo: 'QFD' };
+const KIND_TAG: Record<string, string> = { rccb: 'RCD', bypass: 'BYPASS', changeover: '1-0-2', contactor: 'KM', impulse: 'IMP', switch: 'QS', voltage: 'U', phase: 'PH', mcb: 'QF', rcbo: 'QFD' };
 
 /** Rasmi yo'q (yoki old ko'rinish emas) qurilma — umumiy vektor ko'rinish. Bezak, real shakl emas. */
 function GenericFront({ d, w, h, v }: { d: Device; w: number; h: number; v: string }) {

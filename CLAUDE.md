@@ -68,18 +68,21 @@ Egasi: AVANTA (CNC Electric / EMG Group), marketing bo'limi. Bozor: O'zbekiston.
 
 ## 4. Ochiq savollar
 
-- Qoidalar jadvali: texnik elektriklardan kutilmoqda.
+- Qoidalar jadvali: loyihasi `docs/qoidalar-loyiha.xlsx` da (internet tadqiqoti, 2026-11-29,
+  `docs/tadqiqot-2026-11-29.md`). Texnik elektriklar tasdig'i kutilmoqda; tasdiqsiz konstruktorga kirmaydi.
 - avantagroup.uz dan narx va mahsulotni tashqaridan o'qish mumkinmi, kalit bilanmi?
-  Sayt backendini yuritadigan dasturchilardan so'raladi.
+  Sayt backendini yuritadigan dasturchilardan so'raladi. Ma'lum: ochiq sahifalarda SKU va narx bor;
+  mahsulot ssilkalari artikul = SKU bo'yicha `scripts/build_site_links.py` bilan yig'iladi (narx yozilmaydi).
 - Asbobda qaysi narx ko'rinadi (sayt o'zini ulgurji deb tanitadi)?
 - Narx manbai: Drive'dagi tavsif va prays fayllarida (Mahsulotlar nazorati, B2B) narx
   ustuni yo'q. Sayt narxi olinadimi? 5-bo'limdagi "narx har safar saytdan olinadi" qoidasi bilan mos.
-- DigiTOP qurilmalarining eni mm da: kartochkada faqat modul soni bor (PS-63A M6W — 6,
-  VP-63A M2W — 2). Katalog yoki pasportdan tekshirish kerak.
 - Drive'dagi qurilma rasmlari seriya rasmi: rasmdagi nominal yozuvi variantga mos
   emas. Har variantga rasm kerakmi yoki seriya rasmi qoladimi?
 - Domen yoki subdomen nomi.
-- Bypass avtomatlari (YCB6 HS va boshqalar) praysda bor, kartochkasi va rasmi yo'q.
+- Bypass avtomatlari (YCB6 HS va boshqalar) praysda bor, kartochkasi va rasmi yo'q; «HS» ma'nosi va eni
+  CNC manbalarida topilmadi — yetkazib beruvchidan pasport kerak. Katalogda YCBZ 1-0-2 almashtirgich bor.
+- Upower stabilizatorlarining rasmiy xususiyatlari topilmadi; prays nomidagi diapazon pasport bilan tekshiriladi.
+- Sayt va Drive artikullari ayrim seriyalarda farq qiladi (`docs/sayt-moslik.md`) — marketing tuzatadi.
 
 ## 5. Aniqlik qoidalari (buzilmaydi)
 

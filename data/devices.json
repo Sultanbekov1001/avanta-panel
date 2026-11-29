@@ -2530,6 +2530,403 @@
    ]
   },
   {
+   "id": "cnc-ycbz-40-1p",
+   "brand": "CNC Electric",
+   "series": "YCBZ-40",
+   "poles": "1P",
+   "kind": "changeover",
+   "prefix": "QS",
+   "name": {
+    "uz": "Uch holatli almashtirgich (1-0-2) YCBZ-40 1P",
+    "ru": "Трёхпозиционный переключатель (1-0-2) YCBZ-40 1P"
+   },
+   "placement": "din",
+   "width": {
+    "mm": null,
+    "modules": null,
+    "source": "Drive tavsif jadvalida eni yo‘q — qutblar × 18 mm deb olindi",
+    "verified": false
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "cos-ycbz-40-1p-025",
+     "label": "25A",
+     "amps": "25",
+     "priceNo": "338",
+     "nameRu": "Трех позиционный переключатель YCBZ-40 1P 25A"
+    },
+    {
+     "id": "cos-ycbz-40-1p-040",
+     "label": "40A",
+     "amps": "40",
+     "priceNo": "339",
+     "nameRu": "Трех позиционный переключатель YCBZ-40 1P 40A"
+    }
+   ]
+  },
+  {
+   "id": "cnc-ycbz-63-1p",
+   "brand": "CNC Electric",
+   "series": "YCBZ-63",
+   "poles": "1P",
+   "kind": "changeover",
+   "prefix": "QS",
+   "name": {
+    "uz": "Uch holatli almashtirgich (1-0-2) YCBZ-63 1P",
+    "ru": "Трёхпозиционный переключатель (1-0-2) YCBZ-63 1P"
+   },
+   "placement": "din",
+   "width": {
+    "mm": null,
+    "modules": null,
+    "source": "Drive tavsif jadvalida eni yo‘q — qutblar × 18 mm deb olindi",
+    "verified": false
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "cos-ycbz-63-1p-063",
+     "label": "63A",
+     "amps": "63",
+     "priceNo": "340",
+     "nameRu": "Трех позиционный переключатель YCBZ-63 1P 63A"
+    }
+   ]
+  },
+  {
+   "id": "cnc-ycbz-125-1p",
+   "brand": "CNC Electric",
+   "series": "YCBZ-125",
+   "poles": "1P",
+   "kind": "changeover",
+   "prefix": "QS",
+   "name": {
+    "uz": "Uch holatli almashtirgich (1-0-2) YCBZ-125 1P",
+    "ru": "Трёхпозиционный переключатель (1-0-2) YCBZ-125 1P"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 36.0,
+    "modules": null,
+    "source": "CNC katalogi (Drive: tavsiflar, \"Ширина, мм\")",
+    "verified": true
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "cos-ycbz-125-1p-100",
+     "label": "100A",
+     "amps": "100",
+     "priceNo": "341",
+     "nameRu": "Трех позиционный переключатель YCBZ-125 1P 100A"
+    },
+    {
+     "id": "cos-ycbz-125-1p-125",
+     "label": "125A",
+     "amps": "125",
+     "priceNo": "342",
+     "nameRu": "Трех позиционный переключатель YCBZ-125 1P 125A"
+    }
+   ]
+  },
+  {
+   "id": "cnc-ycbz-40-2p",
+   "brand": "CNC Electric",
+   "series": "YCBZ-40",
+   "poles": "2P",
+   "kind": "changeover",
+   "prefix": "QS",
+   "name": {
+    "uz": "Uch holatli almashtirgich (1-0-2) YCBZ-40 2P",
+    "ru": "Трёхпозиционный переключатель (1-0-2) YCBZ-40 2P"
+   },
+   "placement": "din",
+   "width": {
+    "mm": null,
+    "modules": null,
+    "source": "Drive tavsif jadvalida eni yo‘q — qutblar × 18 mm deb olindi",
+    "verified": false
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "cos-ycbz-40-2p-025",
+     "label": "25A",
+     "amps": "25",
+     "priceNo": "343",
+     "nameRu": "Трех позиционный переключатель YCBZ-40 2P 25A"
+    },
+    {
+     "id": "cos-ycbz-40-2p-040",
+     "label": "40A",
+     "amps": "40",
+     "priceNo": "344",
+     "nameRu": "Трех позиционный переключатель YCBZ-40 2P 40A"
+    }
+   ]
+  },
+  {
+   "id": "cnc-ycbz-63-2p",
+   "brand": "CNC Electric",
+   "series": "YCBZ-63",
+   "poles": "2P",
+   "kind": "changeover",
+   "prefix": "QS",
+   "name": {
+    "uz": "Uch holatli almashtirgich (1-0-2) YCBZ-63 2P",
+    "ru": "Трёхпозиционный переключатель (1-0-2) YCBZ-63 2P"
+   },
+   "placement": "din",
+   "width": {
+    "mm": null,
+    "modules": null,
+    "source": "Drive tavsif jadvalida eni yo‘q — qutblar × 18 mm deb olindi",
+    "verified": false
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "cos-ycbz-63-2p-063",
+     "label": "63A",
+     "amps": "63",
+     "priceNo": "345",
+     "nameRu": "Трех позиционный переключатель YCBZ-63 2P 63A"
+    }
+   ]
+  },
+  {
+   "id": "cnc-ycbz-125-2p",
+   "brand": "CNC Electric",
+   "series": "YCBZ-125",
+   "poles": "2P",
+   "kind": "changeover",
+   "prefix": "QS",
+   "name": {
+    "uz": "Uch holatli almashtirgich (1-0-2) YCBZ-125 2P",
+    "ru": "Трёхпозиционный переключатель (1-0-2) YCBZ-125 2P"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 72.0,
+    "modules": null,
+    "source": "CNC katalogi (Drive: tavsiflar, \"Ширина, мм\")",
+    "verified": true
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "cos-ycbz-125-2p-100",
+     "label": "100A",
+     "amps": "100",
+     "priceNo": "346",
+     "nameRu": "Трех позиционный переключатель YCBZ-125 2P 100A"
+    },
+    {
+     "id": "cos-ycbz-125-2p-125",
+     "label": "125A",
+     "amps": "125",
+     "priceNo": "347",
+     "nameRu": "Трех позиционный переключатель YCBZ-125 2P 125A"
+    }
+   ]
+  },
+  {
+   "id": "cnc-ycbz-40-3p",
+   "brand": "CNC Electric",
+   "series": "YCBZ-40",
+   "poles": "3P",
+   "kind": "changeover",
+   "prefix": "QS",
+   "name": {
+    "uz": "Uch holatli almashtirgich (1-0-2) YCBZ-40 3P",
+    "ru": "Трёхпозиционный переключатель (1-0-2) YCBZ-40 3P"
+   },
+   "placement": "din",
+   "width": {
+    "mm": null,
+    "modules": null,
+    "source": "Drive tavsif jadvalida eni yo‘q — qutblar × 18 mm deb olindi",
+    "verified": false
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "cos-ycbz-40-3p-025",
+     "label": "25A",
+     "amps": "25",
+     "priceNo": "348",
+     "nameRu": "Трех позиционный переключатель YCBZ-40 3P 25A"
+    }
+   ]
+  },
+  {
+   "id": "cnc-ycbz-63-3p",
+   "brand": "CNC Electric",
+   "series": "YCBZ-63",
+   "poles": "3P",
+   "kind": "changeover",
+   "prefix": "QS",
+   "name": {
+    "uz": "Uch holatli almashtirgich (1-0-2) YCBZ-63 3P",
+    "ru": "Трёхпозиционный переключатель (1-0-2) YCBZ-63 3P"
+   },
+   "placement": "din",
+   "width": {
+    "mm": null,
+    "modules": null,
+    "source": "Drive tavsif jadvalida eni yo‘q — qutblar × 18 mm deb olindi",
+    "verified": false
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "cos-ycbz-63-3p-063",
+     "label": "63A",
+     "amps": "63",
+     "priceNo": "349",
+     "nameRu": "Трех позиционный переключатель YCBZ-63 3P 63A"
+    }
+   ]
+  },
+  {
+   "id": "cnc-ycbz-125-3p",
+   "brand": "CNC Electric",
+   "series": "YCBZ-125",
+   "poles": "3P",
+   "kind": "changeover",
+   "prefix": "QS",
+   "name": {
+    "uz": "Uch holatli almashtirgich (1-0-2) YCBZ-125 3P",
+    "ru": "Трёхпозиционный переключатель (1-0-2) YCBZ-125 3P"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 108.0,
+    "modules": null,
+    "source": "CNC katalogi (Drive: tavsiflar, \"Ширина, мм\")",
+    "verified": true
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "cos-ycbz-125-3p-100",
+     "label": "100A",
+     "amps": "100",
+     "priceNo": "350",
+     "nameRu": "Трех позиционный переключатель YCBZ-125 3P 100A"
+    },
+    {
+     "id": "cos-ycbz-125-3p-125",
+     "label": "125A",
+     "amps": "125",
+     "priceNo": "351",
+     "nameRu": "Трех позиционный переключатель YCBZ-125 3P 125A"
+    }
+   ]
+  },
+  {
+   "id": "cnc-ycbz-40-4p",
+   "brand": "CNC Electric",
+   "series": "YCBZ-40",
+   "poles": "4P",
+   "kind": "changeover",
+   "prefix": "QS",
+   "name": {
+    "uz": "Uch holatli almashtirgich (1-0-2) YCBZ-40 4P",
+    "ru": "Трёхпозиционный переключатель (1-0-2) YCBZ-40 4P"
+   },
+   "placement": "din",
+   "width": {
+    "mm": null,
+    "modules": null,
+    "source": "Drive tavsif jadvalida eni yo‘q — qutblar × 18 mm deb olindi",
+    "verified": false
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "cos-ycbz-40-4p-025",
+     "label": "25A",
+     "amps": "25",
+     "priceNo": "352",
+     "nameRu": "Трех позиционный переключатель YCBZ-40 4P 25A"
+    },
+    {
+     "id": "cos-ycbz-40-4p-040",
+     "label": "40A",
+     "amps": "40",
+     "priceNo": "353",
+     "nameRu": "Трех позиционный переключатель YCBZ-40 4P 40A"
+    }
+   ]
+  },
+  {
+   "id": "cnc-ycbz-63-4p",
+   "brand": "CNC Electric",
+   "series": "YCBZ-63",
+   "poles": "4P",
+   "kind": "changeover",
+   "prefix": "QS",
+   "name": {
+    "uz": "Uch holatli almashtirgich (1-0-2) YCBZ-63 4P",
+    "ru": "Трёхпозиционный переключатель (1-0-2) YCBZ-63 4P"
+   },
+   "placement": "din",
+   "width": {
+    "mm": null,
+    "modules": null,
+    "source": "Drive tavsif jadvalida eni yo‘q — qutblar × 18 mm deb olindi",
+    "verified": false
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "cos-ycbz-63-4p-063",
+     "label": "63A",
+     "amps": "63",
+     "priceNo": "354",
+     "nameRu": "Трех позиционный переключатель YCBZ-63 4P 63A"
+    }
+   ]
+  },
+  {
+   "id": "cnc-ycbz-125-4p",
+   "brand": "CNC Electric",
+   "series": "YCBZ-125",
+   "poles": "4P",
+   "kind": "changeover",
+   "prefix": "QS",
+   "name": {
+    "uz": "Uch holatli almashtirgich (1-0-2) YCBZ-125 4P",
+    "ru": "Трёхпозиционный переключатель (1-0-2) YCBZ-125 4P"
+   },
+   "placement": "din",
+   "width": {
+    "mm": 144.0,
+    "modules": null,
+    "source": "CNC katalogi (Drive: tavsiflar, \"Ширина, мм\")",
+    "verified": true
+   },
+   "image": {},
+   "variants": [
+    {
+     "id": "cos-ycbz-125-4p-100",
+     "label": "100A",
+     "amps": "100",
+     "priceNo": "355",
+     "nameRu": "Трех позиционный переключатель YCBZ-125 4P 100A"
+    },
+    {
+     "id": "cos-ycbz-125-4p-125",
+     "label": "125A",
+     "amps": "125",
+     "priceNo": "356",
+     "nameRu": "Трех позиционный переключатель YCBZ-125 4P 125A"
+    }
+   ]
+  },
+  {
    "id": "cnc-ycch7-25-20",
    "brand": "CNC Electric",
    "series": "YCCH7-25/20",

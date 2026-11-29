@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react';
-import { asset, deviceLink, fmtMm, getDevice, getVariant, shortName, sourceKey, widthOf } from '../data';
+import { asset, fmtMm, getDevice, getVariant, shortName, sourceKey, widthOf } from '../data';
 import { loadText, roomText } from '../i18n';
 import { cellOf, stripOpts } from '../lib/cells';
 import { ICON_KEYS, LOAD_KEYS, LOADS, PAL, ROOM_KEYS } from '../lib/icons';
@@ -9,6 +9,7 @@ import { find, useApp } from '../state/store';
 import { useT } from '../state/useT';
 import type { Item, Project } from '../types';
 import { Checks } from './Checks';
+import { SiteLink } from './SiteLink';
 import { Field, Icon, Stepper, Tag, Toggle } from './ui';
 
 function LabelPreview({ it, p }: { it: Item; p: Project }) {
@@ -49,12 +50,7 @@ function ItemPanel({ it }: { it: Item }) {
             {t('ins.width', { mm: fmtMm(w.mm) })}{' '}
             <Tag kind={w.verified ? 'ok' : 'warn'} title={t(sourceKey(d.width.source))}>{w.verified ? t('ins.verified') : t('ins.unverified')}</Tag>
           </div>
-          {(() => {
-            const url = deviceLink(d, it.variantId);
-            return url
-              ? <a className="lnk" href={url} target="_blank" rel="noreferrer">{t('site.price')} <Icon n="ext" s={13} /></a>
-              : <span className="nolnk">{t('site.missing')}</span>;
-          })()}
+          <SiteLink d={d} variantId={it.variantId} s={13} />
         </div>
       </div>
       {!w.verified && <div className="hint warn">{t('ins.source', { s: t(sourceKey(d.width.source)) })}</div>}

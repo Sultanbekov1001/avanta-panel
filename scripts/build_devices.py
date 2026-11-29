@@ -86,6 +86,7 @@ KIND = {
     'voltage': ({'uz': 'Kuchlanish relesi', 'ru': 'Реле напряжения'}, 'KV'),
     'phase': ({'uz': 'Faza almashtirgich', 'ru': 'Переключатель фаз'}, 'KV'),
     'bypass': ({'uz': 'Bypass avtomati', 'ru': 'Автомат байпас'}, 'QS'),
+    'changeover': ({'uz': 'Uch holatli almashtirgich (1-0-2)', 'ru': 'Трёхпозиционный переключатель (1-0-2)'}, 'QS'),
     'stabilizer': ({'uz': 'Kuchlanish stabilizatori', 'ru': 'Стабилизатор напряжения'}, 'TV'),
 }
 
@@ -171,6 +172,14 @@ for series_key, rows in group(mod_rows, r'^(YCH7-125N \dP)').items():
     f, c = series_imgs(key)
     dev_id = slug(f'cnc-{series}-{poles}')
     add_series(dev_id, 'CNC Electric', series, poles, 'switch', variants, mm, mod, 'CNC katalogi (Drive: tavsiflar, "Ширина, мм")', mm is not None, save_images(dev_id, f, c, True))
+# YCBZ — uch holatli almashtirgich (1-0-2), stabilizator bypass'i uchun. Rasm yuklanmagan.
+for series_key, rows in group(mod_rows, r'^(YCBZ-\d+ \dP)').items():
+    series, poles = series_key.split(' ')
+    mm, mod = parse_width(rows[0].get('Ширина, мм'))
+    variants = [{'id': r['Артикул'], 'label': re.search(r'(\d+A)', str(r['Модель'])).group(1), 'amps': re.search(r'(\d+)A', str(r['Модель'])).group(1),
+                 'priceNo': str(r['№ прайс']), 'nameRu': r['Наименование (прайс)']} for r in rows]
+    src = 'CNC katalogi (Drive: tavsiflar, "Ширина, мм")' if mm else 'Drive tavsif jadvalida eni yo‘q — qutblar × 18 mm deb olindi'
+    add_series(slug(f'cnc-{series}-{poles}'), 'CNC Electric', series, poles, 'changeover', variants, mm, mod, src, mm is not None, {})
 cc = [r for r in mod_rows if str(r.get('Модель', '')).startswith('YCCH7')]
 for r in cc:
     mm, mod = parse_width(r.get('Ширина, мм'))

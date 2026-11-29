@@ -7,7 +7,7 @@ import type { Category, Item, Kind, Lang, Mode, PanelType, Paper, Project } from
 const KEY = 'avanta-panel:v1';
 
 /** Qurilma turiga qarab avto-markirovka matni (yuklama kaliti). Bezak, elektr qoidasi emas. */
-const KIND_LOAD: Partial<Record<Kind, string>> = { switch: 'main', voltage: 'relay', phase: 'phase', rccb: 'rcd', bypass: 'bypass' };
+const KIND_LOAD: Partial<Record<Kind, string>> = { switch: 'main', voltage: 'relay', phase: 'phase', rccb: 'rcd', bypass: 'bypass', changeover: 'bypass' };
 
 export interface Toast { id: number; key: string; params?: Params; undo?: boolean }
 
