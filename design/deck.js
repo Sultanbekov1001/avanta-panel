@@ -354,7 +354,7 @@ function catalogPanel(o = {}) {
     <div class="search">${ic('search', 18)} Model yoki nom: YCB7, rele…</div>
     <div class="brands"><div class="brand on"><img src="img/logo-cnc.png" alt="CNC Electric"></div><div class="brand"><img src="img/logo-upower.png" alt="Upower"></div><div class="brand"><img src="img/logo-digitop.png" alt="DigiTOP"></div></div>
     <div class="cats"><span class="chip on">Avtomatlar</span><span class="chip">Difavtomat</span><span class="chip">Rele</span><span class="chip">Faza</span><span class="chip">Boshqa</span></div>
-    <div class="sect"><span>CNC Electric · modulli</span><span style="letter-spacing:0;text-transform:none;font-weight:500">86 ta</span></div>
+    <div class="sect"><span>CNC Electric · himoya</span><span style="letter-spacing:0;text-transform:none;font-weight:500">332 ta</span></div>
     <div class="pl">${pc('ycb7_1p', o.dragFirst ? 'drag' : '')}${pc('ycb7_2p')}${pc('ycb7_3p')}${pc('ycb7_4p')}${pc('ycb7le')}${o.short ? '' : pc('ych7_2p')}</div>
   </div>`;
 }

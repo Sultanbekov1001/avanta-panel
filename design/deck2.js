@@ -312,7 +312,7 @@ SLIDES.push(() => {
     ${[['Sayt · YCB9-80M 4P 32A 10kA', 'Xususiyatda: 2P, 04А'], ['Sayt · YCB7-63N 2P C06А 6kA', 'Xususiyatda: 3P'], ['Drive · YCB9-80M', 'Praysda 10 kA, katalogda 6 kA (M)'], ['Drive · YCB6-63H', 'Praysda 6 kA, katalogda 4,5 kA (H)']].map(([n, v]) => `<div style="border-radius:16px;background:rgba(255,255,255,.07);padding:16px 18px"><div style="font:600 14px/1.35 'Geist Mono'">${n}</div><div style="font:500 14px Geist;color:#ff8a8a;margin-top:8px;display:flex;gap:8px;align-items:center">${ic('warn', 16, 2)} ${v}</div></div>`).join('')}
     <div style="margin-top:auto;font:400 13.5px/1.45 Geist;color:rgba(255,255,255,.45)">Manba: avantagroup.uz (28.11.2026) va Drive’dagi tavsif jadvallarining “Manba” varag‘i. To‘liq ro‘yxatni tuzib, sayt jamoasiga berish mumkin.</div></div>`;
   return `<section class="slide">${head(14, 'Ma’lumot', 'Qurilmalar qayerdan keladi')}
-    ${src('drive', 'Google Drive · ulandi', ['Tavsif jadvallari: model, artikul, xususiyat', 'Eni, mm — CNC kataloglaridan', 'Old ko‘rinish PNG rasmlar', 'Katalog PDF va pasportlar', 'Narx bu fayllarda yo‘q'], 80, 256)}
+    ${src('drive', 'Google Drive · ulandi', ['Prays: 2 270 qator, 1 202 tasi konstruktorga mos', 'Tayyor (rasm + o‘lcham): 417 ta', 'Eni, mm — CNC kataloglaridan', 'Old ko‘rinish PNG, katalog, pasport', 'Narx ustuni yo‘q'], 80, 256)}
     ${src('globe', 'avantagroup.uz', ['Narx (har safar saytdan)', 'Mahsulot ssilkasi va savat'], 80, 600)}
     ${src('user', 'Texnik elektriklar', ['Qoidalar jadvali: nominal, kabel, UZO', 'Har qoidaga asos hujjat'], 80, 826, 'background:#FFE9E5')}
     ${arrow(496, 600)}${card}${foot()}${quality}</section>`;

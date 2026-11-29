@@ -58,19 +58,23 @@ Egasi: AVANTA (CNC Electric / EMG Group), marketing bo'limi. Bozor: O'zbekiston.
   elektrik o'zgartiradi. Shablonlarni texnik elektriklar tasdiqlaydi. KRM va AVR uchun
   DIN-reykadan tashqari montaj paneli va bir chiziqli sxema ko'rinishi kerak.
   Tartib taklifi: uy va stabilizatorli shchit → AVR → KRM; 10–35 kV keyinroq.
+- Keyingi tur bo'lishi mumkin: dvigatel / nasos boshqaruv shchiti (praysda CJX2,
+  YCP5, JR28, chastota o'zgartirgich, UPP-IB bor).
 - Dizayn konsepti `design/` papkasida (taqdimot PDF). Loyiha egasi ko'rib chiqmoqda;
   kod shu dizayn tasdiqlangandan keyin yoziladi. Konseptda katalog va narx
   1-bosqichga olib chiqilgan (6-bo'lim jadvalida 4-bosqich).
 
 ## 4. Ochiq savollar
 
-- Birinchi versiyaga qaysi CNC, Upower, DigiTOP seriyalari kiradi? Kataloglari kerak.
+- Birinchi versiyaga qaysi seriyalar kiradi? Prays asosidagi guruhlash taklifi:
+  `docs/konstruktor-mahsulotlar.xlsx` (2 270 qatordan 1 202 tasi konstruktorga mos,
+  417 tasida rasm va o'lcham tayyor). Loyiha egasi tasdiqlashi kerak.
 - Qoidalar jadvali: texnik elektriklardan kutilmoqda.
 - avantagroup.uz dan narx va mahsulotni tashqaridan o'qish mumkinmi, kalit bilanmi?
   Sayt backendini yuritadigan dasturchilardan so'raladi.
 - Asbobda qaysi narx ko'rinadi (sayt o'zini ulgurji deb tanitadi)?
-- Narx manbai: Drive'dagi tavsif fayllarida narx yo'q ("Narxlarga tegilmadi"). Sayt
-  narxi olinadimi? 5-bo'limdagi "narx har safar saytdan olinadi" qoidasi bilan mos.
+- Narx manbai: Drive'dagi tavsif va prays fayllarida (Mahsulotlar nazorati, B2B) narx
+  ustuni yo'q. Sayt narxi olinadimi? 5-bo'limdagi "narx har safar saytdan olinadi" qoidasi bilan mos.
 - DigiTOP qurilmalarining eni mm da: kartochkada faqat modul soni bor (PS-63A M6W — 6,
   VP-63A M2W — 2). Katalog yoki pasportdan tekshirish kerak.
 - Drive'dagi qurilma rasmlari seriya rasmi: rasmdagi nominal yozuvi variantga mos
