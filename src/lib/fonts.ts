@@ -21,7 +21,14 @@ export async function loadFonts(): Promise<void> {
   if (FK) return;
   const keys = Object.keys(URLS) as FontKey[];
   const bufs = await Promise.all(keys.map(async k => {
-    const r = await fetch(URLS[k]);
+    const u = URLS[k];
+    if (u.startsWith('data:')) { // bitta faylli nusxa: fetch o'rniga to'g'ridan dekodlash
+      const bin = atob(u.slice(u.indexOf(',') + 1));
+      const out = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+      return out;
+    }
+    const r = await fetch(u);
     if (!r.ok) throw new Error(`font ${k}: ${r.status}`);
     return new Uint8Array(await r.arrayBuffer());
   }));

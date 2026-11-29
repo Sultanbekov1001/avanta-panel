@@ -9,6 +9,9 @@ import { useT } from '../state/useT';
 import type { Paper } from '../types';
 import { Icon } from './ui';
 
+/** Bitta faylli ko'rib chiqish nusxasi (artifact): u yerda brauzer yuklab olishni bloklaydi. */
+const PREVIEW = import.meta.env.MODE === 'single';
+
 const today = () => {
   const d = new Date();
   return `${String(d.getDate()).padStart(2, '0')}.${String(d.getMonth() + 1).padStart(2, '0')}.${d.getFullYear()}`;
@@ -75,9 +78,11 @@ export function Result() {
             </div>
           )}
           <span className="grow" />
-          <button className="btn red lg" onClick={download} disabled={busy || res.empty}>
-            <Icon n="pdf" s={20} />{busy ? t('res.making') : t('res.download')}<span className="ar"><Icon n="arrow" s={20} w={2.2} /></span>
-          </button>
+          {PREVIEW ? <div className="hint warn">{t('res.previewOnly')}</div> : (
+            <button className="btn red lg" onClick={download} disabled={busy || res.empty}>
+              <Icon n="pdf" s={20} />{busy ? t('res.making') : t('res.download')}<span className="ar"><Icon n="arrow" s={20} w={2.2} /></span>
+            </button>
+          )}
         </div>
         <div className="notes">
           <div className="hint"><Icon n="ruler" s={16} /> {t('res.print')}</div>

@@ -230,5 +230,6 @@
   "src.cnc": "CNC katalogi (Drive, tavsif jadvali, «Ширина, мм»)",
   "src.digitop": "DigiTOP kartochkasi: modul soni × 18 mm — mm da tekshirilmagan",
   "src.none": "kartochka va katalog yo‘q — eni noma’lum, qutblar × 18 mm deb olindi",
-  "src.external": "shchitdan tashqarida"
+  "src.external": "shchitdan tashqarida",
+  "res.previewOnly": "Bu ko‘rib chiqish nusxasi: bu yerda PDF yuklab olish o‘chirilgan. Varaq ko‘rinishi chopdagidek."
 }

@@ -4,6 +4,7 @@
 @font-face { font-family: 'APMono'; src: url('./assets/fonts/GeistMono-SemiBold.ttf') format('truetype'); font-weight: 400 900; font-display: block; }
 
 :root {
+  color-scheme: light;
   --red: #F70001; --red-d: #C40F0F; --red-l: #FFE9E5;
   --ink: #0B0B0B; --bg: #F2F2F2; --card: #ffffff; --line: #E7E7E7; --soft: #F6F6F6;
   --muted: #7c7c7c; --muted2: #9a9a9a;
@@ -23,7 +24,7 @@ input { font: inherit; color: inherit; }
 .fatal { padding: 40px; font: 500 16px var(--ui); color: var(--red-d); }
 
 /* ---------- Karkas ---------- */
-.app { display: grid; grid-template-rows: 62px minmax(0, 1fr) 56px; height: 100vh; min-width: 1100px; background: var(--bg); }
+.app { display: grid; grid-template-rows: 62px minmax(0, 1fr) 56px; height: 100%; min-width: 0; background: var(--bg); }
 .mid { display: grid; grid-template-columns: 320px minmax(0, 1fr) 360px; min-height: 0; }
 
 /* ---------- Yuqori panel ---------- */
@@ -281,3 +282,47 @@ table.lg tr:hover td { background: var(--soft); cursor: pointer; }
 .toast { position: fixed; left: 50%; bottom: 74px; transform: translateX(-50%); z-index: 60; background: var(--ink); color: #fff; border-radius: 12px; padding: 10px 14px; font: 500 13.5px var(--ui); display: flex; gap: 14px; align-items: center; box-shadow: 0 14px 30px rgba(0,0,0,.25); animation: tin .18s ease-out; }
 .toast button { border: 0; background: #fff; color: var(--ink); border-radius: 8px; padding: 5px 10px; font: 600 12.5px var(--ui); }
 @keyframes tin { from { opacity: 0; transform: translate(-50%, 8px); } to { opacity: 1; transform: translate(-50%, 0); } }
+
+/* ---------- Tor ekran (planshet, telefon) ---------- */
+@media (max-width: 980px) {
+  html, body, #root { height: auto; min-height: 100%; }
+  .app { min-width: 0; height: auto; min-height: 100%; grid-template-rows: auto auto auto; }
+  .tb { flex-wrap: wrap; row-gap: 8px; padding-block: 10px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+  .tb .sep, .proj { display: none; }
+  .tb .pname { font-size: 15px; flex: 1 0 55%; }
+  .modes { order: 10; width: 100%; margin: 0; }
+  .modes button { flex: 1; justify-content: center; padding: 0 8px; }
+  .tb .btn.wh { padding: 0 12px; }
+  .tb .btn.red { order: 11; width: 100%; }
+  .mid { grid-template-columns: minmax(0, 1fr); }
+  .canvas { order: 1; height: 58vh; min-height: 320px; }
+  .panel-l { order: 2; border-right: 0; border-top: 1px solid var(--line); }
+  .panel-l .pl { max-height: 56vh; }
+  .panel-r { order: 3; border-left: 0; border-top: 1px solid var(--line); overflow: visible; }
+  .panel-l, .panel-r { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+  .pc { touch-action: pan-y; cursor: pointer; }
+  .bb { position: sticky; bottom: 0; z-index: 20; flex-wrap: wrap; row-gap: 8px; padding-block: 10px calc(10px + env(safe-area-inset-bottom, 0px)); padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); white-space: normal; }
+  .bb .meter .bar { width: 56px; }
+  .bb .total { display: none; }
+  .bb .btn { margin-left: auto; }
+  .result { grid-template-columns: minmax(0, 1fr); }
+  .rmain { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); overflow: visible; }
+  .rside { border-left: 0; border-top: 1px solid var(--line); overflow: visible; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+  .rbar .btn.lg { width: 100%; }
+  .start { padding: 12px; place-items: start center; overflow-y: auto; }
+  .sbox { padding: 22px 18px; border-radius: 22px; }
+  .sbox::before { display: none; }
+  .shead h1 { font-size: 26px; }
+  .types { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tcard { min-height: 0; }
+  .sfoot { flex-direction: column; align-items: stretch; }
+  .toast { bottom: calc(110px + env(safe-area-inset-bottom, 0px)); max-width: calc(100% - 32px); }
+}
+@media (max-width: 560px) {
+  .types { grid-template-columns: minmax(0, 1fr); }
+  .modes button { font-size: 13px; gap: 6px; }
+  .modes button b { width: 20px; height: 20px; }
+  .bb .meter > span:first-child { display: none; }
+  .two { grid-template-columns: minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) { .toast, .tcard, .sw, .sw i { animation: none; transition: none; } }
