@@ -4,7 +4,7 @@ Bu fayl har bir sessiya boshida o'qiladi. Unda loyihaning maqsadi, qabul qilinga
 qarorlar va ishlash qoidalari turadi. Qaror o'zgarsa, avval shu fayl yangilanadi,
 keyin kod.
 
-Oxirgi yangilanish: 2026-11-29 (dizayn yo'nalishi qo'shildi)
+Oxirgi yangilanish: 2026-11-29 (dizayn tasdiqlandi, kodga o'tildi)
 
 ## 1. Loyiha nima
 
@@ -44,6 +44,16 @@ Egasi: AVANTA (CNC Electric / EMG Group), marketing bo'limi. Bozor: O'zbekiston.
 - AVR faqat 0,4 kV. 10–35 kV uskunalar konstruktorga kirmaydi.
 - KRM quvvati ikki usulda: konstruktor hisoblaydi va foydalanuvchi qo'lda kiritishi
   ham mumkin. Hisob usuli va zaxira texnik elektriklardan.
+- Dizayn konsepti (`design/`, taqdimot PDF) tasdiqlandi (2026-11-29). Kod shu dizayn
+  bo'yicha yoziladi.
+- Shchit turlari sxema shabloni orqali: avval asosiy qurilma yoki parametr tanlanadi,
+  shablon qolgan qismni qo'yadi, elektrik o'zgartiradi. Shablonlarni texnik elektriklar
+  tasdiqlaydi. KRM va AVR uchun montaj paneli va bir chiziqli sxema ko'rinishi.
+- Shchit turlari tartibi: uy va stabilizatorli shchit → AVR (0,4 kV) → KRM/UKRM.
+  AVR va KRM qaysi bosqichda chiqishi keyin belgilanadi.
+- Katalog (Drive ma'lumoti) 1-bosqichga kiradi. Narx 5-bo'limdagi qoida bo'yicha
+  saytdan olinadi; sayt bilan ulanish bo'lmaguncha "narxni saytdan ko'ring" chiqadi.
+- Konstruktor mahsulotlari guruhlashi `docs/konstruktor-mahsulotlar.xlsx` bo'yicha.
 
 ## 3. Ko'rib chiqilayotgan takliflar (hali tasdiqlanmagan)
 
@@ -53,22 +63,11 @@ Egasi: AVANTA (CNC Electric / EMG Group), marketing bo'limi. Bozor: O'zbekiston.
   ma'lumot tuzilmasi sinovda o'zini oqlagandan keyin quriladi.
 - Asbob foydalanuvchi uchun to'liq bepul.
 - Asbob alohida subdomenda turadi, hub saytdan havola bilan.
-- Shchit turlari sxema shabloni orqali: avval asosiy qurilma yoki parametr tanlanadi
-  (stabilizator, kvar va pog'onalar, AVR kirishlari), shablon qolgan qismni qo'yadi,
-  elektrik o'zgartiradi. Shablonlarni texnik elektriklar tasdiqlaydi. KRM va AVR uchun
-  DIN-reykadan tashqari montaj paneli va bir chiziqli sxema ko'rinishi kerak.
-  Tartib taklifi: uy va stabilizatorli shchit → AVR → KRM; 10–35 kV keyinroq.
 - Keyingi tur bo'lishi mumkin: dvigatel / nasos boshqaruv shchiti (praysda CJX2,
   YCP5, JR28, chastota o'zgartirgich, UPP-IB bor).
-- Dizayn konsepti `design/` papkasida (taqdimot PDF). Loyiha egasi ko'rib chiqmoqda;
-  kod shu dizayn tasdiqlangandan keyin yoziladi. Konseptda katalog va narx
-  1-bosqichga olib chiqilgan (6-bo'lim jadvalida 4-bosqich).
 
 ## 4. Ochiq savollar
 
-- Birinchi versiyaga qaysi seriyalar kiradi? Prays asosidagi guruhlash taklifi:
-  `docs/konstruktor-mahsulotlar.xlsx` (2 270 qatordan 1 202 tasi konstruktorga mos,
-  417 tasida rasm va o'lcham tayyor). Loyiha egasi tasdiqlashi kerak.
 - Qoidalar jadvali: texnik elektriklardan kutilmoqda.
 - avantagroup.uz dan narx va mahsulotni tashqaridan o'qish mumkinmi, kalit bilanmi?
   Sayt backendini yuritadigan dasturchilardan so'raladi.
@@ -80,8 +79,6 @@ Egasi: AVANTA (CNC Electric / EMG Group), marketing bo'limi. Bozor: O'zbekiston.
 - Drive'dagi qurilma rasmlari seriya rasmi: rasmdagi nominal yozuvi variantga mos
   emas. Har variantga rasm kerakmi yoki seriya rasmi qoladimi?
 - Domen yoki subdomen nomi.
-- Shchit turlari tartibi (uy va stabilizatorli → AVR → KRM) — loyiha egasi ko'rib
-  chiqmoqda.
 - Bypass avtomatlari (YCB6 HS va boshqalar) praysda bor, kartochkasi va rasmi yo'q.
 
 ## 5. Aniqlik qoidalari (buzilmaydi)
@@ -101,10 +98,10 @@ Egasi: AVANTA (CNC Electric / EMG Group), marketing bo'limi. Bozor: O'zbekiston.
 
 | Bosqich | Nima chiqadi | Natija mezoni |
 |---|---|---|
-| 1 | Panel markirovkasi, tavsiya, PDF | Yorliq real shchitga mos tushadi |
+| 1 | Uy va stabilizatorli shchit: katalog, markirovka, tavsiya, PDF | Yorliq real shchitga mos tushadi |
 | 2 | Legenda, ID nakleykalar, kabel nakleykalari, etiketkalar | Har bir turi chop qilib tekshirilgan |
 | 3 | Ulanishlar muharriri | 5–10 elektrik sinab ko'rgan |
-| 4 | Narx va ssilka, avantagroup.uz bilan | Ro'yxatdan saytga o'tishlar soni |
+| 4 | Savat va buyurtma: avantagroup.uz bilan to'liq bog'lanish | Ro'yxatdan saytga o'tishlar soni |
 | 5 | Loyiha ssilkasi, saqlangan loyihalar | Ssilka orqali kelgan buyurtmalar |
 
 Hamma bo'lim bitta loyiha ma'lumotidan chiqadi: elektrik shchitni bir marta yig'adi,
