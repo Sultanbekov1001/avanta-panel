@@ -11,6 +11,8 @@ import { useT } from '../state/useT';
 import type { Appliance } from '../types';
 import { Icon, Tag } from './ui';
 
+const unitSuffix = (u: string, t: (k: string) => string) => (u === 'piece' ? '' : ' / ' + t('unit.' + u));
+
 function Row({ a }: { a: Appliance }) {
   const t = useT();
   const { project: p, lang, updateAppliance, removeAppliance } = useApp();
@@ -31,11 +33,24 @@ function Row({ a }: { a: Appliance }) {
           {a.kw != null && <Tag kind="ok">{t('calc.yours')}</Tag>}
           {u == null && <Tag kind="red">{t('calc.enter')}</Tag>}
         </span>
+        {def && (def.kw != null || def.range || def.hint[lang]) && (
+          <span className="chint">
+            {def.kw != null && <span title={def.source}>{t('calc.typical', { v: fmtKw(def.kw) })}{unitSuffix(def.unit, t)}{def.range ? ` (${fmtKw(def.range[0])}–${fmtKw(def.range[1])})` : ''}. </span>}
+            {def.kw == null && def.range && <span title={def.rangeSource}>{t('calc.typicalRange', { a: fmtKw(def.range[0]), b: fmtKw(def.range[1]) })}{unitSuffix(def.unit, t)}. </span>}
+            {t('calc.mayDiffer')} {def.hint[lang]}
+            {def.range && (
+              <span className="cquick">
+                {def.range.map(v => <button key={v} type="button" onClick={() => updateAppliance(a.id, { kw: v })}>{fmtKw(v)} {t('calc.kwUnit')}</button>)}
+              </span>
+            )}
+          </span>
+        )}
       </div>
       <div className="cqty step">
         <button type="button" onClick={() => a.qty > 1 ? updateAppliance(a.id, { qty: a.qty - 1 }) : removeAppliance(a.id)} aria-label="-"><Icon n="minus" s={14} /></button>
         <input type="number" value={a.qty} min={1} onChange={e => { const v = parseInt(e.target.value, 10); if (v > 0) updateAppliance(a.id, { qty: v }, 'qty'); }} />
         <button type="button" onClick={() => updateAppliance(a.id, { qty: a.qty + 1 })} aria-label="+"><Icon n="plus" s={14} /></button>
+        {def && def.unit !== 'piece' && <span className="unit">{t('unit.' + def.unit)}</span>}
       </div>
       <label className="ckw">
         <input
@@ -91,7 +106,7 @@ export function Calc() {
             <button key={a.key} className="capp" onClick={() => addAppliance(a.key)} title={a.source || undefined}>
               <LoadIcon name={a.icon} size={24} />
               <span className="n">{a.name[lang]}</span>
-              <span className="k">{a.kw != null ? '≈ ' + fmtKw(a.kw) + ' ' + t('calc.kwUnit') : t('calc.label')}</span>
+              <span className="k">{a.kw != null ? '≈ ' + fmtKw(a.kw) + ' ' + t('calc.kwUnit') + unitSuffix(a.unit, t) : a.range ? t('calc.typicalRange', { a: fmtKw(a.range[0]), b: fmtKw(a.range[1]) }) : t('calc.label')}</span>
             </button>
           ))}
         </div>

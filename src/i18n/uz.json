@@ -302,7 +302,7 @@
   "calc.room": "Xona",
   "calc.line": "Liniya (shchitda)",
   "calc.kwUnit": "kVt",
-  "calc.kwPh": "kiriting",
+  "calc.kwPh": "?",
   "calc.approx": "taxminiy",
   "calc.yours": "sizning qiymat",
   "calc.enter": "quvvatni kiriting",
@@ -324,5 +324,11 @@
   "chk.stabLoad": "Stabilizatorga ulangan texnika {kw} kVt > stabilizator {va} VA (Upower pasporti).",
   "start.owner": "Uy egasimisiz? Avval uyingizdagi texnika quvvatini hisoblang",
   "res.power": "Quvvat hisobi",
-  "res.powerTotal": "Jami: {kw} kVt ≈ {a} A ({n} ta texnika)"
+  "res.powerTotal": "Jami: {kw} kVt ≈ {a} A ({n} ta texnika)",
+  "calc.typical": "Odatda ≈ {v} kVt",
+  "calc.typicalRange": "odatda {a}–{b} kVt",
+  "calc.mayDiffer": "Sizda boshqacha bo‘lishi mumkin — yorlig‘iga qarang.",
+  "unit.piece": "dona",
+  "unit.lamp": "lampa",
+  "unit.m2": "m²"
 }

@@ -4,7 +4,13 @@ import { getDevice, getVariant } from '../data';
 import type { Appliance, Lang, Project } from '../types';
 import { protectiveIn } from './pue';
 
-export interface ApplianceDef { key: string; name: Record<Lang, string>; icon: string; load: string; kw: number | null; source: string; note: string; approved: boolean }
+export interface ApplianceDef {
+  key: string; name: Record<Lang, string>; icon: string; load: string;
+  kw: number | null; source: string;               // taxminiy quvvat (1 birlik) va manbasi
+  range: [number, number] | null; rangeSource: string;
+  unit: 'piece' | 'lamp' | 'm2';                    // soni shu birlikda
+  hint: Record<Lang, string>; approved: boolean;
+}
 export const APPLIANCES = (raw as unknown as { items: ApplianceDef[] }).items;
 const BY_KEY = new Map(APPLIANCES.map(a => [a.key, a]));
 export const applianceDef = (key: string) => BY_KEY.get(key);
@@ -48,8 +54,10 @@ export function powerSummary(p: Project): PowerSummary {
     const v = d && p.stabilizer ? getVariant(d, p.stabilizer.variantId) : undefined;
     stab = { kw: stabKw, va: v ? d?.stabilizer?.power ?? null : null };
   }
-  return { total, amps: ampsOf(total), missing, count: list.reduce((s, a) => s + a.qty, 0), lines, stab };
+  // Soni: dona — sonicha; lampa / m² — bitta texnika deb
+  const count = list.reduce((s, a) => s + ((applianceDef(a.key)?.unit ?? 'piece') === 'piece' ? a.qty : 1), 0);
+  return { total, amps: ampsOf(total), missing, count, lines, stab };
 }
 
-export const fmtKw = (n: number) => (Math.round(n * 100) / 100).toString().replace('.', ',');
+export const fmtKw = (n: number) => (Math.round(n * (n < 0.1 ? 1000 : 100)) / (n < 0.1 ? 1000 : 100)).toString().replace('.', ',');
 export const fmtA = (n: number) => (Math.round(n * 10) / 10).toString().replace('.', ',');

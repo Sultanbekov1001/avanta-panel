@@ -11,7 +11,13 @@
    "load": "sockets",
    "kw": 2.2,
    "source": "YASNO (energiya ta’minotchisi) ro‘yxati, Telegraf maqolasida: news.telegraf.com.ua/obshhestvo/5953806",
-   "note": "",
+   "range": null,
+   "rangeSource": "",
+   "unit": "piece",
+   "hint": {
+    "uz": "",
+    "ru": ""
+   },
    "approved": false
   },
   {
@@ -24,7 +30,13 @@
    "load": "sockets",
    "kw": 2.2,
    "source": "YASNO (energiya ta’minotchisi) ro‘yxati, Telegraf maqolasida: news.telegraf.com.ua/obshhestvo/5953806",
-   "note": "",
+   "range": null,
+   "rangeSource": "",
+   "unit": "piece",
+   "hint": {
+    "uz": "",
+    "ru": ""
+   },
    "approved": false
   },
   {
@@ -37,7 +49,13 @@
    "load": "sockets",
    "kw": 2.2,
    "source": "YASNO (energiya ta’minotchisi) ro‘yxati, Telegraf maqolasida: news.telegraf.com.ua/obshhestvo/5953806",
-   "note": "",
+   "range": null,
+   "rangeSource": "",
+   "unit": "piece",
+   "hint": {
+    "uz": "",
+    "ru": ""
+   },
    "approved": false
   },
   {
@@ -50,7 +68,13 @@
    "load": "stove",
    "kw": 3.5,
    "source": "YASNO (energiya ta’minotchisi) ro‘yxati, Telegraf maqolasida: news.telegraf.com.ua/obshhestvo/5953806",
-   "note": "Ko‘p konforkali plitalarda ko‘proq bo‘lishi mumkin",
+   "range": null,
+   "rangeSource": "",
+   "unit": "piece",
+   "hint": {
+    "uz": "Ko‘p konforkali plitada ko‘proq bo‘lishi mumkin.",
+    "ru": "У многоконфорочной плиты может быть больше."
+   },
    "approved": false
   },
   {
@@ -63,7 +87,13 @@
    "load": "oven",
    "kw": 1.6,
    "source": "YASNO (energiya ta’minotchisi) ro‘yxati, Telegraf maqolasida: news.telegraf.com.ua/obshhestvo/5953806",
-   "note": "",
+   "range": null,
+   "rangeSource": "",
+   "unit": "piece",
+   "hint": {
+    "uz": "",
+    "ru": ""
+   },
    "approved": false
   },
   {
@@ -76,7 +106,13 @@
    "load": "sockets",
    "kw": 0.8,
    "source": "YASNO (energiya ta’minotchisi) ro‘yxati, Telegraf maqolasida: news.telegraf.com.ua/obshhestvo/5953806",
-   "note": "",
+   "range": null,
+   "rangeSource": "",
+   "unit": "piece",
+   "hint": {
+    "uz": "",
+    "ru": ""
+   },
    "approved": false
   },
   {
@@ -89,7 +125,13 @@
    "load": "sockets",
    "kw": 1.5,
    "source": "YASNO (energiya ta’minotchisi) ro‘yxati, Telegraf maqolasida: news.telegraf.com.ua/obshhestvo/5953806",
-   "note": "",
+   "range": null,
+   "rangeSource": "",
+   "unit": "piece",
+   "hint": {
+    "uz": "",
+    "ru": ""
+   },
    "approved": false
   },
   {
@@ -102,7 +144,13 @@
    "load": "boiler",
    "kw": 2.0,
    "source": "YASNO (energiya ta’minotchisi) ro‘yxati, Telegraf maqolasida: news.telegraf.com.ua/obshhestvo/5953806",
-   "note": "",
+   "range": null,
+   "rangeSource": "",
+   "unit": "piece",
+   "hint": {
+    "uz": "",
+    "ru": ""
+   },
    "approved": false
   },
   {
@@ -115,7 +163,13 @@
    "load": "sockets",
    "kw": 2.0,
    "source": "YASNO (energiya ta’minotchisi) ro‘yxati, Telegraf maqolasida: news.telegraf.com.ua/obshhestvo/5953806",
-   "note": "",
+   "range": null,
+   "rangeSource": "",
+   "unit": "piece",
+   "hint": {
+    "uz": "",
+    "ru": ""
+   },
    "approved": false
   },
   {
@@ -128,7 +182,13 @@
    "load": "sockets",
    "kw": 2.0,
    "source": "YASNO (energiya ta’minotchisi) ro‘yxati, Telegraf maqolasida: news.telegraf.com.ua/obshhestvo/5953806",
-   "note": "",
+   "range": null,
+   "rangeSource": "",
+   "unit": "piece",
+   "hint": {
+    "uz": "",
+    "ru": ""
+   },
    "approved": false
   },
   {
@@ -141,7 +201,16 @@
    "load": "washer",
    "kw": 2.0,
    "source": "iChip jadvali: ichip.ru/sovety/ekspluataciya/skolko-elektrichestva-edyat-bytovye-pribory-i-na-chem-mozhno-sekonomit-672212",
-   "note": "Manbalar farq qiladi: YASNO 0,7 kVt (o‘rtacha), iChip 2,0 kVt — yuqorisi olindi (suv isitish rejimi)",
+   "range": [
+    0.7,
+    2.0
+   ],
+   "rangeSource": "YASNO (energiya ta’minotchisi) ro‘yxati, Telegraf maqolasida: news.telegraf.com.ua/obshhestvo/5953806; iChip jadvali: ichip.ru/sovety/ekspluataciya/skolko-elektrichestva-edyat-bytovye-pribory-i-na-chem-mozhno-sekonomit-672212",
+   "unit": "piece",
+   "hint": {
+    "uz": "Suvni isitayotganda quvvati eng katta bo‘ladi.",
+    "ru": "Наибольшая мощность — при нагреве воды."
+   },
    "approved": false
   },
   {
@@ -154,7 +223,13 @@
    "load": "ac",
    "kw": 0.7,
    "source": "YASNO (energiya ta’minotchisi) ro‘yxati, Telegraf maqolasida: news.telegraf.com.ua/obshhestvo/5953806",
-   "note": "Katta quvvatli konditsionerda ko‘proq — tashqi blok yorlig‘idagi «потребляемая мощность»",
+   "range": null,
+   "rangeSource": "",
+   "unit": "piece",
+   "hint": {
+    "uz": "Katta konditsionerda ko‘proq — tashqi blok yorlig‘idagi «потребляемая мощность»ga qarang.",
+    "ru": "У мощного кондиционера больше — смотрите «потребляемую мощность» на наружном блоке."
+   },
    "approved": false
   },
   {
@@ -167,7 +242,16 @@
    "load": "fridge",
    "kw": null,
    "source": "",
-   "note": "Manba topilmadi — marketing kiritadi",
+   "range": [
+    0.1,
+    0.4
+   ],
+   "rangeSource": "EnergySage, How many watts does a refrigerator use: energysage.com/electricity/house-watts/how-many-watts-does-a-refrigerator-use",
+   "unit": "piece",
+   "hint": {
+    "uz": "Kompressor ishlaganda shuncha oladi, ishga tushish paytida bir necha barobar ko‘p. Yorlig‘i ichkarida yoki orqasida.",
+    "ru": "Столько берёт при работе компрессора, при пуске — в несколько раз больше. Этикетка внутри или сзади."
+   },
    "approved": false
   },
   {
@@ -180,7 +264,16 @@
    "load": "dishwasher",
    "kw": null,
    "source": "",
-   "note": "Manba topilmadi",
+   "range": [
+    1.2,
+    2.4
+   ],
+   "rangeSource": "Virginia Tech Extension, BSE-301 (jihozlar quvvati jadvali): pubs.ext.vt.edu/2901/2901-9014",
+   "unit": "piece",
+   "hint": {
+    "uz": "Suvni isitayotganda quvvati eng katta bo‘ladi.",
+    "ru": "Наибольшая мощность — при нагреве воды."
+   },
    "approved": false
   },
   {
@@ -191,48 +284,100 @@
    },
    "icon": "tv",
    "load": "tech",
-   "kw": null,
-   "source": "",
-   "note": "Manba topilmadi",
+   "kw": 0.12,
+   "source": "Virginia Tech Extension, BSE-301 (jihozlar quvvati jadvali): pubs.ext.vt.edu/2901/2901-9014 (yassi ekran)",
+   "range": [
+    0.065,
+    0.133
+   ],
+   "rangeSource": "Virginia Tech Extension, BSE-301 (jihozlar quvvati jadvali): pubs.ext.vt.edu/2901/2901-9014 (eski kineskopli 19–36\")",
+   "unit": "piece",
+   "hint": {
+    "uz": "Zamonaviy LED televizorlar ko‘pincha kamroq oladi. Yorlig‘i orqa panelda.",
+    "ru": "Современные LED-телевизоры часто берут меньше. Этикетка на задней панели."
+   },
    "approved": false
   },
   {
    "key": "pc",
    "name": {
-    "uz": "Kompyuter",
-    "ru": "Компьютер"
+    "uz": "Kompyuter (monitor bilan)",
+    "ru": "Компьютер (с монитором)"
    },
    "icon": "pc",
    "load": "tech",
-   "kw": null,
-   "source": "",
-   "note": "Manba topilmadi",
+   "kw": 0.27,
+   "source": "Penn State EGEE 102, Energy Use of Home Appliances: courses.ems.psu.edu/egee102/node/1915 (protsessor bloki 120 W + monitor 150 W)",
+   "range": [
+    0.1,
+    0.3
+   ],
+   "rangeSource": "iup.edu, Electrical usage of household items (stol kompyuteri + 17\" LCD: 100–300 W)",
+   "unit": "piece",
+   "hint": {
+    "uz": "Blok yorlig‘idagi quvvat maksimal; odatda kamroq ishlatadi.",
+    "ru": "На блоке питания указан максимум; обычно потребление меньше."
+   },
+   "approved": false
+  },
+  {
+   "key": "laptop",
+   "name": {
+    "uz": "Noutbuk",
+    "ru": "Ноутбук"
+   },
+   "icon": "pc",
+   "load": "tech",
+   "kw": 0.05,
+   "source": "Penn State EGEE 102, Energy Use of Home Appliances: courses.ems.psu.edu/egee102/node/1915",
+   "range": null,
+   "rangeSource": "",
+   "unit": "piece",
+   "hint": {
+    "uz": "Zaryadlovchi yorlig‘ida yozilgan (W).",
+    "ru": "Указано на зарядном устройстве (Вт)."
+   },
    "approved": false
   },
   {
    "key": "light",
    "name": {
-    "uz": "Yoritish",
-    "ru": "Освещение"
+    "uz": "Yoritish (LED lampa)",
+    "ru": "Освещение (LED-лампа)"
    },
    "icon": "bulb",
    "load": "light",
-   "kw": null,
-   "source": "",
-   "note": "Lampalar soni va quvvatiga qarab",
+   "kw": 0.009,
+   "source": "FTC, Shopping for light bulbs (LED ≈ 9 W = 60 W cho‘g‘lanma lampa, 800 lm): consumer.ftc.gov/articles/0164-shopping-light-bulbs",
+   "range": [
+    0.009,
+    0.012
+   ],
+   "rangeSource": "FTC, Shopping for light bulbs (LED ≈ 9 W = 60 W cho‘g‘lanma lampa, 800 lm): consumer.ftc.gov/articles/0164-shopping-light-bulbs; energy.gov (o‘rnatma LED 12 W)",
+   "unit": "lamp",
+   "hint": {
+    "uz": "Sonini lampalar soniga teng qiling. Oddiy lampada quvvat shishasida yozilgan (masalan, 60 W).",
+    "ru": "Укажите количество ламп. У обычной лампы мощность написана на колбе (например, 60 Вт)."
+   },
    "approved": false
   },
   {
    "key": "floor",
    "name": {
-    "uz": "Issiq pol",
-    "ru": "Тёплый пол"
+    "uz": "Issiq pol (1 m²)",
+    "ru": "Тёплый пол (1 м²)"
    },
    "icon": "floor",
    "load": "floor",
-   "kw": null,
-   "source": "",
-   "note": "Maydon va mat quvvatiga qarab",
+   "kw": 0.15,
+   "source": "Danfoss DEVIcomfort 150T: 150 W/m² (230 V da): designcenter.danfoss.com",
+   "range": null,
+   "rangeSource": "",
+   "unit": "m2",
+   "hint": {
+    "uz": "Sonini isitiladigan maydonga (m²) teng qiling. Mat quvvati (W/m²) qadoqda yozilgan.",
+    "ru": "Укажите площадь обогрева (м²). Мощность мата (Вт/м²) указана на упаковке."
+   },
    "approved": false
   },
   {
@@ -245,7 +390,16 @@
    "load": "pump",
    "kw": null,
    "source": "",
-   "note": "Manba topilmadi",
+   "range": [
+    0.25,
+    1.1
+   ],
+   "rangeSource": "Utah Water Rights, Appliance wattages (energy.gov jadvali asosida): waterrights.utah.gov/sustainability/appliance_wattages.pdf (chuqur quduq nasosi)",
+   "unit": "piece",
+   "hint": {
+    "uz": "Pasportdagi P1 (iste’mol quvvati). Ishga tushishda bir necha barobar ko‘p.",
+    "ru": "P1 в паспорте (потребляемая мощность). При пуске — в несколько раз больше."
+   },
    "approved": false
   },
   {
@@ -258,7 +412,13 @@
    "load": "gate",
    "kw": null,
    "source": "",
-   "note": "Manba topilmadi",
+   "range": null,
+   "rangeSource": "",
+   "unit": "piece",
+   "hint": {
+    "uz": "Yuritma pasportidagi quvvat (W).",
+    "ru": "Мощность привода из паспорта (Вт)."
+   },
    "approved": false
   },
   {
@@ -271,7 +431,13 @@
    "load": "",
    "kw": null,
    "source": "",
-   "note": "Foydalanuvchi nomini o‘zi yozadi",
+   "range": null,
+   "rangeSource": "",
+   "unit": "piece",
+   "hint": {
+    "uz": "Yorliqdagi W ni 1000 ga bo‘ling: 1500 W = 1,5 kVt.",
+    "ru": "Разделите Вт с этикетки на 1000: 1500 Вт = 1,5 кВт."
+   },
    "approved": false
   }
  ]

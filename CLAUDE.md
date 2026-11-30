@@ -100,8 +100,9 @@ Egasi: AVANTA (CNC Electric / EMG Group), marketing bo'limi. Bozor: O'zbekiston.
 - Upower: SVC va TSD pasportlari olindi (2026-11-29), xususiyatlar `data/devices.json` da. TM pasporti praysdagi
   UTM uchunmi — tasdiqlanmagan; USB, UTB, SCR pasportlari yo'q. Praysdagi SVC «110–270V» pasportdagi 110–250 V ga zid.
 - Sayt va Drive artikullari ayrim seriyalarda farq qiladi (`docs/sayt-moslik.md`) — marketing tuzatadi.
-- Quvvat kalkulyatori: `docs/texnika-quvvati.xlsx` da 9 ta texnika (muzlatgich, televizor, idish yuvish mashinasi
-  va b.) quvvati manbasiz — bo'sh, marketing kiritadi. Mavjud qiymatlar YASNO ro'yxati va iChip dan, taxminiy.
+- Quvvat kalkulyatori: `docs/texnika-quvvati.xlsx` — 22 texnika; 17 tasida taxminiy quvvat, 7 tasida oraliq
+  (manbalari: YASNO, iChip, Virginia Tech, Penn State, FTC, Danfoss, EnergySage — ikkilamchi manbalar).
+  Muzlatgich, idish yuvish mashinasi, nasos — faqat oraliq; darvoza yuritmasi — ma'lumot yo'q. Marketing tasdiqlaydi.
 - Upower modulli qurilmalari: VP63A, MP63A, UPV8, UPT8, UPI8, UPL8, UPM8 katalogda (o'lcham pasportdan).
   O'lchami yo'q, kiritilmagan: VA63A, VA63T, VP-2168D, SP3-80V/VA, SP3-63NR, SP8-100N, NP6-VA, SP11, NP7-PS,
   YC6VAZs, NV, N52. Modulli hisoblagichlar DDS/DTS praysda Upower, rasmda CNC brendi — brendi va o'lchami aniqlanadi.
