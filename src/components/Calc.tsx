@@ -4,7 +4,7 @@ import { useMemo, useState } from 'react';
 import { getDevice, getVariant } from '../data';
 import { loadText, roomText } from '../i18n';
 import { ROOM_KEYS } from '../lib/icons';
-import { APPLIANCES, applianceDef, fmtA, fmtKw, powerSummary, rowKw, unitKw, VOLT } from '../lib/power';
+import { APPLIANCES, applianceDef, fmtA, fmtKw, planLines, powerSummary, rowKw, unitKw, VOLT } from '../lib/power';
 import { LoadIcon } from '../lib/svg';
 import { useApp } from '../state/store';
 import { useT } from '../state/useT';
@@ -78,6 +78,45 @@ function Row({ a }: { a: Appliance }) {
   );
 }
 
+function FitPanel() {
+  const t = useT();
+  const { project: p, lang, fitPanelToCalc, setUi, showToast } = useApp();
+  const [ask, setAsk] = useState(false);
+  const plan = useMemo(() => planLines(p), [p]);
+  if (!plan.length) return null;
+  const apply = () => {
+    const n = fitPanelToCalc();
+    setAsk(false);
+    setUi({ mode: 'build' });
+    showToast('toast.fitted', { n }, true);
+  };
+  return (
+    <div className="csum fit">
+      <div className="fl">{t('calc.fitTitle')}</div>
+      <ol className="plan">
+        {plan.map(g => (
+          <li key={g.key}>
+            <span>{(g.load ? loadText(lang, g.load) : g.name || t('calc.otherPh'))}{g.room ? ' · ' + roomText(lang, g.room) : ''}</span>
+            <span className="mono">{fmtKw(g.kw)} {t('calc.kwUnit')} · {fmtA(g.amps)} A{g.missing ? ' *' : ''}</span>
+          </li>
+        ))}
+      </ol>
+      <div className="fnote">{t('calc.fitText')}</div>
+      {!ask ? (
+        <button className="btn blk wide" onClick={() => setAsk(true)}><Icon n="wand" s={18} />{t('calc.fitBtn', { n: plan.length })}</button>
+      ) : (
+        <div className="confirm">
+          <div className="hint warn">{t('calc.fitConfirm')}</div>
+          <div className="two">
+            <button className="btn red" onClick={apply}>{t('calc.fitYes')}</button>
+            <button className="btn lt" onClick={() => setAsk(false)}>{t('calc.fitNo')}</button>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
+
 export function Calc() {
   const t = useT();
   const { project: p, lang, addAppliance, setUi } = useApp();
@@ -131,6 +170,8 @@ export function Calc() {
           {sum.missing > 0 && <div className="hint warn">{t('calc.missing', { n: sum.missing })}</div>}
           <div className="fnote">{t('calc.allAtOnce')}</div>
         </div>
+
+        <FitPanel />
 
         {sum.stab && (
           <div className="csum">

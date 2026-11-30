@@ -331,5 +331,12 @@
   "unit.piece": "dona",
   "unit.lamp": "lampa",
   "unit.m2": "m²",
-  "res.dlHost": "Bu ilovada fayl saqlab bo‘lmaydi — claude.ai ni brauzerda oching."
+  "res.dlHost": "Bu ilovada fayl saqlab bo‘lmaydi — claude.ai ni brauzerda oching.",
+  "calc.fitTitle": "Shchitni hisobga moslash",
+  "calc.fitBtn": "Shchitni moslab yasash ({n} ta liniya)",
+  "calc.fitText": "Texnika liniya turi va xona bo‘yicha guruhlanadi, har guruhga bitta avtomat qo‘yiladi (namuna: CNC YCB7-63N 1P). Kirish qurilmalari saqlanadi. Nominal tanlanmaydi — har liniya toki ko‘rsatiladi, qurilma va nominalni elektrik tanlaydi. * — quvvati kiritilmagan texnika bor.",
+  "calc.fitConfirm": "Shchitdagi mavjud avtomat va difavtomatlar shu liniyalar bilan almashtiriladi. Keyin «Bekor qilish» bilan qaytarish mumkin.",
+  "calc.fitYes": "Ha, moslash",
+  "calc.fitNo": "Bekor",
+  "toast.fitted": "Shchit hisob bo‘yicha yasaldi: {n} ta liniya"
 }

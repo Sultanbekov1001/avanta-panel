@@ -65,6 +65,10 @@ Egasi: AVANTA (CNC Electric / EMG Group), marketing bo'limi. Bozor: O'zbekiston.
   o'zingiz kiriting». Natija — jami kVt va I = P/U (220 V) arifmetikasi; texnikani liniyaga bog'lasa, liniya
   toki nominal bilan solishtiriladi (IEC 60364-4-43, Ib ≤ In). Avtomat yoki stabilizator tanlash tavsiyasi
   berilmaydi (5-bo'lim); stabilizator pasportidagi cheklovlar manbasi bilan ko'rsatiladi.
+- Shchitni hisobga moslash (2026-11-30): kalkulyatordagi texnika liniya turi va xona bo'yicha guruhlanadi, har
+  guruhga bitta liniya qo'yiladi (namuna qurilma CNC YCB7-63N 1P). Nominal tanlanmaydi — har liniyaning hisob toki
+  ko'rsatiladi, qurilma va nominalni elektrik tanlaydi. Kirish qurilmalari saqlanadi, mavjud avtomat/difavtomatlar
+  almashtiriladi (bekor qilish mumkin). Bu namuna joylashuv, texnik elektriklar tasdiqlamagan.
 - Asbob alohida yangi domenda turadi, avantagroup.uz subdomeni emas (2026-11-29). Domen olinguncha
   ichki sinov uchun vaqtincha bepul hostingda turadi — faqat sinov uchun, mijozlarga tarqatilmaydi.
 

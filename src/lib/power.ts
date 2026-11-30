@@ -2,6 +2,7 @@
 import raw from '../../data/appliances.json';
 import { getDevice, getVariant } from '../data';
 import type { Appliance, Lang, Project } from '../types';
+import { LOAD_KEYS } from './icons';
 import { protectiveIn } from './pue';
 
 export interface ApplianceDef {
@@ -61,3 +62,26 @@ export function powerSummary(p: Project): PowerSummary {
 
 export const fmtKw = (n: number) => (Math.round(n * (n < 0.1 ? 1000 : 100)) / (n < 0.1 ? 1000 : 100)).toString().replace('.', ',');
 export const fmtA = (n: number) => (Math.round(n * 10) / 10).toString().replace('.', ',');
+
+/* ---------- Shchitni hisobga moslash: liniya turi + xona bo'yicha guruhlash (CLAUDE.md, 2-bo'lim) ---------- */
+export interface LinePlan { key: string; load: string; room: string; name: string; kw: number; amps: number; missing: number; appIds: string[] }
+
+export function planLines(p: Project): LinePlan[] {
+  const m = new Map<string, LinePlan>();
+  for (const a of p.appliances ?? []) {
+    const def = applianceDef(a.key);
+    const load = def?.load ?? '';
+    const key = load ? `${load}|${a.room}` : `x|${a.id}`;
+    const g = m.get(key) ?? { key, load, room: a.room, name: load ? '' : a.name, kw: 0, amps: 0, missing: 0, appIds: [] };
+    const kw = rowKw(a);
+    if (kw == null) g.missing++; else g.kw += kw;
+    g.amps = ampsOf(g.kw);
+    g.appIds.push(a.id);
+    m.set(key, g);
+  }
+  const order = (l: string) => { const i = LOAD_KEYS.indexOf(l); return i < 0 ? 99 : i; };
+  return [...m.values()].sort((x, y) => order(x.load) - order(y.load) || x.room.localeCompare(y.room));
+}
+
+/** Namuna liniya qurilmasi (shablondagi bilan bir xil). Qurilma va nominalni elektrik tanlaydi. */
+export const FIT_DEVICE = 'cnc-ycb7-63n-1p';

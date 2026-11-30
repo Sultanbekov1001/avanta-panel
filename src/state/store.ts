@@ -2,6 +2,7 @@ import { create } from 'zustand';
 import { getDevice, itemWidth, MODULE_MM } from '../data';
 import type { Params } from '../i18n';
 import { uid, makeProject } from '../lib/templates';
+import { FIT_DEVICE, planLines } from '../lib/power';
 import type { Appliance, Category, Item, Kind, Lang, Mode, PanelType, Paper, Project } from '../types';
 
 const KEY = 'avanta-panel:v1';
@@ -55,6 +56,7 @@ interface State extends Ui {
   addAppliance: (key: string) => void;
   updateAppliance: (id: string, patch: Partial<Appliance>, tag?: string) => void;
   removeAppliance: (id: string) => void;
+  fitPanelToCalc: () => number;
 }
 
 export const find = (p: Project, id: string | null) => {
@@ -277,6 +279,41 @@ export const useApp = create<State>((set, get) => ({
     if (a) Object.assign(a, patch);
   }, tag ? tag + ':' + id : undefined),
   removeAppliance: id => get().commit(p => { p.appliances = (p.appliances ?? []).filter(a => a.id !== id); }),
+
+  fitPanelToCalc: () => {
+    const plan = planLines(get().project);
+    if (!plan.length) return 0;
+    // Kirish va boshqaruv qurilmalari saqlanadi; liniya avtomatlari (avtomat, difavtomat) hisob bo'yicha qayta qo'yiladi
+    const KEEP = new Set<Kind>(['switch', 'voltage', 'phase', 'rccb', 'changeover', 'bypass', 'contactor', 'impulse', 'timer', 'monitor']);
+    get().commit(np => {
+      const kept = np.rows.flatMap(r => r.items).filter(it => { const d = getDevice(it.deviceId); return !!d && KEEP.has(d.kind); });
+      const link = new Map<string, string>();
+      const lines: Item[] = plan.map(g => {
+        const id = uid();
+        g.appIds.forEach(a => link.set(a, id));
+        return {
+          id, deviceId: FIT_DEVICE, variantId: '', code: '', load: g.load, text: g.load ? '' : g.name,
+          room: g.room, icon: null, color: null, ...(np.type === 'stab' ? { feed: 'stab' as const } : {}),
+        };
+      });
+      for (const a of np.appliances ?? []) a.itemId = link.get(a.id) ?? null;
+      const cap = rowCap(np);
+      const rows: Item[][] = [[]];
+      let used = 0;
+      for (const it of [...kept, ...lines]) {
+        const w = itemWidth(it);
+        if (used + w > cap + 0.01 && rows[rows.length - 1].length) { rows.push([]); used = 0; }
+        rows[rows.length - 1].push(it);
+        used += w;
+      }
+      // qatorlar soni kamaymaydi: bo'sh qolgan qatorlar zaxira bo'lib turadi
+      while (rows.length < np.rows.length) rows.push([]);
+      np.rows = rows.map(items => ({ id: uid(), items }));
+      renumberIn(np);
+    });
+    set({ sel: null, insert: null });
+    return plan.length;
+  },
 
   showToast: (key, params, undo) => {
     const id = ++tid;
