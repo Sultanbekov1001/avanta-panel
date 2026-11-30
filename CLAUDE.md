@@ -4,7 +4,7 @@ Bu fayl har bir sessiya boshida o'qiladi. Unda loyihaning maqsadi, qabul qilinga
 qarorlar va ishlash qoidalari turadi. Qaror o'zgarsa, avval shu fayl yangilanadi,
 keyin kod.
 
-Oxirgi yangilanish: 2026-11-29 (yangi domen qarori, vaqtincha sinov hostingi)
+Oxirgi yangilanish: 2026-11-30 (quvvat kalkulyatori qarori)
 
 ## 1. Loyiha nima
 
@@ -59,6 +59,12 @@ Egasi: AVANTA (CNC Electric / EMG Group), marketing bo'limi. Bozor: O'zbekiston.
 - Katalog (Drive ma'lumoti) 1-bosqichga kiradi. Narx 5-bo'limdagi qoida bo'yicha
   saytdan olinadi; sayt bilan ulanish bo'lmaguncha "narxni saytdan ko'ring" chiqadi.
 - Konstruktor mahsulotlari guruhlashi `docs/konstruktor-mahsulotlar.xlsx` bo'yicha.
+- Quvvat kalkulyatori bo'ladi (2026-11-30): elektrik ham, uy egasi ham ishlatadi. Maishiy texnika ro'yxati
+  taxminiy quvvati bilan; har qiymatning manbasi `docs/texnika-quvvati.xlsx` da, marketing to'ldiradi va
+  tasdiqlaydi. Foydalanuvchiga ochiq aytiladi: «quvvat modelingizga qarab farq qiladi — yorlig'idan qarab
+  o'zingiz kiriting». Natija — jami kVt va I = P/U (220 V) arifmetikasi; texnikani liniyaga bog'lasa, liniya
+  toki nominal bilan solishtiriladi (IEC 60364-4-43, Ib ≤ In). Avtomat yoki stabilizator tanlash tavsiyasi
+  berilmaydi (5-bo'lim); stabilizator pasportidagi cheklovlar manbasi bilan ko'rsatiladi.
 - Asbob alohida yangi domenda turadi, avantagroup.uz subdomeni emas (2026-11-29). Domen olinguncha
   ichki sinov uchun vaqtincha bepul hostingda turadi — faqat sinov uchun, mijozlarga tarqatilmaydi.
 
@@ -94,6 +100,8 @@ Egasi: AVANTA (CNC Electric / EMG Group), marketing bo'limi. Bozor: O'zbekiston.
 - Upower: SVC va TSD pasportlari olindi (2026-11-29), xususiyatlar `data/devices.json` da. TM pasporti praysdagi
   UTM uchunmi — tasdiqlanmagan; USB, UTB, SCR pasportlari yo'q. Praysdagi SVC «110–270V» pasportdagi 110–250 V ga zid.
 - Sayt va Drive artikullari ayrim seriyalarda farq qiladi (`docs/sayt-moslik.md`) — marketing tuzatadi.
+- Quvvat kalkulyatori: `docs/texnika-quvvati.xlsx` da 9 ta texnika (muzlatgich, televizor, idish yuvish mashinasi
+  va b.) quvvati manbasiz — bo'sh, marketing kiritadi. Mavjud qiymatlar YASNO ro'yxati va iChip dan, taxminiy.
 - Upower modulli qurilmalari: VP63A, MP63A, UPV8, UPT8, UPI8, UPL8, UPM8 katalogda (o'lcham pasportdan).
   O'lchami yo'q, kiritilmagan: VA63A, VA63T, VP-2168D, SP3-80V/VA, SP3-63NR, SP8-100N, NP6-VA, SP11, NP7-PS,
   YC6VAZs, NV, N52. Modulli hisoblagichlar DDS/DTS praysda Upower, rasmda CNC brendi — brendi va o'lchami aniqlanadi.
@@ -174,7 +182,8 @@ Mahsulot va narx bu panelga qo'shilmaydi: ular mavjud Avanta sayt panelida yurit
   matn kengligi shu TTF shriftdan o'lchanadi. Shriftlar: Fira Sans Condensed, Geist Mono (OFL).
 - Ma'lumot `data/` papkasidagi fayllarda. Qurilmalar `data/devices.json` —
   `scripts/build_devices.py` Drive eksportidan yig'adi. ПУЭ jadvallari `data/rules/pue-current.json`
-  (O'zbekiston ПУЭ, lex.uz). Kompaniya qoidalar jadvali hali yo'q.
+  (O'zbekiston ПУЭ, lex.uz). Texnika quvvati `data/appliances.json` — `scripts/build_appliances.py`
+  `docs/texnika-quvvati.xlsx` dan yig'adi. Kompaniya qoidalar jadvali hali yo'q.
 - Loyiha foydalanuvchi brauzerida saqlanadi, birinchi versiyada ro'yxatdan o'tish yo'q.
 - Shablonda nominal tanlanmaydi (bo'sh qoladi, tekshiruv eslatadi). Elektrik tanlagan
   nominal shu qurilma keyingi safar qo'shilganda takrorlanadi — bu foydalanuvchi tanlovi, tavsiya emas.

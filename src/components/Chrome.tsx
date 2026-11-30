@@ -7,7 +7,7 @@ import type { Mode } from '../types';
 import { Checks, useChecks } from './Checks';
 import { Icon } from './ui';
 
-const MODES: Mode[] = ['build', 'label', 'result'];
+const MODES: Mode[] = ['calc', 'build', 'label', 'result'];
 
 export function TopBar() {
   const t = useT();
@@ -48,7 +48,7 @@ export function BottomBar() {
   const err = issues.filter(i => i.level === 'err').length, warn = issues.filter(i => i.level === 'warn').length;
   const cap = rowCap(p);
   const n = p.rows.reduce((a, r) => a + r.items.length, 0);
-  const next: Mode | null = mode === 'build' ? 'label' : mode === 'label' ? 'result' : null;
+  const next: Mode | null = mode === 'calc' ? 'build' : mode === 'build' ? 'label' : mode === 'label' ? 'result' : null;
   return (
     <footer className="bb">
       {p.rows.map((r, ri) => {

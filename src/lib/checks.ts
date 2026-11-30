@@ -6,6 +6,7 @@ import { rowCap, rowUsed } from '../state/store';
 import type { Project } from '../types';
 import { rowStrip } from './cells';
 import { fmtMm2, pueCheck } from './pue';
+import { fmtA, fmtKw, powerSummary } from './power';
 
 export interface Issue { level: 'err' | 'warn' | 'info'; key: string; params?: Params; ids?: string[]; tparams?: string[] }
 
@@ -65,6 +66,17 @@ export function runChecks(p: Project): Issue[] {
     if (e) out.push({ level: 'warn', key, params: { id: short(e.codes) }, ids: e.ids });
   }
   for (const [k, e] of unv) out.push({ level: 'warn', key: 'chk.unv', params: { id: `${short(e.codes)} (${k})`, s: e.src }, tparams: ['s'], ids: e.ids });
+
+  const ps = powerSummary(p);
+  for (const [id, l] of ps.lines) {
+    if (l.inA != null && l.amps > l.inA) {
+      const it = p.rows.flatMap(r => r.items).find(i => i.id === id);
+      out.push({ level: 'warn', key: 'chk.load', params: { id: it?.code || '—', ib: fmtA(l.amps), in: l.inA }, ids: [id] });
+    }
+  }
+  if (ps.stab && ps.stab.va != null && ps.stab.kw * 1000 > ps.stab.va) {
+    out.push({ level: 'warn', key: 'chk.stabLoad', params: { kw: fmtKw(ps.stab.kw), va: ps.stab.va } });
+  }
 
   out.push({ level: 'info', key: 'chk.rules' });
   return out;

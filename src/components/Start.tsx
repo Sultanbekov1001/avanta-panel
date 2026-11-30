@@ -62,6 +62,9 @@ export function Start() {
               <span>{t('start.blankOpt')}</span>
             </label>
             <div className="fnote">{t('start.templateNote')}</div>
+            <button className="owner" onClick={() => { newProject('home', { blank }); useApp.getState().setUi({ mode: 'calc' }); }}>
+              <Icon n="home" s={18} /> {t('start.owner')} <Icon n="arrow" s={16} w={2.2} />
+            </button>
           </>
         ) : (
           <>

@@ -24,6 +24,13 @@ const RAW: Record<string, string> = {
   reserve: '<circle cx="12" cy="12" r="8.5" dash="1"/><path d="M12 8.5v7M8.5 12h7"/>',
   car: '<path d="M5 16V11l2-5h10l2 5v5"/><path d="M3.5 16h17v3h-17z"/><circle cx="7.5" cy="13" r="1"/><circle cx="16.5" cy="13" r="1"/>',
   pc: '<rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M2 20h20"/>',
+  kettle: '<path d="M6 9h10l1 11H5z"/><path d="M16 11h2a2 2 0 0 1 0 4h-1.6"/><path d="M8.5 9V7h5v2"/><path d="M6 11.5L3.5 9"/>',
+  iron: '<path d="M3 17h17l-1.4-6a3 3 0 0 0-2.9-2.3H9"/><path d="M3 17a6 6 0 0 1 6-6h10.2"/><path d="M9 8.7l.8-2.7h5"/>',
+  hairdryer: '<circle cx="9" cy="9" r="5"/><circle cx="9" cy="9" r="1.6"/><path d="M14 7h6v4h-6"/><path d="M8 14l1.4 7h3l-1-7.3"/>',
+  microwave: '<rect x="3" y="5" width="18" height="14" rx="2"/><rect x="5.5" y="8" width="10" height="8" rx="1"/><path d="M18.5 9h.01M18.5 12h.01M18.5 15h.01"/>',
+  coffee: '<path d="M5 9h11v5a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5z"/><path d="M16 10h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M8.5 3c-.6 1 .6 2 0 3M11.5 3c-.6 1 .6 2 0 3"/><path d="M4 21h14"/>',
+  heater: '<rect x="4" y="6" width="16" height="12" rx="2"/><path d="M8 6v12M12 6v12M16 6v12"/><path d="M6.5 18v2M17.5 18v2"/>',
+  vacuum: '<circle cx="16.5" cy="16.5" r="3.5"/><path d="M13.5 15V4.5a1.5 1.5 0 0 1 1.5-1.5h1"/><path d="M3 20h10"/><path d="M5 20l1.5-3h5.5"/>',
 };
 
 export interface IconPart { d: string; fill: boolean; dash: boolean }

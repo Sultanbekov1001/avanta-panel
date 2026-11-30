@@ -9,6 +9,7 @@ import { find, useApp } from '../state/store';
 import { useT } from '../state/useT';
 import type { Item, Project } from '../types';
 import { CablePue } from './CablePue';
+import { LineLoadBox } from './LineLoadBox';
 import { Checks } from './Checks';
 import { SiteLink } from './SiteLink';
 import { Field, Icon, Stepper, Tag, Toggle } from './ui';
@@ -135,7 +136,7 @@ function ItemPanel({ it }: { it: Item }) {
         <span className="iname">{shortName(d)}{v ? ' · ' + v.label : ''}</span>
         <button className="ibtn sm" onClick={() => useApp.getState().setUi({ sel: null })} aria-label="x"><Icon n="x" s={16} /></button>
       </div>
-      {mode === 'label' ? <>{label}{device}</> : <>{device}{nominal}<CablePue it={it} />{label}</>}
+      {mode === 'label' ? <>{label}{device}</> : <>{device}{nominal}<LineLoadBox it={it} /><CablePue it={it} />{label}</>}
       <div className="acts">
         <button className="btn lt" onClick={() => shiftItem(it.id, -1)}><Icon n="left" s={16} />{t('ins.left')}</button>
         <button className="btn lt" onClick={() => shiftItem(it.id, 1)}>{t('ins.right')}<Icon n="right" s={16} /></button>

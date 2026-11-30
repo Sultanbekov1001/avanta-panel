@@ -63,6 +63,9 @@ export interface Row { id: string; items: Item[] }
 
 export type PanelType = 'home' | 'stab';
 
+/** Quvvat kalkulyatori qatori. kw = null — ro'yxatdagi taxminiy qiymat ishlatiladi. */
+export interface Appliance { id: string; key: string; name: string; qty: number; kw: number | null; room: string; itemId: string | null }
+
 export interface Project {
   v: 1;
   name: string;
@@ -74,8 +77,9 @@ export interface Project {
   labelLang: Lang;
   stabilizer: { deviceId: string; variantId: string } | null;
   rows: Row[];
+  appliances?: Appliance[];
 }
 
-export type Mode = 'build' | 'label' | 'result';
+export type Mode = 'calc' | 'build' | 'label' | 'result';
 export type Paper = 'a4l' | 'a4p' | 'a3l';
 export type Category = 'mcb' | 'rcbo' | 'rccb' | 'switch' | 'relay' | 'stab';

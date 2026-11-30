@@ -38,4 +38,12 @@ export function pueCheck(it: Item): PueResult | null {
   return { table, iz, inA, ok, protects };
 }
 
+/** Qurilmaning o'ta tok himoyasi nominali, A (avtomat/difavtomat, nominal tanlangan bo'lsa). */
+export function protectiveIn(it: Item): number | null {
+  const d = getDevice(it.deviceId);
+  if (!d || !PROTECTS.includes(d.kind)) return null;
+  const v = getVariant(d, it.variantId);
+  return v?.amps ? parseFloat(v.amps) : null;
+}
+
 export const fmtMm2 = (n: number) => String(n).replace('.', ',');

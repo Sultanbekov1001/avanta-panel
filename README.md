@@ -29,6 +29,10 @@ npm run build:single # dist-single/index.html — bitta faylli ko'rib chiqish nu
 | `src/lib/sheets.ts`, `src/lib/pdf.ts` | Chop varaqlari va PDF (brauzerda) |
 | `src/lib/checks.ts` | Tekshiruv: joy, belgilar, to'liqlik, manbasi yo'q qiymatlar |
 | `src/lib/templates.ts` | Namuna shablonlar (texnik elektriklar hali tasdiqlamagan) |
+| `src/lib/pue.ts`, `data/rules/pue-current.json` | ПУЭ ma'lumotnomasi (O'zbekiston ПУЭ 1.3.4–1.3.7) |
+| `src/lib/power.ts`, `data/appliances.json` | Quvvat kalkulyatori; ro'yxat `docs/texnika-quvvati.xlsx` dan (`scripts/build_appliances.py`) |
+| `scripts/build_site_links.py` | avantagroup.uz mahsulot ssilkalari (artikul = SKU), narxsiz |
+| `scripts/deploy_netlify.sh` | Vaqtincha sinov hostingiga joylash |
 | `src/i18n/uz.json`, `ru.json` | Barcha interfeys matnlari |
 | `design/` | Tasdiqlangan dizayn konsepti |
 

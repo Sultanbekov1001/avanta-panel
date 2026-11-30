@@ -340,3 +340,50 @@ table.lg tr:hover td { background: var(--soft); cursor: pointer; }
 .pueres.ok .puecmp { color: var(--ok); }
 .puesrc { font: 400 11.5px/1.45 var(--ui); color: var(--muted); }
 .puesrc span { font-style: italic; }
+
+/* ---------- Quvvat kalkulyatori ---------- */
+.chead h2 { font: 800 28px/1.15 var(--ui); letter-spacing: -.015em; margin: 6px 0 0; text-wrap: balance; }
+.search.sm { height: 34px; border-radius: 10px; width: 220px; }
+.clib { display: grid; grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); gap: 8px; }
+.capp { border: 0; background: #fff; border-radius: 14px; padding: 12px 10px; display: flex; flex-direction: column; align-items: flex-start; gap: 6px; text-align: left; color: var(--ink); box-shadow: 0 0 0 1px #ececec; }
+.capp:hover { box-shadow: 0 0 0 2px var(--red); }
+.capp .n { font: 600 13px/1.2 var(--ui); }
+.capp .k { font: 500 12px var(--mono); color: var(--muted); }
+.clist { display: flex; flex-direction: column; gap: 6px; }
+.crow { display: grid; grid-template-columns: 34px minmax(140px, 1.4fr) 112px 118px minmax(110px, 1fr) minmax(130px, 1.2fr) 70px 32px; gap: 8px; align-items: center; background: #fff; border-radius: 12px; padding: 8px 10px; }
+.crow.head { background: transparent; padding: 0 10px; font: 600 11px var(--ui); letter-spacing: .05em; text-transform: uppercase; color: var(--muted2); }
+.crow.need { box-shadow: inset 3px 0 0 var(--red); }
+.cicon { color: #333; display: grid; place-items: center; }
+.cname { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.cname b { font: 600 14px var(--ui); }
+.cmeta { display: flex; gap: 4px; flex-wrap: wrap; }
+.cqty.step { height: 34px; }
+.cqty.step button { width: 28px; height: 28px; }
+.ckw { display: flex; align-items: center; gap: 6px; font: 500 12px var(--ui); color: var(--muted); }
+.inp.sm { height: 34px; border-radius: 9px; font-size: 13px; padding: 0 9px; min-width: 0; }
+select.inp { appearance: auto; }
+.ctot { font-size: 14px; text-align: right; }
+.csum { background: var(--soft); border-radius: 16px; padding: 14px; display: flex; flex-direction: column; gap: 8px; }
+.csum .big { font: 700 34px/1 var(--mono); }
+.csum .big small { font: 500 14px var(--ui); color: var(--muted); }
+.csum .amps { font: 600 14px var(--ui); }
+.csum .amps.bad { color: var(--red-d); }
+.cbar { height: 10px; border-radius: 6px; background: #e6e6e6; overflow: hidden; }
+.cbar i { display: block; height: 100%; background: var(--ink); border-radius: 6px; }
+.cbar i.over { background: var(--red); }
+table.lg tr.bad td { color: var(--red-d); }
+.owner { margin-top: 4px; align-self: flex-start; border: 0; background: #fff; border-radius: 14px; padding: 12px 16px; display: inline-flex; gap: 10px; align-items: center; font: 600 14px var(--ui); color: var(--ink); box-shadow: 0 0 0 1.5px #e3e3e3; }
+.owner:hover { box-shadow: 0 0 0 2px var(--red); }
+@media (max-width: 980px) {
+  .crow { grid-template-columns: 30px 1fr auto; grid-auto-rows: auto; }
+  .crow.head { display: none; }
+  .crow > :nth-child(n+3) { grid-column: 2 / -1; }
+  .search.sm { width: 100%; }
+  .chead h2 { font-size: 22px; }
+}
+@media (max-width: 560px) {
+  .modes { overflow-x: auto; max-width: 100%; }
+  .modes button { padding: 0 6px; gap: 4px; font-size: 12px; }
+  .modes button b { width: 18px; height: 18px; font-size: 10px; }
+}
+@media (max-width: 980px) { .calc .rside { order: -1; border-top: 0; border-bottom: 1px solid var(--line); } }

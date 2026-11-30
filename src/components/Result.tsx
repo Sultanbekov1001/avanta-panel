@@ -4,6 +4,7 @@ import { loadText, roomText } from '../i18n';
 import { makePdf, downloadPdf } from '../lib/pdf';
 import { buildSheets } from '../lib/sheets';
 import { fmtMm2 } from '../lib/pue';
+import { fmtA, fmtKw, powerSummary } from '../lib/power';
 import { Prims } from '../lib/svg';
 import { useApp } from '../state/store';
 import { useT } from '../state/useT';
@@ -125,6 +126,15 @@ export function Result() {
         </div>
         <div className="hint">{t('res.priceNote')} <a className="lnk" href={SITE + '/catalog'} target="_blank" rel="noreferrer">{t('res.toSite')} <Icon n="ext" s={12} /></a></div>
 
+        {(p.appliances?.length ?? 0) > 0 && (() => {
+          const ps = powerSummary(p);
+          return (
+            <>
+              <div className="sect"><span>{t('res.power')}</span></div>
+              <div className="hint">{t('res.powerTotal', { kw: fmtKw(ps.total), a: fmtA(ps.amps), n: ps.count })}{ps.missing ? ' · ' + t('calc.missing', { n: ps.missing }) : ''}</div>
+            </>
+          );
+        })()}
         <div className="sect"><span>{t('res.legend')}</span></div>
         <table className="lg">
           <thead><tr><th>{t('lg.id')}</th><th>{t('lg.text')}</th><th>{t('lg.room')}</th><th>{t('lg.nominal')}</th><th>{t('lg.cable')}</th></tr></thead>

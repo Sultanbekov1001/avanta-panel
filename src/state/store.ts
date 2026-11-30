@@ -2,7 +2,7 @@ import { create } from 'zustand';
 import { getDevice, itemWidth, MODULE_MM } from '../data';
 import type { Params } from '../i18n';
 import { uid, makeProject } from '../lib/templates';
-import type { Category, Item, Kind, Lang, Mode, PanelType, Paper, Project } from '../types';
+import type { Appliance, Category, Item, Kind, Lang, Mode, PanelType, Paper, Project } from '../types';
 
 const KEY = 'avanta-panel:v1';
 
@@ -52,6 +52,9 @@ interface State extends Ui {
   autoLabel: () => void;
   renumber: () => void;
   showToast: (key: string, params?: Params, undo?: boolean) => void;
+  addAppliance: (key: string) => void;
+  updateAppliance: (id: string, patch: Partial<Appliance>, tag?: string) => void;
+  removeAppliance: (id: string) => void;
 }
 
 export const find = (p: Project, id: string | null) => {
@@ -262,6 +265,18 @@ export const useApp = create<State>((set, get) => ({
   }),
 
   renumber: () => get().commit(renumberIn),
+
+  addAppliance: key => get().commit(p => {
+    const list = (p.appliances ??= []);
+    const same = key !== 'other' ? list.find(a => a.key === key && a.kw === null && !a.itemId && !a.room) : undefined;
+    if (same) same.qty += 1;
+    else list.push({ id: uid(), key, name: '', qty: 1, kw: null, room: '', itemId: null });
+  }),
+  updateAppliance: (id, patch, tag) => get().commit(p => {
+    const a = p.appliances?.find(x => x.id === id);
+    if (a) Object.assign(a, patch);
+  }, tag ? tag + ':' + id : undefined),
+  removeAppliance: id => get().commit(p => { p.appliances = (p.appliances ?? []).filter(a => a.id !== id); }),
 
   showToast: (key, params, undo) => {
     const id = ++tid;

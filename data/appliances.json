@@ -1,0 +1,278 @@
+{
+ "note": "Taxminiy quvvatlar. Manba: docs/texnika-quvvati.xlsx",
+ "items": [
+  {
+   "key": "kettle",
+   "name": {
+    "uz": "Elektr choynak",
+    "ru": "Электрочайник"
+   },
+   "icon": "kettle",
+   "load": "sockets",
+   "kw": 2.2,
+   "source": "YASNO (energiya ta’minotchisi) ro‘yxati, Telegraf maqolasida: news.telegraf.com.ua/obshhestvo/5953806",
+   "note": "",
+   "approved": false
+  },
+  {
+   "key": "iron",
+   "name": {
+    "uz": "Dazmol",
+    "ru": "Утюг"
+   },
+   "icon": "iron",
+   "load": "sockets",
+   "kw": 2.2,
+   "source": "YASNO (energiya ta’minotchisi) ro‘yxati, Telegraf maqolasida: news.telegraf.com.ua/obshhestvo/5953806",
+   "note": "",
+   "approved": false
+  },
+  {
+   "key": "hairdryer",
+   "name": {
+    "uz": "Fen",
+    "ru": "Фен"
+   },
+   "icon": "hairdryer",
+   "load": "sockets",
+   "kw": 2.2,
+   "source": "YASNO (energiya ta’minotchisi) ro‘yxati, Telegraf maqolasida: news.telegraf.com.ua/obshhestvo/5953806",
+   "note": "",
+   "approved": false
+  },
+  {
+   "key": "stove",
+   "name": {
+    "uz": "Elektr plita",
+    "ru": "Электроплита"
+   },
+   "icon": "stove",
+   "load": "stove",
+   "kw": 3.5,
+   "source": "YASNO (energiya ta’minotchisi) ro‘yxati, Telegraf maqolasida: news.telegraf.com.ua/obshhestvo/5953806",
+   "note": "Ko‘p konforkali plitalarda ko‘proq bo‘lishi mumkin",
+   "approved": false
+  },
+  {
+   "key": "oven",
+   "name": {
+    "uz": "Duxovka",
+    "ru": "Духовой шкаф"
+   },
+   "icon": "oven",
+   "load": "oven",
+   "kw": 1.6,
+   "source": "YASNO (energiya ta’minotchisi) ro‘yxati, Telegraf maqolasida: news.telegraf.com.ua/obshhestvo/5953806",
+   "note": "",
+   "approved": false
+  },
+  {
+   "key": "microwave",
+   "name": {
+    "uz": "Mikroto‘lqinli pech",
+    "ru": "Микроволновая печь"
+   },
+   "icon": "microwave",
+   "load": "sockets",
+   "kw": 0.8,
+   "source": "YASNO (energiya ta’minotchisi) ro‘yxati, Telegraf maqolasida: news.telegraf.com.ua/obshhestvo/5953806",
+   "note": "",
+   "approved": false
+  },
+  {
+   "key": "coffee",
+   "name": {
+    "uz": "Qahva mashinasi",
+    "ru": "Кофемашина"
+   },
+   "icon": "coffee",
+   "load": "sockets",
+   "kw": 1.5,
+   "source": "YASNO (energiya ta’minotchisi) ro‘yxati, Telegraf maqolasida: news.telegraf.com.ua/obshhestvo/5953806",
+   "note": "",
+   "approved": false
+  },
+  {
+   "key": "boiler",
+   "name": {
+    "uz": "Suv isitgich",
+    "ru": "Водонагреватель"
+   },
+   "icon": "boiler",
+   "load": "boiler",
+   "kw": 2.0,
+   "source": "YASNO (energiya ta’minotchisi) ro‘yxati, Telegraf maqolasida: news.telegraf.com.ua/obshhestvo/5953806",
+   "note": "",
+   "approved": false
+  },
+  {
+   "key": "heater",
+   "name": {
+    "uz": "Elektr isitgich",
+    "ru": "Обогреватель"
+   },
+   "icon": "heater",
+   "load": "sockets",
+   "kw": 2.0,
+   "source": "YASNO (energiya ta’minotchisi) ro‘yxati, Telegraf maqolasida: news.telegraf.com.ua/obshhestvo/5953806",
+   "note": "",
+   "approved": false
+  },
+  {
+   "key": "vacuum",
+   "name": {
+    "uz": "Changyutgich",
+    "ru": "Пылесос"
+   },
+   "icon": "vacuum",
+   "load": "sockets",
+   "kw": 2.0,
+   "source": "YASNO (energiya ta’minotchisi) ro‘yxati, Telegraf maqolasida: news.telegraf.com.ua/obshhestvo/5953806",
+   "note": "",
+   "approved": false
+  },
+  {
+   "key": "washer",
+   "name": {
+    "uz": "Kir yuvish mashinasi",
+    "ru": "Стиральная машина"
+   },
+   "icon": "washer",
+   "load": "washer",
+   "kw": 2.0,
+   "source": "iChip jadvali: ichip.ru/sovety/ekspluataciya/skolko-elektrichestva-edyat-bytovye-pribory-i-na-chem-mozhno-sekonomit-672212",
+   "note": "Manbalar farq qiladi: YASNO 0,7 kVt (o‘rtacha), iChip 2,0 kVt — yuqorisi olindi (suv isitish rejimi)",
+   "approved": false
+  },
+  {
+   "key": "ac",
+   "name": {
+    "uz": "Konditsioner",
+    "ru": "Кондиционер"
+   },
+   "icon": "ac",
+   "load": "ac",
+   "kw": 0.7,
+   "source": "YASNO (energiya ta’minotchisi) ro‘yxati, Telegraf maqolasida: news.telegraf.com.ua/obshhestvo/5953806",
+   "note": "Katta quvvatli konditsionerda ko‘proq — tashqi blok yorlig‘idagi «потребляемая мощность»",
+   "approved": false
+  },
+  {
+   "key": "fridge",
+   "name": {
+    "uz": "Muzlatgich",
+    "ru": "Холодильник"
+   },
+   "icon": "fridge",
+   "load": "fridge",
+   "kw": null,
+   "source": "",
+   "note": "Manba topilmadi — marketing kiritadi",
+   "approved": false
+  },
+  {
+   "key": "dishwasher",
+   "name": {
+    "uz": "Idish yuvish mashinasi",
+    "ru": "Посудомоечная машина"
+   },
+   "icon": "dish",
+   "load": "dishwasher",
+   "kw": null,
+   "source": "",
+   "note": "Manba topilmadi",
+   "approved": false
+  },
+  {
+   "key": "tv",
+   "name": {
+    "uz": "Televizor",
+    "ru": "Телевизор"
+   },
+   "icon": "tv",
+   "load": "tech",
+   "kw": null,
+   "source": "",
+   "note": "Manba topilmadi",
+   "approved": false
+  },
+  {
+   "key": "pc",
+   "name": {
+    "uz": "Kompyuter",
+    "ru": "Компьютер"
+   },
+   "icon": "pc",
+   "load": "tech",
+   "kw": null,
+   "source": "",
+   "note": "Manba topilmadi",
+   "approved": false
+  },
+  {
+   "key": "light",
+   "name": {
+    "uz": "Yoritish",
+    "ru": "Освещение"
+   },
+   "icon": "bulb",
+   "load": "light",
+   "kw": null,
+   "source": "",
+   "note": "Lampalar soni va quvvatiga qarab",
+   "approved": false
+  },
+  {
+   "key": "floor",
+   "name": {
+    "uz": "Issiq pol",
+    "ru": "Тёплый пол"
+   },
+   "icon": "floor",
+   "load": "floor",
+   "kw": null,
+   "source": "",
+   "note": "Maydon va mat quvvatiga qarab",
+   "approved": false
+  },
+  {
+   "key": "pump",
+   "name": {
+    "uz": "Nasos",
+    "ru": "Насос"
+   },
+   "icon": "pump",
+   "load": "pump",
+   "kw": null,
+   "source": "",
+   "note": "Manba topilmadi",
+   "approved": false
+  },
+  {
+   "key": "gate",
+   "name": {
+    "uz": "Darvoza yuritmasi",
+    "ru": "Привод ворот"
+   },
+   "icon": "gate",
+   "load": "gate",
+   "kw": null,
+   "source": "",
+   "note": "Manba topilmadi",
+   "approved": false
+  },
+  {
+   "key": "other",
+   "name": {
+    "uz": "Boshqa",
+    "ru": "Другое"
+   },
+   "icon": "reserve",
+   "load": "",
+   "kw": null,
+   "source": "",
+   "note": "Foydalanuvchi nomini o‘zi yozadi",
+   "approved": false
+  }
+ ]
+}
