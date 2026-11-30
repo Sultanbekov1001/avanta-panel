@@ -18,7 +18,8 @@
     "uz": "",
     "ru": ""
    },
-   "approved": false
+   "approved": false,
+   "motor": false
   },
   {
    "key": "iron",
@@ -37,7 +38,8 @@
     "uz": "",
     "ru": ""
    },
-   "approved": false
+   "approved": false,
+   "motor": false
   },
   {
    "key": "hairdryer",
@@ -56,7 +58,8 @@
     "uz": "",
     "ru": ""
    },
-   "approved": false
+   "approved": false,
+   "motor": false
   },
   {
    "key": "stove",
@@ -75,7 +78,8 @@
     "uz": "Ko‘p konforkali plitada ko‘proq bo‘lishi mumkin.",
     "ru": "У многоконфорочной плиты может быть больше."
    },
-   "approved": false
+   "approved": false,
+   "motor": false
   },
   {
    "key": "oven",
@@ -94,7 +98,8 @@
     "uz": "",
     "ru": ""
    },
-   "approved": false
+   "approved": false,
+   "motor": false
   },
   {
    "key": "microwave",
@@ -113,7 +118,8 @@
     "uz": "",
     "ru": ""
    },
-   "approved": false
+   "approved": false,
+   "motor": false
   },
   {
    "key": "coffee",
@@ -132,7 +138,8 @@
     "uz": "",
     "ru": ""
    },
-   "approved": false
+   "approved": false,
+   "motor": false
   },
   {
    "key": "boiler",
@@ -151,7 +158,8 @@
     "uz": "",
     "ru": ""
    },
-   "approved": false
+   "approved": false,
+   "motor": false
   },
   {
    "key": "heater",
@@ -170,7 +178,8 @@
     "uz": "",
     "ru": ""
    },
-   "approved": false
+   "approved": false,
+   "motor": false
   },
   {
    "key": "vacuum",
@@ -189,7 +198,8 @@
     "uz": "",
     "ru": ""
    },
-   "approved": false
+   "approved": false,
+   "motor": false
   },
   {
    "key": "washer",
@@ -211,7 +221,8 @@
     "uz": "Suvni isitayotganda quvvati eng katta bo‘ladi.",
     "ru": "Наибольшая мощность — при нагреве воды."
    },
-   "approved": false
+   "approved": false,
+   "motor": false
   },
   {
    "key": "ac",
@@ -230,7 +241,8 @@
     "uz": "Katta konditsionerda ko‘proq — tashqi blok yorlig‘idagi «потребляемая мощность»ga qarang.",
     "ru": "У мощного кондиционера больше — смотрите «потребляемую мощность» на наружном блоке."
    },
-   "approved": false
+   "approved": false,
+   "motor": true
   },
   {
    "key": "fridge",
@@ -252,7 +264,8 @@
     "uz": "Kompressor ishlaganda shuncha oladi, ishga tushish paytida bir necha barobar ko‘p. Yorlig‘i ichkarida yoki orqasida.",
     "ru": "Столько берёт при работе компрессора, при пуске — в несколько раз больше. Этикетка внутри или сзади."
    },
-   "approved": false
+   "approved": false,
+   "motor": true
   },
   {
    "key": "dishwasher",
@@ -274,7 +287,8 @@
     "uz": "Suvni isitayotganda quvvati eng katta bo‘ladi.",
     "ru": "Наибольшая мощность — при нагреве воды."
    },
-   "approved": false
+   "approved": false,
+   "motor": false
   },
   {
    "key": "tv",
@@ -296,7 +310,8 @@
     "uz": "Zamonaviy LED televizorlar ko‘pincha kamroq oladi. Yorlig‘i orqa panelda.",
     "ru": "Современные LED-телевизоры часто берут меньше. Этикетка на задней панели."
    },
-   "approved": false
+   "approved": false,
+   "motor": false
   },
   {
    "key": "pc",
@@ -318,7 +333,8 @@
     "uz": "Blok yorlig‘idagi quvvat maksimal; odatda kamroq ishlatadi.",
     "ru": "На блоке питания указан максимум; обычно потребление меньше."
    },
-   "approved": false
+   "approved": false,
+   "motor": false
   },
   {
    "key": "laptop",
@@ -337,7 +353,8 @@
     "uz": "Zaryadlovchi yorlig‘ida yozilgan (W).",
     "ru": "Указано на зарядном устройстве (Вт)."
    },
-   "approved": false
+   "approved": false,
+   "motor": false
   },
   {
    "key": "light",
@@ -359,7 +376,8 @@
     "uz": "Sonini lampalar soniga teng qiling. Oddiy lampada quvvat shishasida yozilgan (masalan, 60 W).",
     "ru": "Укажите количество ламп. У обычной лампы мощность написана на колбе (например, 60 Вт)."
    },
-   "approved": false
+   "approved": false,
+   "motor": false
   },
   {
    "key": "floor",
@@ -378,7 +396,8 @@
     "uz": "Sonini isitiladigan maydonga (m²) teng qiling. Mat quvvati (W/m²) qadoqda yozilgan.",
     "ru": "Укажите площадь обогрева (м²). Мощность мата (Вт/м²) указана на упаковке."
    },
-   "approved": false
+   "approved": false,
+   "motor": false
   },
   {
    "key": "pump",
@@ -400,7 +419,8 @@
     "uz": "Pasportdagi P1 (iste’mol quvvati). Ishga tushishda bir necha barobar ko‘p.",
     "ru": "P1 в паспорте (потребляемая мощность). При пуске — в несколько раз больше."
    },
-   "approved": false
+   "approved": false,
+   "motor": true
   },
   {
    "key": "gate",
@@ -419,7 +439,8 @@
     "uz": "Yuritma pasportidagi quvvat (W).",
     "ru": "Мощность привода из паспорта (Вт)."
    },
-   "approved": false
+   "approved": false,
+   "motor": true
   },
   {
    "key": "other",
@@ -438,7 +459,8 @@
     "uz": "Yorliqdagi W ni 1000 ga bo‘ling: 1500 W = 1,5 kVt.",
     "ru": "Разделите Вт с этикетки на 1000: 1500 Вт = 1,5 кВт."
    },
-   "approved": false
+   "approved": false,
+   "motor": false
   }
  ]
 }

@@ -1,5 +1,6 @@
 // Quvvat kalkulyatori. Uy egasi ham, elektrik ham ishlatadi. Quvvatlar taxminiy — foydalanuvchi
-// o'z texnikasi yorlig'idagi qiymatni kiritadi. Natija — arifmetika, tavsiya emas (CLAUDE.md, 2-bo'lim).
+// o'z texnikasi yorlig'idagi qiymatni kiritadi. Natija — arifmetika; avtomat tavsiyasi yo'q, stabilizator tanlash —
+// faqat Upower pasporti qoidalari bo'yicha (StabGuide, CLAUDE.md, 2-bo'lim).
 import { useMemo, useState } from 'react';
 import { getDevice, getVariant } from '../data';
 import { loadText, roomText } from '../i18n';
@@ -9,6 +10,7 @@ import { LoadIcon } from '../lib/svg';
 import { useApp } from '../state/store';
 import { useT } from '../state/useT';
 import type { Appliance } from '../types';
+import { StabGuide } from './StabGuide';
 import { Icon, Tag } from './ui';
 
 const unitSuffix = (u: string, t: (k: string) => string) => (u === 'piece' ? '' : ' / ' + t('unit.' + u));
@@ -160,6 +162,8 @@ export function Calc() {
             {list.map(a => <Row key={a.id} a={a} />)}
           </div>
         ) : <div className="empty">{t('calc.empty')}</div>}
+
+        <StabGuide />
       </section>
 
       <aside className="rside">
@@ -170,6 +174,13 @@ export function Calc() {
           {sum.missing > 0 && <div className="hint warn">{t('calc.missing', { n: sum.missing })}</div>}
           <div className="fnote">{t('calc.allAtOnce')}</div>
         </div>
+
+        {list.length > 0 && (
+          <button type="button" className="csum sgj" onClick={() => document.getElementById('stab-guide')?.scrollIntoView({ behavior: 'smooth', block: 'start' })}>
+            <span><span className="fl">{t('sg.jump')}</span><span className="fnote">{t('sg.jumpNote')}</span></span>
+            <Icon n="arrow" s={18} />
+          </button>
+        )}
 
         <FitPanel />
 

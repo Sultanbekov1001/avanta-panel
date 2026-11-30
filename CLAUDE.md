@@ -4,7 +4,7 @@ Bu fayl har bir sessiya boshida o'qiladi. Unda loyihaning maqsadi, qabul qilinga
 qarorlar va ishlash qoidalari turadi. Qaror o'zgarsa, avval shu fayl yangilanadi,
 keyin kod.
 
-Oxirgi yangilanish: 2026-11-30 (quvvat kalkulyatori qarori)
+Oxirgi yangilanish: 2026-11-30 (stabilizator tanlash tavsiyasi)
 
 ## 1. Loyiha nima
 
@@ -63,8 +63,13 @@ Egasi: AVANTA (CNC Electric / EMG Group), marketing bo'limi. Bozor: O'zbekiston.
   taxminiy quvvati bilan; har qiymatning manbasi `docs/texnika-quvvati.xlsx` da, marketing to'ldiradi va
   tasdiqlaydi. Foydalanuvchiga ochiq aytiladi: «quvvat modelingizga qarab farq qiladi — yorlig'idan qarab
   o'zingiz kiriting». Natija — jami kVt va I = P/U (220 V) arifmetikasi; texnikani liniyaga bog'lasa, liniya
-  toki nominal bilan solishtiriladi (IEC 60364-4-43, Ib ≤ In). Avtomat yoki stabilizator tanlash tavsiyasi
-  berilmaydi (5-bo'lim); stabilizator pasportidagi cheklovlar manbasi bilan ko'rsatiladi.
+  toki nominal bilan solishtiriladi (IEC 60364-4-43, Ib ≤ In). Avtomat tanlash tavsiyasi berilmaydi (5-bo'lim).
+- Stabilizator tanlash tavsiyasi (2026-11-30, loyiha egasi qarori; avvalgi «stabilizator tavsiya qilinmaydi»
+  o'rniga): faqat Upower pasportidagi qoidalar asosida — umumiy yuklama ≤ stabilizator quvvati; dvigatel asosiy
+  iste'molchi bo'lgan texnika (muzlatgich, konditsioner, nasos) × 3; kirish kuchlanishi pasayganda quvvat kamayishi
+  (pasport grafigi: 80 V — 30%, 160 V dan — 100%). Har qadam asosi bilan ko'rsatiladi; faqat pasporti bor modellar
+  (SVC, TSD) tavsiya qilinadi; eng kichik mos model va bir pog'ona katta (zaxira bilan) ko'rsatiladi; «taxminiy,
+  elektrik bilan tasdiqlang» yoziladi. Maqsad — uy egasi ham tushunib tanlashi (bilim berish).
 - Shchitni hisobga moslash (2026-11-30): kalkulyatordagi texnika liniya turi va xona bo'yicha guruhlanadi, har
   guruhga bitta liniya qo'yiladi (namuna qurilma CNC YCB7-63N 1P). Nominal tanlanmaydi — har liniyaning hisob toki
   ko'rsatiladi, qurilma va nominalni elektrik tanlaydi. Kirish qurilmalari saqlanadi, mavjud avtomat/difavtomatlar
@@ -107,6 +112,10 @@ Egasi: AVANTA (CNC Electric / EMG Group), marketing bo'limi. Bozor: O'zbekiston.
 - Quvvat kalkulyatori: `docs/texnika-quvvati.xlsx` — 22 texnika; 17 tasida taxminiy quvvat, 7 tasida oraliq
   (manbalari: YASNO, iChip, Virginia Tech, Penn State, FTC, Danfoss, EnergySage — ikkilamchi manbalar).
   Muzlatgich, idish yuvish mashinasi, nasos — faqat oraliq; darvoza yuritmasi — ma'lumot yo'q. Marketing tasdiqlaydi.
+- Stabilizator tanlash: `docs/texnika-quvvati.xlsx` dagi «Dvigatel» ustuni (× 3). Pasport misollari — chuqurlik nasosi,
+  muzlatgich; konditsioner va darvoza yuritmasi biz qo'shdik; changyutgich, kir yuvish mashinasi — elektrik tasdiqlaydi.
+  Pasportda VA va Vt farqi berilmagan — hisobda cos φ = 1. Rasm faqat SVC-10KVA va TSD-5000VA da, qolgan modellarda
+  «seriya rasmi» yoziladi. SVC va TSD saytda hali yo'q.
 - Upower modulli qurilmalari: VP63A, MP63A, UPV8, UPT8, UPI8, UPL8, UPM8 katalogda (o'lcham pasportdan).
   O'lchami yo'q, kiritilmagan: VA63A, VA63T, VP-2168D, SP3-80V/VA, SP3-63NR, SP8-100N, NP6-VA, SP11, NP7-PS,
   YC6VAZs, NV, N52. Modulli hisoblagichlar DDS/DTS praysda Upower, rasmda CNC brendi — brendi va o'lchami aniqlanadi.

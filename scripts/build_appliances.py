@@ -38,7 +38,9 @@ for r in rows[1:]:
         'unit': r[ix['Birlik']] or 'piece',
         'hint': {'uz': r[ix['Maslahat (uz)']] or '', 'ru': r[ix['Maslahat (ru)']] or ''},
         'approved': r[ix['Tasdiq']] == 'Tasdiqlandi',
+        # Stabilizator tanlash: dvigatel asosiy iste'molchi bo'lsa × 3 (Upower pasporti SVC, TSD)
+        'motor': 'Dvigatel' in ix and r[ix['Dvigatel']] == 'ha',
     })
 json.dump({'note': 'Taxminiy quvvatlar. Manba: docs/texnika-quvvati.xlsx', 'items': out},
           open(os.path.join(ROOT, 'data', 'appliances.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-print(len(out), 'items;', sum(1 for x in out if x['kw'] is not None), 'with power;', sum(1 for x in out if x['range']), 'with range')
+print(len(out), 'items;', sum(1 for x in out if x['motor']), 'motor;', sum(1 for x in out if x['kw'] is not None), 'with power;', sum(1 for x in out if x['range']), 'with range')

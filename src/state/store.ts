@@ -2,7 +2,7 @@ import { create } from 'zustand';
 import { getDevice, itemWidth, MODULE_MM } from '../data';
 import type { Params } from '../i18n';
 import { uid, makeProject } from '../lib/templates';
-import { FIT_DEVICE, planLines } from '../lib/power';
+import { FIT_DEVICE, inStab, planLines } from '../lib/power';
 import type { Appliance, Category, Item, Kind, Lang, Mode, PanelType, Paper, Project } from '../types';
 
 const KEY = 'avanta-panel:v1';
@@ -57,6 +57,7 @@ interface State extends Ui {
   updateAppliance: (id: string, patch: Partial<Appliance>, tag?: string) => void;
   removeAppliance: (id: string) => void;
   fitPanelToCalc: () => number;
+  chooseStabilizer: (deviceId: string, variantId: string) => boolean;
 }
 
 export const find = (p: Project, id: string | null) => {
@@ -288,12 +289,15 @@ export const useApp = create<State>((set, get) => ({
     get().commit(np => {
       const kept = np.rows.flatMap(r => r.items).filter(it => { const d = getDevice(it.deviceId); return !!d && KEEP.has(d.kind); });
       const link = new Map<string, string>();
+      // Stabilizatorli shchitda: guruh texnikasidan birortasi stabilizator hisobida bo'lsa — liniya stabilizatordan
+      const offStab = new Set((np.appliances ?? []).filter(a => a.stab === false).map(a => a.id));
       const lines: Item[] = plan.map(g => {
         const id = uid();
         g.appIds.forEach(a => link.set(a, id));
+        const feed = g.appIds.every(a => offStab.has(a)) ? 'direct' as const : 'stab' as const;
         return {
           id, deviceId: FIT_DEVICE, variantId: '', code: '', load: g.load, text: g.load ? '' : g.name,
-          room: g.room, icon: null, color: null, ...(np.type === 'stab' ? { feed: 'stab' as const } : {}),
+          room: g.room, icon: null, color: null, ...(np.type === 'stab' ? { feed } : {}),
         };
       });
       for (const a of np.appliances ?? []) a.itemId = link.get(a.id) ?? null;
@@ -313,6 +317,27 @@ export const useApp = create<State>((set, get) => ({
     });
     set({ sel: null, insert: null });
     return plan.length;
+  },
+
+  // Stabilizator tavsiyasidan tanlash. Uy shchiti bo'lsa — stabilizatorli shchitga o'tadi: kirish qurilmalari
+  // stabilizatorsiz, texnikasi stabilizator hisobidagi liniyalar stabilizatordan (namuna, elektrik o'zgartiradi).
+  chooseStabilizer: (deviceId, variantId) => {
+    const p0 = get().project;
+    const converted = p0.type !== 'stab';
+    const items0 = new Map(p0.rows.flatMap(r => r.items).map(it => [it.id, it]));
+    const viaStab = new Map<string, boolean>();
+    for (const a of p0.appliances ?? []) if (a.itemId) viaStab.set(a.itemId, (viaStab.get(a.itemId) ?? false) || inStab(p0, a, items0));
+    const INPUT = new Set<Kind>(['switch', 'voltage', 'phase', 'changeover', 'bypass']);
+    get().commit(np => {
+      np.stabilizer = { deviceId, variantId };
+      if (!converted) return;
+      np.type = 'stab';
+      for (const r of np.rows) for (const it of r.items) {
+        const d = getDevice(it.deviceId);
+        it.feed = d && INPUT.has(d.kind) ? 'direct' : viaStab.get(it.id) ?? true ? 'stab' : 'direct';
+      }
+    });
+    return converted;
   },
 
   showToast: (key, params, undo) => {

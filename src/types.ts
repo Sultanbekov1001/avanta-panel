@@ -64,7 +64,11 @@ export interface Row { id: string; items: Item[] }
 export type PanelType = 'home' | 'stab';
 
 /** Quvvat kalkulyatori qatori. kw = null — ro'yxatdagi taxminiy qiymat ishlatiladi. */
-export interface Appliance { id: string; key: string; name: string; qty: number; kw: number | null; room: string; itemId: string | null }
+export interface Appliance {
+  id: string; key: string; name: string; qty: number; kw: number | null; room: string; itemId: string | null;
+  stab?: boolean;   // stabilizator hisobiga kiradimi (foydalanuvchi belgisi; yo'q bo'lsa — standart)
+  motor?: boolean;  // dvigatel asosiy iste'molchi (× 3); yo'q bo'lsa — ro'yxatdagi belgi
+}
 
 export interface Project {
   v: 1;
@@ -78,6 +82,7 @@ export interface Project {
   stabilizer: { deviceId: string; variantId: string } | null;
   rows: Row[];
   appliances?: Appliance[];
+  minV?: number | null;  // stabilizator tanlash: uydagi eng past kirish kuchlanishi, V (foydalanuvchi tanlaydi)
 }
 
 export type Mode = 'calc' | 'build' | 'label' | 'result';
