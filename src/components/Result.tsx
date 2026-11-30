@@ -1,4 +1,4 @@
-import { useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { asset, getDevice, getVariant, SITE, shortName, variantLink } from '../data';
 import { loadText, roomText } from '../i18n';
 import { makePdf, downloadPdf } from '../lib/pdf';
@@ -14,6 +14,13 @@ import { Icon } from './ui';
 
 /** Bitta faylli ko'rib chiqish nusxasi (artifact): u yerda brauzer yuklab olishni bloklaydi. */
 const PREVIEW = import.meta.env.MODE === 'single';
+
+/** Ko'rib chiqish nusxasida brauzer yuklab olishni bloklaydi; fayl claude.ai «downloads» imkoniyati orqali beriladi. */
+type DownloadsNs = { save(r: { filename: string; data: Blob }): Promise<{ status: string }> };
+const claudeUse = (name: string): Promise<unknown> | null => {
+  const c = (window as unknown as { claude?: { use?: (n: string) => Promise<unknown> } }).claude;
+  return c?.use ? c.use(name) : null;
+};
 
 const today = () => {
   const d = new Date();
@@ -54,10 +61,34 @@ export function Result() {
 
   const legend = p.rows.flatMap(r => r.items);
 
+  // undefined — tekshirilmoqda, null — bu ko'rinishda saqlab bo'lmaydi
+  const [dl, setDl] = useState<DownloadsNs | null | undefined>(PREVIEW ? undefined : null);
+  useEffect(() => {
+    if (!PREVIEW) return;
+    const pr = claudeUse('downloads');
+    if (!pr) { setDl(null); return; }
+    let on = true;
+    pr.then(ns => { if (on) setDl((ns as DownloadsNs | null) ?? null); }).catch(() => { if (on) setDl(null); });
+    return () => { on = false; };
+  }, []);
+
   const download = async () => {
     setBusy(true);
     try {
       const bytes = await makePdf(res.sheets, p.name || t('untitled'));
+      if (PREVIEW) {
+        if (!dl) return;
+        try {
+          await dl.save({ filename: fileName(p.name), data: new Blob([bytes], { type: 'application/pdf' }) });
+          showToast('toast.pdf');
+        } catch (e) {
+          const code = (e as { code?: string })?.code ?? '';
+          if (code === 'declined') return;
+          if (code === 'host_unavailable' || code === 'unavailable' || code === 'not_granted') { setDl(null); showToast('res.dlHost'); return; }
+          showToast('toast.pdfError', { e: code || String(e) });
+        }
+        return;
+      }
       downloadPdf(bytes, fileName(p.name));
       showToast('toast.pdf');
     } catch (e) {
@@ -81,8 +112,8 @@ export function Result() {
             </div>
           )}
           <span className="grow" />
-          {PREVIEW ? <div className="hint warn">{t('res.previewOnly')}</div> : (
-            <button className="btn red lg" onClick={download} disabled={busy || res.empty}>
+          {PREVIEW && dl === null ? <div className="hint warn">{t('res.previewOnly')}</div> : (
+            <button className="btn red lg" onClick={download} disabled={busy || res.empty || dl === undefined && PREVIEW}>
               <Icon n="pdf" s={20} />{busy ? t('res.making') : t('res.download')}<span className="ar"><Icon n="arrow" s={20} w={2.2} /></span>
             </button>
           )}
